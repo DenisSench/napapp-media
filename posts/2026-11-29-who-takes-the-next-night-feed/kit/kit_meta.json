@@ -10,46 +10,46 @@
     "note": ""
   },
   "conflicts": [],
-  "sounds_fingerprint": "f3e34dc50b3c658e",
+  "sounds_fingerprint": "9ca5421522516b08",
   "platforms": {
     "tiktok": {
       "date": "2026-11-29",
       "time": "12:00",
-      "status": "Approved",
-      "posted": false,
+      "status": "Posted",
+      "posted": true,
       "mode": "hand",
-      "url": ""
+      "url": "https://www.tiktok.com/@nap_app/video/7713248747089661204"
     },
     "ig": {
       "date": "2026-11-29",
       "time": "12:00",
-      "status": "Approved",
-      "posted": false,
+      "status": "Posted",
+      "posted": true,
       "mode": "hand",
-      "url": ""
+      "url": "https://www.instagram.com/reel/DgSm6tUhHKe/"
     },
     "fb": {
       "date": "2026-11-29",
       "time": "12:00",
-      "status": "Approved",
-      "posted": false,
+      "status": "Posted",
+      "posted": true,
       "mode": "hand",
       "url": ""
     },
     "yt": {
       "date": "2026-11-29",
       "time": "12:00",
-      "status": "Approved",
-      "posted": false,
+      "status": "Posted",
+      "posted": true,
       "mode": "hand",
-      "url": ""
+      "url": "https://www.youtube.com/shorts/vylOLWRmVd8"
     }
   },
   "files": {
-    "README.md": "7320145a3abcec5adaf65f41a6b3cc8a390cbe89da5c658fbe7d5823973b75ae",
+    "README.md": "7d81b0b42d308f8dac22b52754bea7fb44fe3b9db3c5fd7d8941b4c463d05c35",
     "fb_caption.txt": "e811aee6643f1aa32aae4a314a6849c4d0694dd2d3cf462cc2764981be4e0a46",
     "ig_caption.txt": "a41d25f5d7d8f86382e36062661f10e394b7dadfbe1d7704820a3f4460ce84ba",
-    "index.html": "1a1d5961da531391a52ac81bb71a70e7bcc6efacd384a868e1e1b06b4b40c03a",
+    "index.html": "d5c118a1041360437cbb602c058152f799dcbc9d55844a425dc1768114c1f5d0",
     "tiktok_caption.txt": "e811aee6643f1aa32aae4a314a6849c4d0694dd2d3cf462cc2764981be4e0a46",
     "youtube_description.txt": "37127a4ceb1e2e949d1618aaaa8295f69d46e678ffb7f05117eb08285aa9d928",
     "youtube_title.txt": "4c3f825721c5546e0178ab1b23bea23c5868bad7afc2aaa65155c81e8a54972f"

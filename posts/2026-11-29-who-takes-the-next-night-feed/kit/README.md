@@ -29,7 +29,7 @@ Safe sleep: on their back, on a firm, flat surface, in an empty crib, every slee
 Subscribe for more simple baby sleep and feeding how-tos. Link in bio.
 ```
 
-## TikTok · Sun Nov 29, 12:00 PM ET · Hand-post
+## TikTok · Sun Nov 29, 12:00 PM ET · Hand-post · POSTED
 
 video posted by you by hand (no inbox draft for video slots)
 
@@ -53,7 +53,7 @@ Save this and follow for more tips. Napapp logs sleep and feeds in one tap. Link
 #newmom #newborn #napapp #newparents
 ```
 
-## Instagram · Sun Nov 29, 12:00 PM ET · Hand-post
+## Instagram · Sun Nov 29, 12:00 PM ET · Hand-post · POSTED
 
 Reel posted by you by hand
 
@@ -76,7 +76,7 @@ Link in bio.
 #newmom #newborn #napapp #newparents
 ```
 
-## Facebook · Sun Nov 29, 12:00 PM ET · Hand-post
+## Facebook · Sun Nov 29, 12:00 PM ET · Hand-post · POSTED
 
 Reel posted by you by hand
 
@@ -117,6 +117,7 @@ ADDED Nov 25, 9:00 AM ET (NEW entry): Picks set for this post: TikTok Chopin Noc
 RECHECK Nov 26, 9:00 AM ET (RECHECK): 2026-11-29 12:00 ET who-takes-the-next-night-feed: Picks still valid; gets a day-ahead re-check. No pick changes. Denis's Nov 25 direction applies (from Nov 27 every noon tips video opens with a POV or question hook in the first 1-2 s and is always posted as video, never TikTok photo mode): this slot is kind=video; the TikTok sound is added to the video draft in the app. Trend check Nov 26, 9:00 AM ET (public sources only): TikTok: Coming Up Roses holds #6 'Cleared' on Octohog (updated Nov 26, 10:23 AM UTC = 5:23 AM ET; 263.7K videos, from 262.2K Nov 25, so growth is slowing but it is still charting) and is #11 on Kabo (Nov 26 snapshot), so it stays the trend play. Chopin Nocturne No. 2 (Piano Mono) is still active (tokchart: 7.3M videos on Nov 26) and stays the calm, cleared lead with Ain't Nobody Else Like You. The top of both boards is unchanged in kind (Stolen From Each Other, nothing and the feeling by Steve Lacy, Gangster Bxtch, Babydoll, Everything On Fire, Bow Bow Bow, Stop The Wedding!, holiday songs, Housewife); none fit calm baby-sleep posts, and holiday tracks stay held back. IG: CreatorDB is still the week-of-Nov 18 edition (Coming Up Roses #6, November #8, Blue Danube #14, all Rising) and SocialPilot is still the Nov 17-25 edition (November #5, Coming Up Roses #6, Blue Danube #11), so no IG picks are fading; Tracygram's Global list (Nov 26) is holiday and chart pop (Flower In A Hurricane, BbY WOW, Nicole Kidman, Housewife, Christmas songs) with no calm, lyric-safe fit. FB / ig_backup unchanged (Sound Collection 'Royalty-free' searches + CC0 --track bake-in fallback; IG/FB are Reels, so the bake-in applies).
 RECHECK Nov 27, 9:00 AM ET (RECHECK): 2026-11-29 12:00 ET who-takes-the-next-night-feed: Picks still valid; gets a day-ahead re-check. No pick changes. Trend check Nov 27, 9:00 AM ET (public sources only): TikTok: Coming Up Roses holds #6 'Cleared' on Octohog (updated Nov 27, 11:44 AM UTC = 6:44 AM ET; 266.3K videos, from 263.7K Nov 26, slow but steady) and #11 on Kabo, so it stays the trend play. Chopin Nocturne No. 2 (Piano Mono) and Ain't Nobody Else Like You stay as the calm, cleared leads. The top of both boards is unchanged in kind (Stolen From Each Other, nothing and the feeling by Steve Lacy, Gangster Bxtch, Housewife, Stop The Wedding!, Shotta's., holiday songs); none fit calm baby-sleep posts, and holiday tracks stay held back. IG: CreatorDB is still the week-of-Nov 18 edition (Coming Up Roses #6, November #8, Blue Danube #14, all Rising) and SocialPilot is still the Nov 17-25 edition (November #5, Coming Up Roses #6, Blue Danube #11), so no IG picks are fading; Tracygram's chart did not load. FB / ig_backup unchanged (Sound Collection 'Royalty-free' searches + CC0 --track bake-in fallback; IG/FB are Reels, so the bake-in applies). No schedule changes since Nov 26 and no posts planned after Dec 3 yet.
 RECHECK Nov 28, 9:00 AM ET (RECHECK): 2026-11-29 12:00 ET who-takes-the-next-night-feed: CONFIRMED day-ahead (tomorrow; render approved, kit posts/2026-11-29-who-takes-the-next-night-feed). No pick changes: TikTok Chopin Nocturne No. 2 (Piano Mono), then Ain't Nobody Else Like You, then Coming Up Roses; IG The Blue Danube Waltz, then November, then Coming Up Roses; ig_backup/FB Sound Collection 'Royalty-free' searches + CC0 --track. Denis's Nov 25 rule applies (noon tips video opens with a POV or question hook in the first 1-2 s, always posted as video, never TikTok photo mode); the TikTok sound is added to the video draft in the app. Trend check Nov 28, 9:00 AM ET (public sources only): TikTok: Octohog (updated Nov 28, 12:29 PM UTC = 7:29 AM ET) now has Coming Up Roses at #8 'Cleared' (from #6), 267.4K videos (from 266.3K Nov 27), so growth has nearly stalled; it is still charting and cleared, so it stays as the third, big-trend fallback but is on watch and will be dropped if it leaves the board. Chopin Nocturne No. 2 (Piano Mono) and Ain't Nobody Else Like You stay as the calm, cleared leads. New at #1 on Octohog: My Moon My Man (FINNEAS, 6K videos, Cleared; also #10 Rising on CreatorDB IG, 'Soft Launch'): too early and not yet checked for a calm, lyric-safe fit, so not added; re-check next run. The rest of the board is unchanged in kind (the feeling and nothing by Steve Lacy, Stolen From Each Other, Flower In A Hurricane, Shotta's., Panchiko, holiday songs); none fit calm baby-sleep posts, and holiday tracks stay held back. IG: CreatorDB is still the week-of-Nov 18 edition (Coming Up Roses #6, November #8, Blue Danube #14, all Rising) and SocialPilot is still the Nov 17-25 edition (November #5, Coming Up Roses #6, Blue Danube #11), so no IG picks are fading; Tracygram's chart did not load. FB / ig_backup unchanged (Sound Collection 'Royalty-free' searches + CC0 --track bake-in fallback; IG/FB are Reels, so the bake-in applies). Schedule: Nov 29 and Nov 30 tips renders approved by Denis Nov 27 1:00 PM ET (kits by Bob); no posts planned after Dec 3 yet.
+RECHECK Nov 29, 9:00 AM ET (RECHECK): 2026-11-29 12:00 ET (today) who-takes-the-next-night-feed: Picks still valid, confirmed for today. No pick changes. Trend check Nov 29, 9:00 AM ET (public sources only): TikTok: Octohog (updated Nov 29, 1:35 AM UTC = Nov 28, 8:35 PM ET) still has Coming Up Roses at #8 'Cleared', 268.4K videos (from 267.4K Nov 28), so it is flat but still charting and cleared; it stays as the third, big-trend fallback, on watch. Chopin Nocturne No. 2 (Piano Mono) and Ain't Nobody Else Like You stay as the calm, cleared leads. My Moon My Man (FINNEAS, #1, 6.1K videos, Cleared; #10 Rising on CreatorDB IG) is carried by a romantic 'Soft Launch' trend, so it doesn't fit calm baby-sleep posts and is not added. The rest of the board is unchanged in kind (the feeling and nothing by Steve Lacy, Stolen From Each Other, Flower In A Hurricane, Shotta's., Panchiko, Follow Me, holiday songs); holiday tracks stay held back. IG: CreatorDB is still the week-of-Nov 18 edition (Coming Up Roses #6, November #8, Blue Danube #14, all Rising) and SocialPilot is still the Nov 17-25 edition (November #5, Coming Up Roses #6, Blue Danube #11), so no IG picks are fading. Kabo did not load. FB / ig_backup unchanged (Sound Collection 'Royalty-free' searches + CC0 --track bake-in fallback; IG/FB are Reels, so the bake-in applies). No schedule changes and no posts planned after Dec 3 yet.
 
 - **The Blue Danube Waltz** · Royal Symphony Orchestra (primary)
   - link: https://www.instagram.com/reels/audio/2488033034771649/
@@ -162,7 +163,7 @@ RECHECK Nov 28, 9:00 AM ET (RECHECK): 2026-11-29 12:00 ET who-takes-the-next-nig
   - licence: CC0 1.0 (reel/music/manifest.json, sha256-checked)
   - confidence: HIGH for licence (CC0, commercial use OK, confirmed on archive.org + artist page); mood UNVERIFIED (nobody has listened yet); small risk of a false Content ID claim (artist FAQ)
 
-Picks as of Nov 28, 2026, 9:00 AM ET
+Picks as of Nov 29, 2026, 9:00 AM ET
 
 _Only use sounds cleared for business use: TikTok's Commercial sounds list; on the Facebook Page only Sound Collection tracks tagged 'Royalty-free' (or the baked-in CC0 track); on Instagram only the songs listed here, added via their audio link, or the royalty-free backup._
 
