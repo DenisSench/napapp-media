@@ -55,7 +55,7 @@ Naptime can look different in childcare, and overtired toddlers can seem wired, 
 On those evenings, try starting the bedtime routine a little earlier (Cleveland Clinic).
 A quiet wind-down and the same bedtime each night help them know what to expect (AAP).
 
-Save this and follow for more tips. Link in bio.
+Save this and follow for more tips. Napapp logs sleep and feeds in one tap. Link in bio.
 ```
 
 ## Sound
