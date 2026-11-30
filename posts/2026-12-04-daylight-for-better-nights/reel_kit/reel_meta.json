@@ -1,15 +1,15 @@
 {
   "post": "2026-12-04-daylight-for-better-nights",
   "file": "reel.mp4",
-  "sha256": "71909549e52564298df485dae80315a50f626babd1b4f16bcdb91af25ad70d7d",
-  "created_at": "2026-11-30T14:48:38-0500",
+  "sha256": "bbced1a3e5a6b5b73af9ffa5389cec07b7ef22239009706008bbfcafecd2d26b",
+  "created_at": "2026-11-30T15:51:14-0500",
   "source_video": {
     "path": "/workspace/napapp-tiktok/posts/2026-12-04-daylight-for-better-nights/reel-tiktok.mp4",
-    "sha256": "71909549e52564298df485dae80315a50f626babd1b4f16bcdb91af25ad70d7d",
-    "size_bytes": 4990511,
+    "sha256": "7d8484b32869a6311477bd74060c7ec9c0e046d619c732dc4194ea9eff9c86ad",
+    "size_bytes": 5143939,
     "sidecar": "reel-tiktok.json",
     "sidecar_created_at": null,
-    "how": "byte-for-byte copy (source already had audio)"
+    "how": "video stream-copied (-c:v copy) + silent AAC 48 kHz stereo track added"
   },
   "frame_check": {
     "frames_src": 717,
@@ -30,7 +30,7 @@
   "total_s": 23.9,
   "check": {
     "duration_s": 23.9,
-    "size_bytes": 4990511,
+    "size_bytes": 5168981,
     "video_codec": "h264",
     "profile": "High",
     "width": 1080,

@@ -2,7 +2,7 @@
 
 **AI-GENERATED: this post must carry the AI-generated label on every platform (TikTok, Instagram, Facebook and YouTube).**
 
-`reel.mp4`: 24.5 s, 5.2 MB, 1080x1920, silent; slides from `None`.
+`reel.mp4`: 24.5 s, 5.3 MB, 1080x1920, silent; slides from `None`.
 
 ## Checklist
 
@@ -23,7 +23,7 @@
 ## Notes
 
 - AI-GENERATED: this post must carry the AI-generated label on every platform (TikTok, Instagram, Facebook and YouTube).
-- `reel.mp4` is Lee's `reel-tiktok.mp4` used as-is (byte-for-byte copy (source already had audio)); frames verified identical.
+- `reel.mp4` is Lee's `reel-tiktok.mp4` used as-is (video stream-copied (-c:v copy) + silent AAC 48 kHz stereo track added); frames verified identical.
 - TikTok caption: approved text from post.md (## TikTok Caption).
 
 ## TikTok caption (posted from this kit)
