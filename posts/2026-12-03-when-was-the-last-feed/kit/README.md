@@ -26,7 +26,7 @@ Keep a pad and pencil nearby to track feeds (AAP): how often, how long, or how m
 Note wet diapers too, and look at averages over days, not one day (Cleveland Clinic). It's a record, not a timetable: keep following your baby's cues.
 Safe sleep: on their back, on a firm, flat surface, in an empty crib, every sleep until age 1.
 
-Subscribe for more simple baby sleep and feeding how-tos. Link in bio.
+Save this and follow for more tips. Napapp logs sleep and feeds in one tap. Link in bio.
 ```
 
 ## TikTok · Thu Dec 3, 12:00 PM ET · Hand-post

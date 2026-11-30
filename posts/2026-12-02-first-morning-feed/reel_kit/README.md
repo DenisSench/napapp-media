@@ -54,7 +54,7 @@ Offer natural daylight during the day, especially in the morning (AASM), and sho
 Talk during the feed, then make daytime for talking, reading, play and supervised tummy time (AAP).
 Safe sleep: on their back, on a firm, flat surface, in an empty crib, every sleep until age 1.
 
-Subscribe for more simple baby sleep and feeding how-tos. Link in bio.
+Save this and follow for more tips. Napapp logs sleep and feeds in one tap. Link in bio.
 ```
 
 ## Sound
