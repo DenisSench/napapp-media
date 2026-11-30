@@ -1,0 +1,60 @@
+{
+  "post": "2026-12-02-first-morning-feed",
+  "kind": "video",
+  "meta_reels_only": false,
+  "meta_reel": null,
+  "approval": {
+    "state": "approved",
+    "label": "Approved",
+    "source": "STATUS",
+    "note": ""
+  },
+  "conflicts": [],
+  "sounds_fingerprint": "ec3f2bb7b9e6d9ba",
+  "platforms": {
+    "tiktok": {
+      "date": "2026-12-02",
+      "time": "12:00",
+      "status": "Approved",
+      "posted": false,
+      "mode": "hand",
+      "url": ""
+    },
+    "ig": {
+      "date": "2026-12-02",
+      "time": "12:00",
+      "status": "Approved",
+      "posted": false,
+      "mode": "hand",
+      "url": ""
+    },
+    "fb": {
+      "date": "2026-12-02",
+      "time": "12:00",
+      "status": "Approved",
+      "posted": false,
+      "mode": "hand",
+      "url": ""
+    },
+    "yt": {
+      "date": "2026-12-02",
+      "time": "12:00",
+      "status": "Approved",
+      "posted": false,
+      "mode": "hand",
+      "url": ""
+    }
+  },
+  "files": {
+    "README.md": "309da0df9115c0b3cb228a57394df22d547a0f71d9b743c0e5a9a266c616045a",
+    "fb_caption.txt": "2bbe875aa410bfe9809edd23a7d0bc50248e4bd4242ad90c913e0e1a713d7d06",
+    "ig_caption.txt": "2a3bd2ac3c97a66f8d428cdb1b8db6c0f6e22999d6a081ea76e2afbaf9dea1cd",
+    "index.html": "417a97867d483af09c45e9d4b560816e3ad8db8e25a1022b40bae46003cc0d14",
+    "tiktok_caption.txt": "2bbe875aa410bfe9809edd23a7d0bc50248e4bd4242ad90c913e0e1a713d7d06",
+    "youtube_description.txt": "6360e73ddb6fe20b34814e6ca88ca2b792b4ffb42e08baa6aae595ae0159e718",
+    "youtube_title.txt": "66d511e803c84401904d52fde6b19cf44ac64364edc37c2e4b609b846f46c87d"
+  },
+  "refs": {
+    "reel_kit/reel.mp4": "03522a94d8f7baffafffe36366c2ebddda291379521c7188df741282b50db5d9"
+  }
+}
