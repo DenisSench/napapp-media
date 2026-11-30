@@ -1,0 +1,60 @@
+{
+  "post": "2026-11-30-daycare-naps-pov",
+  "kind": "video",
+  "meta_reels_only": false,
+  "meta_reel": null,
+  "approval": {
+    "state": "approved",
+    "label": "Approved",
+    "source": "STATUS",
+    "note": ""
+  },
+  "conflicts": [],
+  "sounds_fingerprint": "35ddd5e282b40fc0",
+  "platforms": {
+    "tiktok": {
+      "date": "2026-11-30",
+      "time": "17:00",
+      "status": "Approved",
+      "posted": false,
+      "mode": "hand",
+      "url": ""
+    },
+    "ig": {
+      "date": "2026-11-30",
+      "time": "17:00",
+      "status": "Approved",
+      "posted": false,
+      "mode": "hand",
+      "url": ""
+    },
+    "fb": {
+      "date": "2026-11-30",
+      "time": "17:00",
+      "status": "Approved",
+      "posted": false,
+      "mode": "hand",
+      "url": ""
+    },
+    "yt": {
+      "date": "2026-11-30",
+      "time": "17:00",
+      "status": "Approved",
+      "posted": false,
+      "mode": "hand",
+      "url": ""
+    }
+  },
+  "files": {
+    "README.md": "bce1d4190405bc2f2f243b1d3ca651a3be01437e9a76d37517658cc4c3b1c506",
+    "fb_caption.txt": "e3c29315ebb9f5dbbe2890d45c13b3d7be22822e2d40cb7462ec316c44533ae2",
+    "ig_caption.txt": "e3c29315ebb9f5dbbe2890d45c13b3d7be22822e2d40cb7462ec316c44533ae2",
+    "index.html": "0b3d9269690f84fa911166046e891b3a98be2990941a66d2ed263f8ba5b39ea8",
+    "tiktok_caption.txt": "e3c29315ebb9f5dbbe2890d45c13b3d7be22822e2d40cb7462ec316c44533ae2",
+    "youtube_description.txt": "b39018ad5b1e1327025caf51c3698f6113999766f10ede6031bd99cd57cf81e1",
+    "youtube_title.txt": "64070ba3b0f66090da6289911c47f2293e31f1d2faa060d6ccfd78db38309284"
+  },
+  "refs": {
+    "reel_kit/reel.mp4": "8f243b264282de5fe4421de0cf4d854793bb47a3c7684f7e5a7c9df7aa93687b"
+  }
+}

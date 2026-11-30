@@ -1,0 +1,50 @@
+{
+  "post": "2026-11-30-daycare-naps-pov",
+  "file": "reel.mp4",
+  "sha256": "8f243b264282de5fe4421de0cf4d854793bb47a3c7684f7e5a7c9df7aa93687b",
+  "created_at": "2026-11-30T14:32:42-0500",
+  "source_video": {
+    "path": "/workspace/napapp-tiktok/posts/2026-11-30-daycare-naps-pov/reel-tiktok.mp4",
+    "sha256": "c83ec60fb90dd1c4c666ca208dae90e818aeee2e67742b187e55667ecae1c00b",
+    "size_bytes": 4180047,
+    "sidecar": null,
+    "sidecar_created_at": null,
+    "how": "video stream-copied (-c:v copy) + silent AAC 48 kHz stereo track added"
+  },
+  "frame_check": {
+    "frames_src": 420,
+    "frames_kit": 420,
+    "packet_md5_identical": true,
+    "decoded_md5_identical": true,
+    "decoded_lines_identical": true
+  },
+  "slides_source": {
+    "dir": null,
+    "how": "from the source video's sidecar json (not re-rendered)",
+    "meta_text": true
+  },
+  "audio": {
+    "mode": "silent"
+  },
+  "logo": null,
+  "total_s": 14.0,
+  "check": {
+    "duration_s": 14.0,
+    "size_bytes": 4194931,
+    "video_codec": "h264",
+    "profile": "High",
+    "width": 1080,
+    "height": 1920,
+    "pix_fmt": "yuv420p",
+    "fps": 30.0,
+    "frames": 420,
+    "avg_fps": 30.0,
+    "audio_codec": "aac",
+    "audio_rate": 48000,
+    "audio_channels": 2,
+    "faststart": true,
+    "edit_list": true,
+    "ok": true,
+    "problems": []
+  }
+}
