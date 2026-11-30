@@ -2,7 +2,7 @@
 
 **AI-GENERATED: this post must carry the AI-generated label on every platform (TikTok, Instagram, Facebook and YouTube).**
 
-`reel.mp4`: 14.0 s, 4.2 MB, 1080x1920, silent; slides from `None`.
+`reel.mp4`: 16.4 s, 2.7 MB, 1080x1920, silent; slides from `None`.
 
 ## Checklist
 
