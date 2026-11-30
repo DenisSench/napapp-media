@@ -1,0 +1,60 @@
+{
+  "post": "2026-12-01-crying-is-a-late-hunger-cue",
+  "kind": "video",
+  "meta_reels_only": false,
+  "meta_reel": null,
+  "approval": {
+    "state": "approved",
+    "label": "Approved",
+    "source": "STATUS",
+    "note": ""
+  },
+  "conflicts": [],
+  "sounds_fingerprint": "06f63c48a9b85336",
+  "platforms": {
+    "tiktok": {
+      "date": "2026-12-01",
+      "time": "12:00",
+      "status": "Approved",
+      "posted": false,
+      "mode": "hand",
+      "url": ""
+    },
+    "ig": {
+      "date": "2026-12-01",
+      "time": "12:00",
+      "status": "Approved",
+      "posted": false,
+      "mode": "hand",
+      "url": ""
+    },
+    "fb": {
+      "date": "2026-12-01",
+      "time": "12:00",
+      "status": "Approved",
+      "posted": false,
+      "mode": "hand",
+      "url": ""
+    },
+    "yt": {
+      "date": "2026-12-01",
+      "time": "12:00",
+      "status": "Approved",
+      "posted": false,
+      "mode": "hand",
+      "url": ""
+    }
+  },
+  "files": {
+    "README.md": "8e17ffa749721456e972cdf9432f963aa23d9deb3703789ac647113d783baac0",
+    "fb_caption.txt": "c47e68f29a6f4b8ab9230ee595ab1be6f73b8ec9e901830c19fd7e8310ef9d92",
+    "ig_caption.txt": "5ae315073faaeac23c55ddd817183795f9d6c154333900af1bf8323438e62613",
+    "index.html": "1c49eaeb622cf7ede55668183a3fb1634044b85ba31566f2413ee6bb8c19985c",
+    "tiktok_caption.txt": "c47e68f29a6f4b8ab9230ee595ab1be6f73b8ec9e901830c19fd7e8310ef9d92",
+    "youtube_description.txt": "93e2a3f5727d5dd6dfd1e54a78de758747177bc21cdd1362a5818ff66ee7a31f",
+    "youtube_title.txt": "420db4903643eca5d19209820a2b7b8c5e90776b244d7f755b53f0d0ca204d6e"
+  },
+  "refs": {
+    "reel_kit/reel.mp4": "5cc6470876337be94602288054dd94a24f610a7b76655dfadb0e940afff519f5"
+  }
+}
