@@ -1,0 +1,60 @@
+{
+  "post": "2026-12-05-night-feed-club-ep1",
+  "kind": "video",
+  "meta_reels_only": false,
+  "meta_reel": null,
+  "approval": {
+    "state": "approved",
+    "label": "Approved",
+    "source": "STATUS",
+    "note": ""
+  },
+  "conflicts": [],
+  "sounds_fingerprint": "6331c4dbcfa6752b",
+  "platforms": {
+    "tiktok": {
+      "date": "2026-12-05",
+      "time": "17:00",
+      "status": "Approved",
+      "posted": false,
+      "mode": "hand",
+      "url": ""
+    },
+    "ig": {
+      "date": "2026-12-05",
+      "time": "17:00",
+      "status": "Approved",
+      "posted": false,
+      "mode": "hand",
+      "url": ""
+    },
+    "fb": {
+      "date": "2026-12-05",
+      "time": "17:00",
+      "status": "Approved",
+      "posted": false,
+      "mode": "hand",
+      "url": ""
+    },
+    "yt": {
+      "date": "2026-12-05",
+      "time": "17:00",
+      "status": "Approved",
+      "posted": false,
+      "mode": "hand",
+      "url": ""
+    }
+  },
+  "files": {
+    "README.md": "38644a41965fc224de4d24c0194304109c7c39e334834d7d1851dc9b0212823e",
+    "fb_caption.txt": "b814b744706e935ab02fac62d180a3783f92cad0dc2ffc8d6c140a2a2322ff70",
+    "ig_caption.txt": "b814b744706e935ab02fac62d180a3783f92cad0dc2ffc8d6c140a2a2322ff70",
+    "index.html": "6191a5f956f938e62d287cf36d80e29621499eadc2c3ea3b4d646b910c4400ab",
+    "tiktok_caption.txt": "b814b744706e935ab02fac62d180a3783f92cad0dc2ffc8d6c140a2a2322ff70",
+    "youtube_description.txt": "2108f92ad194fe83e403bedcc16497ffacbf1b489a67982fb10a9ad63bdcd374",
+    "youtube_title.txt": "b7cb51203426bb8f910aaa854bac53dca8e53d02a35c1147d450ae3622d91123"
+  },
+  "refs": {
+    "reel_kit/reel.mp4": "726a8441502f901ac1840d97c7afb26be43bb696766032ecdb8b7446f65af559"
+  }
+}

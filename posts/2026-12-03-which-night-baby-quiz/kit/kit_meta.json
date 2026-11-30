@@ -1,0 +1,60 @@
+{
+  "post": "2026-12-03-which-night-baby-quiz",
+  "kind": "video",
+  "meta_reels_only": false,
+  "meta_reel": null,
+  "approval": {
+    "state": "approved",
+    "label": "Approved",
+    "source": "STATUS",
+    "note": ""
+  },
+  "conflicts": [],
+  "sounds_fingerprint": "993d5fd4e3d6ed57",
+  "platforms": {
+    "tiktok": {
+      "date": "2026-12-03",
+      "time": "17:00",
+      "status": "Approved",
+      "posted": false,
+      "mode": "hand",
+      "url": ""
+    },
+    "ig": {
+      "date": "2026-12-03",
+      "time": "17:00",
+      "status": "Approved",
+      "posted": false,
+      "mode": "hand",
+      "url": ""
+    },
+    "fb": {
+      "date": "2026-12-03",
+      "time": "17:00",
+      "status": "Approved",
+      "posted": false,
+      "mode": "hand",
+      "url": ""
+    },
+    "yt": {
+      "date": "2026-12-03",
+      "time": "17:00",
+      "status": "Approved",
+      "posted": false,
+      "mode": "hand",
+      "url": ""
+    }
+  },
+  "files": {
+    "README.md": "3eb263670b570e547edac7f05d1abef7cb1b6531ac28398f72b9a17f62bbb160",
+    "fb_caption.txt": "1c3c6eb6c4c0512956404bf4111f0fb9e3c4dbe89179dac11ce90355543fbd96",
+    "ig_caption.txt": "1c3c6eb6c4c0512956404bf4111f0fb9e3c4dbe89179dac11ce90355543fbd96",
+    "index.html": "2e0384b84fcdcf296efc9d96b29b6ba5dacef2cfa220d9928d53920825e98aab",
+    "tiktok_caption.txt": "1c3c6eb6c4c0512956404bf4111f0fb9e3c4dbe89179dac11ce90355543fbd96",
+    "youtube_description.txt": "20c2c1763ab2ac0fea94b7c51b108996edbebcb387475a4da6257f592ddb857e",
+    "youtube_title.txt": "bda8d19e4e6cbac2df614cc2c91c1836d8cbf49ddac08b09f8553fc9ba4057a1"
+  },
+  "refs": {
+    "reel_kit/reel.mp4": "74e364abf7305905c1eae10cc69629e151a5ac17f6e66d23331e0453ae70fcc5"
+  }
+}

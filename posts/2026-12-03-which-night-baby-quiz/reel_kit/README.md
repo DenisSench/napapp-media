@@ -1,0 +1,129 @@
+# Reel kit: 2026-12-03-which-night-baby-quiz
+
+**AI-GENERATED: this post must carry the AI-generated label on every platform (TikTok, Instagram, Facebook and YouTube).**
+
+`reel.mp4`: 19.7 s, 3.3 MB, 1080x1920, silent; slides from `None`.
+
+## Checklist
+
+1. AI label REQUIRED on Instagram: before sharing, Advanced settings → turn ON **AI label**.
+2. AI label REQUIRED on the Facebook Page: before sharing, turn ON the **AI info / AI label** toggle.
+3. AI label REQUIRED (this post uses AI-generated images): before posting, More options → turn ON **AI-generated content**. Do not post without it.
+4. YouTube (optional): set the altered/synthetic content toggle only if YouTube requires it (Denis, Nov 14: YouTube has a dedicated field; no AI line in the description).
+5. Download `reel.mp4` to your phone (on the kit page: tap **Download reel.mp4**, or long-press the video and save it).
+6. The video is **silent**. Sounds differ per platform; see the **Sound** block (Instagram and Facebook are separate). If it has no picks yet: on Instagram pick a trending sound that fits a calm, parent-friendly mood, and on the Facebook Page only a Sound Collection track tagged 'Royalty-free'.
+7. Instagram (from the **Instagram app**, not Meta Business Suite): on your phone open an Instagram pick's **audio link** → tap **Use audio** → pick `reel.mp4` → Next → paste the **IG caption** below. If none of the songs are available, use the Instagram backup (royalty-free).
+8. Don't boost (or tag as a paid partnership) a Reel that uses a licensed song.
+9. Cover: pick the first slide (the hook) as the cover / Reels-tab thumbnail.
+10. Facebook Page: switch to the Napapp Page → Reel → same `reel.mp4` → add a **Facebook** pick from the Sound block (Sound Collection, only tracks tagged 'Royalty-free'; or the CC0 re-render) → paste the **FB caption** below.
+11. Don't tick "also share to Facebook" in Instagram if you're posting the FB Reel separately (it would post twice; a licensed IG song may not carry over to the Page anyway).
+12. After posting, send Bob the two links so the stats script can match them to this post.
+13. Upload the 9:16 reel as a Short to @getnapapp, paste the title and description. Optional: set the altered/synthetic content toggle only if YouTube requires it.
+
+## Notes
+
+- AI-GENERATED: this post must carry the AI-generated label on every platform (TikTok, Instagram, Facebook and YouTube).
+- `reel.mp4` is Lee's `reel-tiktok.mp4` used as-is (byte-for-byte copy (source already had audio)); frames verified identical.
+- TikTok caption: approved text from post.md (## TikTok Caption).
+
+## TikTok caption (posted from this kit)
+
+```
+Which night baby do you have? 🌙
+A: the midnight party. B: the up-with-the-birds riser. C: the catnapper. D: the just-one-more-feed.
+NHS: bright, playful days and dim, quiet nights help babies learn night is different from day, and some babies sleep in short bursts.
+Cleveland Clinic: waking through the night is natural and common.
+Comment your pick 👇
+Save this and follow for more tips. Napapp logs sleep and feeds in one tap. Link in bio.
+
+#newmom #newborn #napapp #babyquiz
+```
+
+## YouTube Shorts
+
+Title:
+
+```
+Which night baby do you have? Comment your pick #shorts #babyquiz #newborn
+```
+
+Description:
+
+```
+Which night baby do you have? 🌙 A: the midnight party. B: the up-with-the-birds riser. C: the catnapper. D: the just-one-more-feed.
+Bright, playful days and dim, quiet nights help babies learn night is different from day (NHS).
+Some babies sleep in short bursts, and lots of feeds early on, nights included, is normal (NHS).
+Waking through the night is natural and common (Cleveland Clinic).
+
+Comment your pick.
+
+Save this and follow for more tips. Napapp logs sleep and feeds in one tap. Link in bio.
+```
+
+## Sound
+
+### Instagram (@getnapapp)
+
+> **How to post on Instagram:** Post from the Instagram app (not Meta Business Suite). Open the song's audio link on your phone and tap 'Use audio'. Don't boost (or tag as a paid partnership) a Reel that uses a licensed song.
+>
+> **Notes for this post:** SCHEDULE (tiktok_slots.json crew slot, Garry from Vira picks, Nov 30 2026; plan/viral-plan-2026-12-01_05.md, Vira): 2026-12-03 17:00 ET, which-night-baby-quiz. Faceless illustrated 'Which one is your baby?' quiz video (4 night types, letters/icons), v3 kit, 9:16. Crew decision under Denis via Commander, Nov 30 (no per-post approval; Lee locks FINAL). Hook: "Which night baby do you have?". Rendered with NO baked-in audio, so a sound is required on every platform; Denis adds it in-app when he hand-posts from the kit. IG/FB are Reels, so the CC0 --track bake-in fallback applies only if no IG/FB pick is available.
+ADDED Nov 30, 2:30 PM ET (NEW entry, Vira): Picks copied from the current Nov 30 9:00 AM ET recheck (daycare-naps-pov): TikTok Chopin Nocturne No. 2 (Piano Mono), then Ain't Nobody Else Like You, then Coming Up Roses (Chopin Nocturne No. 2 (Piano Mono) LEADS: calm, cleared for business, no vocals under text). IG The Blue Danube Waltz, then November, then Coming Up Roses. FB/ig_backup: Sound Collection 'Royalty-free' searches + CC0 --track soft-as-a-dry-pillow bake-in fallback. Kit posting notes must list Chopin Nocturne No. 2 as the sound Denis adds in the TikTok app, plus the AI-label note (turn on the platform AI-generated label at upload). Note: tiktok_slots.json currently sets sound_slug=daycare-naps-pov for this slot, so the kit Sound block resolves to that entry (same picks) until Garry/Bob clear or repoint sound_slug. Gets a day-ahead re-check.
+
+- **The Blue Danube Waltz** · Royal Symphony Orchestra (primary)
+  - link: https://www.instagram.com/reels/audio/2488033034771649/
+  - why: Gentle classical instrumental with no lyrics; the 'mundane as grand ballet' joke fits POV/bedtime-routine humour and loops smoothly
+  - how: Best: open https://www.instagram.com/reels/audio/2488033034771649/ on the phone and tap 'Use audio' (exact track). Or in the Reels editor, Add audio and search 'The Blue Danube Waltz Royal Symphony Orchestra', then pick the result whose artist is exactly 'Royal Symphony Orchestra' (not a cover, sped-up version or 'original audio').
+  - trend: CreatorDB week of Nov 18, 2026: #14, Rising, Heat 38, 50K reels ('treating the mundane like a grand ballet'); SocialPilot Nov 17-25: #11
+  - confidence: MEDIUM: trending on IG per CreatorDB week of Nov 18 and SocialPilot Nov 17-25; audio page link from SocialPilot's 'Instagram Audio Link'; availability on @getnapapp (Creator, Canada) is UNVERIFIED until it appears in the picker; instrumental, no lyrics; pick the exact 'Royal Symphony Orchestra' recording
+- **November** · Past Day (backup)
+  - link: https://www.instagram.com/reels/audio/1968727160170477/
+  - why: Calm, wintry instrumental: no lyrics to clash with baby sleep; seasonal and rising
+  - how: Best: open https://www.instagram.com/reels/audio/1968727160170477/ on the phone and tap 'Use audio' (exact track). Or in the Reels editor, Add audio and search 'November Past Day', then pick the result whose artist is exactly 'Past Day' (not a cover, sped-up version or 'original audio').
+  - trend: CreatorDB week of Nov 18, 2026: #8, Rising, Heat 48, 142K reels ('November photo dump / seasonal reflection'); SocialPilot Nov 17-25: #5
+  - confidence: MEDIUM: trending on IG per CreatorDB week of Nov 18 and SocialPilot Nov 17-25; audio page link from SocialPilot's 'Instagram Audio Link'; availability on @getnapapp (Creator, Canada) is UNVERIFIED until it appears in the picker; instrumental, no lyrics
+- **Coming Up Roses** · Harry Styles (backup)
+  - link: https://www.instagram.com/reels/audio/1969670177763370/
+  - why: Warm, grateful-sounding trend play for 'small wins' parent moments; strongest IG momentum of the calm-compatible sounds
+  - how: Best: open https://www.instagram.com/reels/audio/1969670177763370/ on the phone and tap 'Use audio' (exact track). Or in the Reels editor, Add audio and search 'Coming Up Roses Harry Styles', then pick the result whose artist is exactly 'Harry Styles' (not a cover, sped-up version or 'original audio').
+  - trend: CreatorDB week of Nov 18, 2026: #6, Rising, Heat 55, 116K reels, #57 Spotify US +29 ('silly little life' gratitude montage); SocialPilot Nov 17-25: #6 (49K to 116K reels in under 3 weeks)
+  - confidence: MEDIUM: trending on IG per CreatorDB week of Nov 18 and SocialPilot Nov 17-25; audio page link from SocialPilot's 'Instagram Audio Link'; availability on @getnapapp (Creator, Canada) is UNVERIFIED until it appears in the picker; lyrics/section not listened to: Denis should check the chosen section before posting
+
+**Instagram backup (royalty-free):**
+
+- When: Use this if none of the IG songs appear or they're greyed out: a 'Royalty-free' Sound Collection track (any account type), or bake in the CC0 track.
+- Sound Collection ('Royalty-free'): In the Reels editor tap Add audio, type 'lullaby', and only pick a track tagged 'Royalty-free' (Meta's label for Sound Collection audio). Write the exact title and artist back here once you've picked one.
+- CC0 track (baked in): Soft as a dry pillow (Loyalty Freak Music), Not in the picker. Re-render with: reel/render_reel.py ... --track soft-as-a-dry-pillow (music baked in, -16 LUFS), then upload with no in-app sound
+
+### Facebook Page
+
+- **Meta Sound Collection: first result labelled 'Royalty-free' for 'lullaby' (exact title not verifiable from public sources)** · as listed in the picker (unverified) (primary)
+  - link: https://www.facebook.com/sound/collection/
+  - why: Soft, sleepy instrumental under a short Reel
+  - how: In the Reels editor tap Add audio, type 'lullaby', and only pick a track tagged 'Royalty-free' (Meta's label for Sound Collection audio). Write the exact title and artist back here once you've picked one.
+  - confidence: MEDIUM: Meta's docs confirm Sound Collection / 'Royalty-free' audio is usable by business accounts and Pages; no specific track verified (the catalogue needs a login, which isn't allowed)
+- **Meta Sound Collection: first result labelled 'Royalty-free' for 'soft piano' (exact title not verifiable from public sources)** · as listed in the picker (unverified) (backup)
+  - link: https://www.facebook.com/sound/collection/
+  - why: Quiet piano bed; lets the on-screen text do the work
+  - how: In the Reels editor tap Add audio, type 'soft piano', and only pick a track tagged 'Royalty-free' (Meta's label for Sound Collection audio). Write the exact title and artist back here once you've picked one.
+  - confidence: MEDIUM: Meta's docs confirm Sound Collection / 'Royalty-free' audio is usable by business accounts and Pages; no specific track verified (the catalogue needs a login, which isn't allowed)
+- **Soft as a dry pillow** · Loyalty Freak Music (backup (baked-in))
+  - link: https://archive.org/details/loyalty-freak-music-chill-for-real
+  - why: Chill, low-key bed for an informational post
+  - how: Not in the picker. Re-render with: reel/render_reel.py ... --track soft-as-a-dry-pillow (music baked in, -16 LUFS), then upload with no in-app sound
+  - licence: CC0 1.0 (reel/music/manifest.json, sha256-checked)
+  - confidence: HIGH for licence (CC0, commercial use OK, confirmed on archive.org + artist page); mood UNVERIFIED (nobody has listened yet); small risk of a false Content ID claim (artist FAQ)
+
+**TikTok picks:**
+
+- Chopin Nocturne No. 2 (Piano Mono) (https://www.tiktok.com/music/chopin-nocturne-no-2-piano-mono-6817665487665629186) · moshimo sound design
+  - why: Calm piano under a silent video or slides; no vocals under the text overlays [DataSocial: Cleared for business, no vocals]
+- Ain't Nobody Else Like You (https://www.tiktok.com/music/aint-nobody-else-like-you-6929011722951624705) · Cass Elliot
+  - why: Tender, wind-down mood [Octohog: Cleared, Oct 29 10:04 AM ET]
+- Coming Up Roses (https://www.tiktok.com/music/coming-up-roses-7613798254214187009) · Harry Styles
+  - why: Big-trend option if the calmer picks are missing in the picker [Octohog: Cleared, Oct 29 10:04 AM ET]
+
+Picks as of Nov 30, 2026, 2:30 PM ET
+
+_Only use sounds cleared for business use: TikTok's Commercial sounds list; on the Facebook Page only Sound Collection tracks tagged 'Royalty-free' (or the baked-in CC0 track); on Instagram only the songs listed here, added via their audio link, or the royalty-free backup._
+
+Captions: see `captions.md` (or the kit page).
