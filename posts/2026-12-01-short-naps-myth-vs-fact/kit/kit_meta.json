@@ -1,0 +1,60 @@
+{
+  "post": "2026-12-01-short-naps-myth-vs-fact",
+  "kind": "video",
+  "meta_reels_only": false,
+  "meta_reel": null,
+  "approval": {
+    "state": "approved",
+    "label": "Approved",
+    "source": "STATUS",
+    "note": ""
+  },
+  "conflicts": [],
+  "sounds_fingerprint": "9d71d243454d1a41",
+  "platforms": {
+    "tiktok": {
+      "date": "2026-12-01",
+      "time": "17:00",
+      "status": "Approved",
+      "posted": false,
+      "mode": "hand",
+      "url": ""
+    },
+    "ig": {
+      "date": "2026-12-01",
+      "time": "17:00",
+      "status": "Approved",
+      "posted": false,
+      "mode": "hand",
+      "url": ""
+    },
+    "fb": {
+      "date": "2026-12-01",
+      "time": "17:00",
+      "status": "Approved",
+      "posted": false,
+      "mode": "hand",
+      "url": ""
+    },
+    "yt": {
+      "date": "2026-12-01",
+      "time": "17:00",
+      "status": "Approved",
+      "posted": false,
+      "mode": "hand",
+      "url": ""
+    }
+  },
+  "files": {
+    "README.md": "ff64055dfba2e7e77aa03585bb27346610f256d40e86a340ce279bd1eb37563a",
+    "fb_caption.txt": "a5d6646efac6daec423276c163560764c1eaa8220f7c5694a9d2b94f4c280204",
+    "ig_caption.txt": "a5d6646efac6daec423276c163560764c1eaa8220f7c5694a9d2b94f4c280204",
+    "index.html": "a553763243694b9a297ccce20271ca4096206ae500521d583afe7745e44187d8",
+    "tiktok_caption.txt": "a5d6646efac6daec423276c163560764c1eaa8220f7c5694a9d2b94f4c280204",
+    "youtube_description.txt": "457e6c9ea205bf09f843e98600486f5ad02a28c159995919fd84c59f217bfd1b",
+    "youtube_title.txt": "dd56f81fb517ea9a3ec4aa1401de918b250cd7d4a2cde0b47ac2a3002941b3ab"
+  },
+  "refs": {
+    "reel_kit/reel.mp4": "ab41246056f94ae5bea962037a6790e63947154a251c9d83cd67faf830044601"
+  }
+}
