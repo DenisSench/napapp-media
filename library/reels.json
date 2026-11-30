@@ -1,6 +1,11 @@
 {
   "clips": [
     {
+      "id": "night-feed-club-ep1",
+      "title": "Night feed club ep1",
+      "url": "https://media.napapp.io/posts/2026-12-05-night-feed-club-ep1/reel_kit/reel.mp4"
+    },
+    {
       "id": "night-feed-kit-checklist",
       "title": "Night feed kit checklist",
       "url": "https://media.napapp.io/posts/2026-12-05-night-feed-kit-checklist/reel_kit/reel.mp4"
@@ -11,9 +16,19 @@
       "url": "https://media.napapp.io/posts/2026-12-04-daylight-for-better-nights/reel_kit/reel.mp4"
     },
     {
+      "id": "things-i-wish-i-knew-newborn-sleep",
+      "title": "Things i wish i knew newborn sleep",
+      "url": "https://media.napapp.io/posts/2026-12-04-things-i-wish-i-knew-newborn-sleep/reel_kit/reel.mp4"
+    },
+    {
       "id": "when-was-the-last-feed",
       "title": "When was the last feed",
       "url": "https://media.napapp.io/posts/2026-12-03-when-was-the-last-feed/reel_kit/reel.mp4"
+    },
+    {
+      "id": "which-night-baby-quiz",
+      "title": "Which night baby quiz",
+      "url": "https://media.napapp.io/posts/2026-12-03-which-night-baby-quiz/reel_kit/reel.mp4"
     },
     {
       "id": "first-morning-feed",
@@ -29,6 +44,11 @@
       "id": "crying-is-a-late-hunger-cue",
       "title": "Crying is a late hunger cue",
       "url": "https://media.napapp.io/posts/2026-12-01-crying-is-a-late-hunger-cue/reel_kit/reel.mp4"
+    },
+    {
+      "id": "short-naps-myth-vs-fact",
+      "title": "Short naps myth vs fact",
+      "url": "https://media.napapp.io/posts/2026-12-01-short-naps-myth-vs-fact/reel_kit/reel.mp4"
     },
     {
       "id": "daycare-naps-pov",
