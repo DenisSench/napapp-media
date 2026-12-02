@@ -1,0 +1,683 @@
+{
+  "foods": {
+    "apple": {
+      "name": "Maçã"
+    },
+    "apricot": {
+      "name": "Damasco"
+    },
+    "avocado": {
+      "name": "Abacate"
+    },
+    "banana": {
+      "name": "Banana"
+    },
+    "blackberries": {
+      "name": "Amoras"
+    },
+    "blueberries": {
+      "name": "Mirtilos"
+    },
+    "cherries": {
+      "name": "Cerejas"
+    },
+    "dates": {
+      "name": "Tâmaras"
+    },
+    "figs": {
+      "name": "Figos"
+    },
+    "grapes": {
+      "name": "Uvas"
+    },
+    "kiwi": {
+      "name": "Kiwi"
+    },
+    "mango": {
+      "name": "Manga"
+    },
+    "melon": {
+      "name": "Melão"
+    },
+    "nectarine": {
+      "name": "Nectarina"
+    },
+    "orange": {
+      "name": "Laranja"
+    },
+    "papaya": {
+      "name": "Mamão"
+    },
+    "peach": {
+      "name": "Pêssego"
+    },
+    "pear": {
+      "name": "Pera"
+    },
+    "pineapple": {
+      "name": "Abacaxi"
+    },
+    "plum": {
+      "name": "Ameixa"
+    },
+    "prunes": {
+      "name": "Ameixas secas"
+    },
+    "raspberries": {
+      "name": "Framboesas"
+    },
+    "strawberries": {
+      "name": "Morangos"
+    },
+    "watermelon": {
+      "name": "Melancia"
+    },
+    "asparagus": {
+      "name": "Aspargos"
+    },
+    "beet": {
+      "name": "Beterraba"
+    },
+    "bell-pepper": {
+      "name": "Pimentão"
+    },
+    "broccoli": {
+      "name": "Brócolis"
+    },
+    "butternut-squash": {
+      "name": "Abóbora-manteiga"
+    },
+    "cabbage": {
+      "name": "Repolho"
+    },
+    "carrot": {
+      "name": "Cenoura"
+    },
+    "cauliflower": {
+      "name": "Couve-flor"
+    },
+    "corn": {
+      "name": "Milho"
+    },
+    "cucumber": {
+      "name": "Pepino"
+    },
+    "eggplant": {
+      "name": "Berinjela"
+    },
+    "green-beans": {
+      "name": "Vagem"
+    },
+    "kale": {
+      "name": "Couve"
+    },
+    "mushrooms": {
+      "name": "Cogumelos"
+    },
+    "onion": {
+      "name": "Cebola"
+    },
+    "parsnip": {
+      "name": "Pastinaca"
+    },
+    "peas": {
+      "name": "Ervilhas"
+    },
+    "potato": {
+      "name": "Batata"
+    },
+    "pumpkin": {
+      "name": "Abóbora"
+    },
+    "spinach": {
+      "name": "Espinafre"
+    },
+    "sweet-potato": {
+      "name": "Batata-doce"
+    },
+    "tomato": {
+      "name": "Tomate"
+    },
+    "zucchini": {
+      "name": "Abobrinha"
+    },
+    "cassava": {
+      "name": "Mandioca"
+    },
+    "oats": {
+      "name": "Aveia"
+    },
+    "rice": {
+      "name": "Arroz"
+    },
+    "infant-cereal": {
+      "name": "Cereal infantil fortificado com ferro"
+    },
+    "quinoa": {
+      "name": "Quinoa"
+    },
+    "barley": {
+      "name": "Cevada"
+    },
+    "millet": {
+      "name": "Painço"
+    },
+    "buckwheat": {
+      "name": "Trigo-sarraceno"
+    },
+    "polenta": {
+      "name": "Polenta"
+    },
+    "bread": {
+      "name": "Pão"
+    },
+    "pasta": {
+      "name": "Macarrão"
+    },
+    "couscous": {
+      "name": "Cuscuz marroquino"
+    },
+    "pancakes": {
+      "name": "Panquecas"
+    },
+    "egg": {
+      "name": "Ovo"
+    },
+    "chicken": {
+      "name": "Frango"
+    },
+    "turkey": {
+      "name": "Peru"
+    },
+    "beef": {
+      "name": "Carne bovina"
+    },
+    "lamb": {
+      "name": "Cordeiro"
+    },
+    "pork": {
+      "name": "Carne de porco"
+    },
+    "liver": {
+      "name": "Fígado"
+    },
+    "tofu": {
+      "name": "Tofu"
+    },
+    "tempeh": {
+      "name": "Tempeh"
+    },
+    "edamame": {
+      "name": "Edamame"
+    },
+    "salmon": {
+      "name": "Salmão"
+    },
+    "cod": {
+      "name": "Bacalhau fresco"
+    },
+    "sardines": {
+      "name": "Sardinhas"
+    },
+    "tuna": {
+      "name": "Atum light"
+    },
+    "trout": {
+      "name": "Truta"
+    },
+    "shrimp": {
+      "name": "Camarão"
+    },
+    "yogurt": {
+      "name": "Iogurte"
+    },
+    "cheese": {
+      "name": "Queijo"
+    },
+    "cottage-cheese": {
+      "name": "Queijo cottage"
+    },
+    "ricotta": {
+      "name": "Ricota"
+    },
+    "butter": {
+      "name": "Manteiga"
+    },
+    "cow-milk": {
+      "name": "Leite de vaca (para beber)"
+    },
+    "lentils": {
+      "name": "Lentilhas"
+    },
+    "chickpeas": {
+      "name": "Grão-de-bico"
+    },
+    "black-beans": {
+      "name": "Feijão-preto"
+    },
+    "kidney-beans": {
+      "name": "Feijão-vermelho"
+    },
+    "white-beans": {
+      "name": "Feijão-branco"
+    },
+    "hummus": {
+      "name": "Homus"
+    },
+    "peanut-butter": {
+      "name": "Pasta de amendoim"
+    },
+    "almond-butter": {
+      "name": "Pasta de amêndoa"
+    },
+    "cashew-butter": {
+      "name": "Pasta de castanha-de-caju"
+    },
+    "ground-walnut": {
+      "name": "Noz moída"
+    },
+    "ground-hazelnut": {
+      "name": "Avelã moída"
+    },
+    "tahini": {
+      "name": "Tahine"
+    },
+    "chia": {
+      "name": "Sementes de chia"
+    },
+    "ground-flax": {
+      "name": "Linhaça moída"
+    },
+    "sunflower-butter": {
+      "name": "Pasta de semente de girassol"
+    },
+    "cinnamon": {
+      "name": "Canela"
+    },
+    "cumin": {
+      "name": "Cominho"
+    },
+    "garlic": {
+      "name": "Alho"
+    },
+    "honey": {
+      "name": "Mel"
+    }
+  },
+  "guides": {
+    "avocado": {
+      "watchFor": "Abacate firme, ainda verde, é mais difícil para o bebê. Espere até o abacate ceder com uma leve pressão.",
+      "stages": [
+        {
+          "label": "6–8 meses",
+          "text": "Amasse o abacate maduro até ficar liso, ou misture com leite materno ou fórmula para ficar mais mole."
+        },
+        {
+          "label": "9–11 meses",
+          "text": "Ofereça pedaços macios e maduros que se desmancham entre os dedos."
+        },
+        {
+          "label": "12 meses ou mais",
+          "text": "Cubos ou fatias pequenas na torrada, com o abacate maduro e macio."
+        }
+      ]
+    },
+    "banana": {
+      "watchFor": "Rodelas de banana são redondas e escorregadias. Corte no sentido do comprimento.",
+      "stages": [
+        {
+          "label": "6–8 meses",
+          "text": "Amasse a banana madura com um garfo até ficar lisa."
+        },
+        {
+          "label": "9–11 meses",
+          "text": "Fatias macias em tiras, cortadas no sentido do comprimento, ou pedaços pequenos."
+        },
+        {
+          "label": "12 meses ou mais",
+          "text": "Pedaços do tamanho de uma mordida, ou meia banana para segurar."
+        }
+      ]
+    },
+    "sweet-potato": {
+      "watchFor": "Pedaços duros ou mal cozidos são um risco de engasgo. Cozinhe até o garfo entrar sem forçar.",
+      "stages": [
+        {
+          "label": "6–8 meses",
+          "text": "Asse ou cozinhe no vapor até ficar bem macio e amasse até ficar liso."
+        },
+        {
+          "label": "9–11 meses",
+          "text": "Pedaços cozidos macios que se esmagam com leve pressão."
+        },
+        {
+          "label": "12 meses ou mais",
+          "text": "Fatias em cunha ou cubos macios da refeição da família."
+        }
+      ]
+    },
+    "carrot": {
+      "watchFor": "Pedaços de cenoura crua estão na lista de engasgo do CDC. Cozinhe sempre a cenoura até ficar macia, ou rale fino.",
+      "stages": [
+        {
+          "label": "6–8 meses",
+          "text": "Cozinhe no vapor ou ferva até ficar bem macia e triture ou amasse."
+        },
+        {
+          "label": "9–11 meses",
+          "text": "Palitos cozidos macios, ou pedaços pequenos que se desmancham entre os dedos."
+        },
+        {
+          "label": "12 meses ou mais",
+          "text": "Pedaços cozidos macios. Se for oferecer cenoura crua, rale fino."
+        }
+      ]
+    },
+    "broccoli": {
+      "watchFor": "Cozinhe no vapor até o talo ficar macio por inteiro.",
+      "stages": [
+        {
+          "label": "6–8 meses",
+          "text": "Cozinhe os floretes no vapor até ficarem bem macios e amasse ou triture."
+        },
+        {
+          "label": "9–11 meses",
+          "text": "Floretes macios no vapor, com o talo para segurar, ou pedaços pequenos."
+        },
+        {
+          "label": "12 meses ou mais",
+          "text": "Floretes cozidos macios, junto com a refeição da família."
+        }
+      ]
+    },
+    "apple": {
+      "watchFor": "Pedaços de maçã crua e dura estão na lista de engasgo do CDC. Cozinhe até ficar macia ou rale.",
+      "stages": [
+        {
+          "label": "6–8 meses",
+          "text": "Cozinhe a maçã descascada até ficar macia e amasse ou triture."
+        },
+        {
+          "label": "9–11 meses",
+          "text": "Fatias cozidas macias, ou maçã crua ralada fino."
+        },
+        {
+          "label": "12 meses ou mais",
+          "text": "Fatias finas ou maçã crua ralada fino. Pedaços cozidos são os mais fáceis."
+        }
+      ]
+    },
+    "pear": {
+      "watchFor": "Pera firme é dura como a maçã. Cozinhe a pera até ficar macia.",
+      "stages": [
+        {
+          "label": "6–8 meses",
+          "text": "Amasse a pera bem madura, ou cozinhe a pera mais firme até ficar macia."
+        },
+        {
+          "label": "9–11 meses",
+          "text": "Pedaços maduros e macios, ou fatias cozidas."
+        },
+        {
+          "label": "12 meses ou mais",
+          "text": "Pedaços pequenos de pera madura."
+        }
+      ]
+    },
+    "mango": {
+      "watchFor": "Retire o caroço e a casca dura.",
+      "stages": [
+        {
+          "label": "6–8 meses",
+          "text": "Amasse a manga madura, ou triture com leite materno ou fórmula."
+        },
+        {
+          "label": "9–11 meses",
+          "text": "Tiras maduras e macias, ou pedaços pequenos."
+        },
+        {
+          "label": "12 meses ou mais",
+          "text": "Cubos pequenos de manga madura."
+        }
+      ]
+    },
+    "blueberries": {
+      "watchFor": "Mirtilos inteiros estão na lista de engasgo do CDC. Amasse ou corte.",
+      "stages": [
+        {
+          "label": "6–8 meses",
+          "text": "Amasse ou achate cada mirtilo, ou triture até virar papinha."
+        },
+        {
+          "label": "9–11 meses",
+          "text": "Achate cada mirtilo entre os dedos, ou corte ao meio ou em quartos."
+        },
+        {
+          "label": "12 meses ou mais",
+          "text": "Corte ao meio ou em quartos até o bebê mastigar bem."
+        }
+      ]
+    },
+    "strawberries": {
+      "watchFor": "Morangos inteiros podem bloquear a passagem de ar. Fatie ou pique.",
+      "stages": [
+        {
+          "label": "6–8 meses",
+          "text": "Amasse os morangos maduros até ficarem lisos."
+        },
+        {
+          "label": "9–11 meses",
+          "text": "Fatias finas ou pedaços pequenos de morango maduro."
+        },
+        {
+          "label": "12 meses ou mais",
+          "text": "Pedaços pequenos ou fatias finas."
+        }
+      ]
+    },
+    "grapes": {
+      "watchFor": "Uvas inteiras ou sem corte estão na lista de engasgo do CDC para crianças pequenas.",
+      "stages": [
+        {
+          "label": "6–8 meses",
+          "text": "Não ofereça uvas inteiras. Se for oferecer uva, amasse sem a casca."
+        },
+        {
+          "label": "9–11 meses",
+          "text": "Corte cada uva em quartos, no sentido do comprimento."
+        },
+        {
+          "label": "12 meses ou mais",
+          "text": "Continue cortando as uvas em quartos, no sentido do comprimento."
+        }
+      ]
+    },
+    "oats": {
+      "watchFor": "Barras de granola e biscoitos de aveia estão na lista do CDC de alimentos a evitar para crianças pequenas.",
+      "stages": [
+        {
+          "label": "6–8 meses",
+          "text": "Cozinhe a aveia até ficar macia, triture ou amasse e deixe mais mole com leite materno, fórmula ou água."
+        },
+        {
+          "label": "9–11 meses",
+          "text": "Mingau mais grosso e com grumos, ou tiras macias de aveia assada."
+        },
+        {
+          "label": "12 meses ou mais",
+          "text": "Mingau com fruta macia misturada."
+        }
+      ]
+    },
+    "egg": {
+      "watchFor": "Ovo é um alergênico comum. Ofereça junto com outros alimentos e observe nas primeiras vezes.",
+      "stages": [
+        {
+          "label": "6–8 meses",
+          "text": "Cozinhe o ovo por completo. Amasse o ovo cozido ou faça um ovo mexido macio."
+        },
+        {
+          "label": "9–11 meses",
+          "text": "Pedaços macios de ovo mexido, ou tiras de omelete fina."
+        },
+        {
+          "label": "12 meses ou mais",
+          "text": "Ovo cozido picado ou ovo mexido da refeição da família."
+        }
+      ]
+    },
+    "peanut-butter": {
+      "watchFor": "Nunca ofereça amendoim inteiro ou picado, nem uma colherada de pasta de amendoim (lista de engasgo do CDC). Se o bebê tiver eczema grave ou alergia a ovo, converse com o pediatra antes.",
+      "stages": [
+        {
+          "label": "6–8 meses",
+          "text": "Dilua a pasta de amendoim cremosa com água morna, leite materno ou fórmula, ou misture numa papinha."
+        },
+        {
+          "label": "9–11 meses",
+          "text": "Passe uma camada fina em tiras de torrada ou misture no mingau."
+        },
+        {
+          "label": "12 meses ou mais",
+          "text": "Uma camada fina na torrada ou em biscoitos sem sementes."
+        }
+      ]
+    },
+    "salmon": {
+      "watchFor": "Peixe é um alergênico comum, e espinhas são um risco de engasgo. Confira cada pedaço.",
+      "stages": [
+        {
+          "label": "6–8 meses",
+          "text": "Cozinhe o salmão por completo, desfie ou amasse e confira as espinhas."
+        },
+        {
+          "label": "9–11 meses",
+          "text": "Lascas macias, bem conferidas para tirar as espinhas."
+        },
+        {
+          "label": "12 meses ou mais",
+          "text": "Lascas ou pedaços pequenos da refeição da família."
+        }
+      ]
+    },
+    "yogurt": {
+      "watchFor": "Leite e derivados são alergênicos comuns. O leite de vaca como bebida fica para os 12 meses. O iogurte pode ser oferecido antes (CDC).",
+      "stages": [
+        {
+          "label": "6–8 meses",
+          "text": "Iogurte natural, sem açúcar adicionado, na colher."
+        },
+        {
+          "label": "9–11 meses",
+          "text": "Iogurte natural, com fruta amassada misturada, se quiser."
+        },
+        {
+          "label": "12 meses ou mais",
+          "text": "Iogurte natural nas refeições ou nos lanches."
+        }
+      ]
+    },
+    "chicken": {
+      "watchFor": "Pedaços de carne duros ou grandes estão na lista de engasgo do CDC. Mantenha a carne úmida e bem picada.",
+      "stages": [
+        {
+          "label": "6–8 meses",
+          "text": "Cozinhe o frango por completo e triture ou amasse com um pouco de líquido."
+        },
+        {
+          "label": "9–11 meses",
+          "text": "Frango macio, bem desfiado ou moído."
+        },
+        {
+          "label": "12 meses ou mais",
+          "text": "Pedaços pequenos e macios."
+        }
+      ]
+    },
+    "beef": {
+      "watchFor": "Pedaços de carne duros ou grandes, salsichas e cachorro-quente estão na lista de engasgo do CDC.",
+      "stages": [
+        {
+          "label": "6–8 meses",
+          "text": "Cozinhe por completo e triture, ou amasse carne moída macia com um pouco de líquido."
+        },
+        {
+          "label": "9–11 meses",
+          "text": "Carne moída macia, ou pedaços desfiados bem macios."
+        },
+        {
+          "label": "12 meses ou mais",
+          "text": "Pedaços pequenos e macios, ou almôndegas macias."
+        }
+      ]
+    },
+    "bread": {
+      "watchFor": "Pães com sementes, pedaços de castanha ou grãos inteiros estão na lista de engasgo do CDC. Trigo é um alergênico comum.",
+      "stages": [
+        {
+          "label": "6–8 meses",
+          "text": "Espere para oferecer pão até o bebê lidar bem com texturas amassadas e macias. Depois, tente tiras finas levemente tostadas."
+        },
+        {
+          "label": "9–11 meses",
+          "text": "Tiras levemente tostadas, com uma camada fina por cima."
+        },
+        {
+          "label": "12 meses ou mais",
+          "text": "Pedaços pequenos de pão macio ou de torrada."
+        }
+      ]
+    },
+    "pasta": {
+      "watchFor": "Trigo é um alergênico comum. Ofereça junto com outros alimentos.",
+      "stages": [
+        {
+          "label": "6–8 meses",
+          "text": "Cozinhe o macarrão pequeno até ficar bem macio e amasse com molho."
+        },
+        {
+          "label": "9–11 meses",
+          "text": "Formatos pequenos ou pedaços curtos, bem cozidos e macios."
+        },
+        {
+          "label": "12 meses ou mais",
+          "text": "Macarrão da refeição da família, em pedaços pequenos."
+        }
+      ]
+    },
+    "tofu": {
+      "watchFor": "Soja é um alergênico comum. Ofereça junto com outros alimentos.",
+      "stages": [
+        {
+          "label": "6–8 meses",
+          "text": "Amasse o tofu macio ou o tofu de seda até ficar liso."
+        },
+        {
+          "label": "9–11 meses",
+          "text": "Cubos ou tiras de tofu firme, cozido e macio."
+        },
+        {
+          "label": "12 meses ou mais",
+          "text": "Cubos pequenos da refeição da família."
+        }
+      ]
+    },
+    "lentils": {
+      "watchFor": "Cozinhe as lentilhas até desmancharem. Feijões inteiros estão na lista de engasgo do CDC, então amasse os feijões também.",
+      "stages": [
+        {
+          "label": "6–8 meses",
+          "text": "Cozinhe as lentilhas vermelhas até ficarem bem macias e amasse até ficarem lisas."
+        },
+        {
+          "label": "9–11 meses",
+          "text": "Lentilhas cozidas e macias, levemente amassadas."
+        },
+        {
+          "label": "12 meses ou mais",
+          "text": "Lentilhas macias em refeições da família, como dal ou sopa."
+        }
+      ]
+    }
+  }
+}
