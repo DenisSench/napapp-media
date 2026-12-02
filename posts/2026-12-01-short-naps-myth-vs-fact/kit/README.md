@@ -5,7 +5,7 @@ Approval: Approved (one approval for all platforms)
 
 Asset: ../reel_kit/reel.mp4
 
-## YouTube Shorts · Tue Dec 1, 5:00 PM ET · Hand-post
+## YouTube Shorts · Sun Dec 6, 12:00 PM ET · Hand-post
 
 upload the 9:16 reel as a Short to @getnapapp by hand (paste the title and description from the kit)
 
@@ -29,7 +29,7 @@ Growth spurts, teething and illness can all affect how a baby sleeps (NHS).
 Save this and follow for more tips. Napapp logs sleep and feeds in one tap. Link in bio.
 ```
 
-## TikTok · Tue Dec 1, 5:00 PM ET · Hand-post
+## TikTok · Sun Dec 6, 12:00 PM ET · Hand-post
 
 video posted by you by hand (no inbox draft for video slots)
 
@@ -53,7 +53,7 @@ Save this and follow for more tips. Napapp logs sleep and feeds in one tap. Link
 #newmom #newborn #napapp #napmyths
 ```
 
-## Instagram · Tue Dec 1, 5:00 PM ET · Hand-post
+## Instagram · Sun Dec 6, 12:00 PM ET · Hand-post
 
 Reel posted by you by hand
 
@@ -75,7 +75,7 @@ Save this and follow for more tips. Napapp logs sleep and feeds in one tap. Link
 #newmom #newborn #napapp #napmyths
 ```
 
-## Facebook · Tue Dec 1, 5:00 PM ET · Hand-post
+## Facebook · Sun Dec 6, 12:00 PM ET · Hand-post
 
 Reel posted by you by hand
 
