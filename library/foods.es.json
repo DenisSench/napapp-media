@@ -1,0 +1,683 @@
+{
+  "foods": {
+    "apple": {
+      "name": "Manzana"
+    },
+    "apricot": {
+      "name": "Chabacano"
+    },
+    "avocado": {
+      "name": "Aguacate"
+    },
+    "banana": {
+      "name": "Plátano"
+    },
+    "blackberries": {
+      "name": "Zarzamoras"
+    },
+    "blueberries": {
+      "name": "Arándanos"
+    },
+    "cherries": {
+      "name": "Cerezas"
+    },
+    "dates": {
+      "name": "Dátiles"
+    },
+    "figs": {
+      "name": "Higos"
+    },
+    "grapes": {
+      "name": "Uvas"
+    },
+    "kiwi": {
+      "name": "Kiwi"
+    },
+    "mango": {
+      "name": "Mango"
+    },
+    "melon": {
+      "name": "Melón"
+    },
+    "nectarine": {
+      "name": "Nectarina"
+    },
+    "orange": {
+      "name": "Naranja"
+    },
+    "papaya": {
+      "name": "Papaya"
+    },
+    "peach": {
+      "name": "Durazno"
+    },
+    "pear": {
+      "name": "Pera"
+    },
+    "pineapple": {
+      "name": "Piña"
+    },
+    "plum": {
+      "name": "Ciruela"
+    },
+    "prunes": {
+      "name": "Ciruelas pasas"
+    },
+    "raspberries": {
+      "name": "Frambuesas"
+    },
+    "strawberries": {
+      "name": "Fresas"
+    },
+    "watermelon": {
+      "name": "Sandía"
+    },
+    "asparagus": {
+      "name": "Espárrago"
+    },
+    "beet": {
+      "name": "Betabel"
+    },
+    "bell-pepper": {
+      "name": "Pimiento morrón"
+    },
+    "broccoli": {
+      "name": "Brócoli"
+    },
+    "butternut-squash": {
+      "name": "Calabaza"
+    },
+    "cabbage": {
+      "name": "Repollo"
+    },
+    "carrot": {
+      "name": "Zanahoria"
+    },
+    "cauliflower": {
+      "name": "Coliflor"
+    },
+    "corn": {
+      "name": "Elote"
+    },
+    "cucumber": {
+      "name": "Pepino"
+    },
+    "eggplant": {
+      "name": "Berenjena"
+    },
+    "green-beans": {
+      "name": "Ejotes"
+    },
+    "kale": {
+      "name": "Col rizada"
+    },
+    "mushrooms": {
+      "name": "Champiñones"
+    },
+    "onion": {
+      "name": "Cebolla"
+    },
+    "parsnip": {
+      "name": "Chirivía"
+    },
+    "peas": {
+      "name": "Chícharos"
+    },
+    "potato": {
+      "name": "Papa"
+    },
+    "pumpkin": {
+      "name": "Calabaza de Castilla"
+    },
+    "spinach": {
+      "name": "Espinaca"
+    },
+    "sweet-potato": {
+      "name": "Camote"
+    },
+    "tomato": {
+      "name": "Tomate"
+    },
+    "zucchini": {
+      "name": "Calabacita"
+    },
+    "cassava": {
+      "name": "Yuca"
+    },
+    "oats": {
+      "name": "Avena"
+    },
+    "rice": {
+      "name": "Arroz"
+    },
+    "infant-cereal": {
+      "name": "Cereal fortificado con hierro"
+    },
+    "quinoa": {
+      "name": "Quinoa"
+    },
+    "barley": {
+      "name": "Cebada"
+    },
+    "millet": {
+      "name": "Mijo"
+    },
+    "buckwheat": {
+      "name": "Trigo sarraceno"
+    },
+    "polenta": {
+      "name": "Polenta"
+    },
+    "bread": {
+      "name": "Pan"
+    },
+    "pasta": {
+      "name": "Pasta"
+    },
+    "couscous": {
+      "name": "Cuscús"
+    },
+    "pancakes": {
+      "name": "Hot cakes"
+    },
+    "egg": {
+      "name": "Huevo"
+    },
+    "chicken": {
+      "name": "Pollo"
+    },
+    "turkey": {
+      "name": "Pavo"
+    },
+    "beef": {
+      "name": "Carne de res"
+    },
+    "lamb": {
+      "name": "Cordero"
+    },
+    "pork": {
+      "name": "Cerdo"
+    },
+    "liver": {
+      "name": "Hígado"
+    },
+    "tofu": {
+      "name": "Tofu"
+    },
+    "tempeh": {
+      "name": "Tempeh"
+    },
+    "edamame": {
+      "name": "Edamame"
+    },
+    "salmon": {
+      "name": "Salmón"
+    },
+    "cod": {
+      "name": "Bacalao"
+    },
+    "sardines": {
+      "name": "Sardinas"
+    },
+    "tuna": {
+      "name": "Atún claro"
+    },
+    "trout": {
+      "name": "Trucha"
+    },
+    "shrimp": {
+      "name": "Camarón"
+    },
+    "yogurt": {
+      "name": "Yogur"
+    },
+    "cheese": {
+      "name": "Queso"
+    },
+    "cottage-cheese": {
+      "name": "Queso cottage"
+    },
+    "ricotta": {
+      "name": "Ricotta"
+    },
+    "butter": {
+      "name": "Mantequilla"
+    },
+    "cow-milk": {
+      "name": "Leche de vaca (para beber)"
+    },
+    "lentils": {
+      "name": "Lentejas"
+    },
+    "chickpeas": {
+      "name": "Garbanzos"
+    },
+    "black-beans": {
+      "name": "Frijoles negros"
+    },
+    "kidney-beans": {
+      "name": "Frijoles rojos"
+    },
+    "white-beans": {
+      "name": "Frijoles blancos"
+    },
+    "hummus": {
+      "name": "Hummus"
+    },
+    "peanut-butter": {
+      "name": "Crema de cacahuate"
+    },
+    "almond-butter": {
+      "name": "Crema de almendra"
+    },
+    "cashew-butter": {
+      "name": "Crema de nuez de la India"
+    },
+    "ground-walnut": {
+      "name": "Nuez de Castilla molida"
+    },
+    "ground-hazelnut": {
+      "name": "Avellana molida"
+    },
+    "tahini": {
+      "name": "Tahini"
+    },
+    "chia": {
+      "name": "Semillas de chía"
+    },
+    "ground-flax": {
+      "name": "Linaza molida"
+    },
+    "sunflower-butter": {
+      "name": "Crema de semilla de girasol"
+    },
+    "cinnamon": {
+      "name": "Canela"
+    },
+    "cumin": {
+      "name": "Comino"
+    },
+    "garlic": {
+      "name": "Ajo"
+    },
+    "honey": {
+      "name": "Miel"
+    }
+  },
+  "guides": {
+    "avocado": {
+      "watchFor": "El aguacate firme y poco maduro es más difícil de manejar. Espera a que ceda con una presión suave.",
+      "stages": [
+        {
+          "label": "6–8 meses",
+          "text": "Tritura el aguacate maduro hasta que quede liso, o aligéralo con leche materna o fórmula."
+        },
+        {
+          "label": "9–11 meses",
+          "text": "Ofrécele trozos maduros y blandos que se aplasten con facilidad entre tus dedos."
+        },
+        {
+          "label": "12 meses en adelante",
+          "text": "Cubos o rebanadas pequeñas sobre pan tostado, siempre que esté maduro y blando."
+        }
+      ]
+    },
+    "banana": {
+      "watchFor": "Las rodajas de plátano quedan redondas y resbalosas. Córtalas a lo largo.",
+      "stages": [
+        {
+          "label": "6–8 meses",
+          "text": "Tritura el plátano maduro con un tenedor hasta que quede liso."
+        },
+        {
+          "label": "9–11 meses",
+          "text": "Rebanadas blandas cortadas a lo largo, en tiras, o trozos pequeños."
+        },
+        {
+          "label": "12 meses en adelante",
+          "text": "Trozos del tamaño de un bocado, o medio plátano para tomar con la mano."
+        }
+      ]
+    },
+    "sweet-potato": {
+      "watchFor": "Los trozos duros o poco cocidos son un riesgo de atragantamiento. Cocina hasta que el tenedor entre sin empujar.",
+      "stages": [
+        {
+          "label": "6–8 meses",
+          "text": "Hornéalo o cocínalo al vapor hasta que quede muy blando; luego tritúralo hasta que quede liso."
+        },
+        {
+          "label": "9–11 meses",
+          "text": "Trozos bien cocidos que se aplasten con una presión ligera."
+        },
+        {
+          "label": "12 meses en adelante",
+          "text": "Gajos o cubos blandos de la comida familiar."
+        }
+      ]
+    },
+    "carrot": {
+      "watchFor": "Los trozos de zanahoria cruda están en la lista de atragantamiento de los CDC. Cocínala siempre hasta que quede blanda, o rállala fino.",
+      "stages": [
+        {
+          "label": "6–8 meses",
+          "text": "Cocínala al vapor o hervida hasta que quede muy blanda; luego licúala o tritúrala."
+        },
+        {
+          "label": "9–11 meses",
+          "text": "Palitos bien cocidos, o trozos pequeños que se aplasten con facilidad."
+        },
+        {
+          "label": "12 meses en adelante",
+          "text": "Trozos bien cocidos. Si la ofreces cruda, rállala fino."
+        }
+      ]
+    },
+    "broccoli": {
+      "watchFor": "Cocínalo al vapor hasta que el tallo quede blando por completo.",
+      "stages": [
+        {
+          "label": "6–8 meses",
+          "text": "Cocina los floretes al vapor hasta que queden muy blandos, y tritúralos o licúalos."
+        },
+        {
+          "label": "9–11 meses",
+          "text": "Floretes blandos al vapor, con un tallo para tomar, o trozos pequeños."
+        },
+        {
+          "label": "12 meses en adelante",
+          "text": "Floretes bien cocidos, junto con la comida familiar."
+        }
+      ]
+    },
+    "apple": {
+      "watchFor": "Los trozos de manzana cruda y dura están en la lista de atragantamiento de los CDC. Cocínala hasta que quede blanda, o rállala.",
+      "stages": [
+        {
+          "label": "6–8 meses",
+          "text": "Cocina la manzana pelada hasta que quede blanda, y tritúrala o licúala."
+        },
+        {
+          "label": "9–11 meses",
+          "text": "Rebanadas blandas ya cocidas, o manzana cruda rallada fino."
+        },
+        {
+          "label": "12 meses en adelante",
+          "text": "Rebanadas delgadas, o manzana cruda rallada fino. Los trozos cocidos son los más fáciles."
+        }
+      ]
+    },
+    "pear": {
+      "watchFor": "La pera firme está dura, como la manzana. Cocínala hasta que quede blanda.",
+      "stages": [
+        {
+          "label": "6–8 meses",
+          "text": "Tritura la pera bien madura, o cocina la que esté más firme hasta que quede blanda."
+        },
+        {
+          "label": "9–11 meses",
+          "text": "Trozos maduros y blandos, o rebanadas cocidas."
+        },
+        {
+          "label": "12 meses en adelante",
+          "text": "Trozos pequeños de pera madura."
+        }
+      ]
+    },
+    "mango": {
+      "watchFor": "Quita el hueso y la cáscara dura.",
+      "stages": [
+        {
+          "label": "6–8 meses",
+          "text": "Tritura el mango maduro, o licúalo con leche materna o fórmula."
+        },
+        {
+          "label": "9–11 meses",
+          "text": "Tiras maduras y blandas, o trozos pequeños."
+        },
+        {
+          "label": "12 meses en adelante",
+          "text": "Cubos pequeños de mango maduro."
+        }
+      ]
+    },
+    "blueberries": {
+      "watchFor": "Los arándanos enteros están en la lista de atragantamiento de los CDC. Aplástalos o córtalos.",
+      "stages": [
+        {
+          "label": "6–8 meses",
+          "text": "Tritura o aplasta cada arándano, o licúalos en papilla."
+        },
+        {
+          "label": "9–11 meses",
+          "text": "Aplasta cada arándano entre tus dedos, o córtalo por la mitad o en cuartos."
+        },
+        {
+          "label": "12 meses en adelante",
+          "text": "Córtalos por la mitad o en cuartos hasta que tu bebé mastique bien."
+        }
+      ]
+    },
+    "strawberries": {
+      "watchFor": "Las fresas enteras pueden obstruir la vía respiratoria. Córtalas en rebanadas o pícalas.",
+      "stages": [
+        {
+          "label": "6–8 meses",
+          "text": "Tritura las fresas maduras hasta que queden lisas."
+        },
+        {
+          "label": "9–11 meses",
+          "text": "Rebanadas delgadas o trozos pequeños de fresas maduras."
+        },
+        {
+          "label": "12 meses en adelante",
+          "text": "Trozos pequeños o rebanadas delgadas."
+        }
+      ]
+    },
+    "grapes": {
+      "watchFor": "Las uvas enteras o sin cortar están en la lista de atragantamiento de los CDC para niños pequeños.",
+      "stages": [
+        {
+          "label": "6–8 meses",
+          "text": "No ofrezcas uvas enteras. Si ofreces uva, tritúrala sin la cáscara."
+        },
+        {
+          "label": "9–11 meses",
+          "text": "Corta cada uva en cuartos, a lo largo."
+        },
+        {
+          "label": "12 meses en adelante",
+          "text": "Sigue cortando cada uva en cuartos, a lo largo."
+        }
+      ]
+    },
+    "oats": {
+      "watchFor": "Las barras de granola y las galletas de avena están en la lista de alimentos a evitar de los CDC para niños pequeños.",
+      "stages": [
+        {
+          "label": "6–8 meses",
+          "text": "Cocina la avena hasta que quede blanda y licúala o tritúrala, aligerada con leche materna, fórmula o agua."
+        },
+        {
+          "label": "9–11 meses",
+          "text": "Avena más espesa y con grumos, o tiras blandas de avena al horno."
+        },
+        {
+          "label": "12 meses en adelante",
+          "text": "Avena con fruta blanda mezclada."
+        }
+      ]
+    },
+    "egg": {
+      "watchFor": "El huevo es un alérgeno común. Ofrécelo junto con otros alimentos y observa las primeras veces.",
+      "stages": [
+        {
+          "label": "6–8 meses",
+          "text": "Cocina el huevo por completo, sin partes crudas. Tritura el huevo duro, o prepáralo revuelto y blando."
+        },
+        {
+          "label": "9–11 meses",
+          "text": "Trozos de huevo revuelto y blando, o tiras de una tortilla francesa delgada."
+        },
+        {
+          "label": "12 meses en adelante",
+          "text": "Huevo duro picado, o huevo revuelto de la comida familiar."
+        }
+      ]
+    },
+    "peanut-butter": {
+      "watchFor": "Nunca ofrezcas cacahuates enteros ni picados, ni una cucharada de crema de cacahuate (lista de atragantamiento de los CDC). Si tu bebé tiene eccema grave o alergia al huevo, habla primero con tu pediatra.",
+      "stages": [
+        {
+          "label": "6–8 meses",
+          "text": "Diluye la crema de cacahuate cremosa con agua tibia, leche materna o fórmula, o mézclala en una papilla."
+        },
+        {
+          "label": "9–11 meses",
+          "text": "Úntala en una capa delgada sobre tiras de pan tostado, o mézclala en la avena."
+        },
+        {
+          "label": "12 meses en adelante",
+          "text": "Una capa delgada sobre pan tostado o galletas saladas sin semillas."
+        }
+      ]
+    },
+    "salmon": {
+      "watchFor": "El pescado es un alérgeno común, y las espinas son un riesgo de atragantamiento. Revisa cada trozo.",
+      "stages": [
+        {
+          "label": "6–8 meses",
+          "text": "Cocina el salmón por completo y desmenúzalo o tritúralo, revisando que no tenga espinas."
+        },
+        {
+          "label": "9–11 meses",
+          "text": "Lascas blandas, revisadas con cuidado para quitar las espinas."
+        },
+        {
+          "label": "12 meses en adelante",
+          "text": "Lascas o trozos pequeños de la comida familiar."
+        }
+      ]
+    },
+    "yogurt": {
+      "watchFor": "Los lácteos son un alérgeno común. La leche de vaca como bebida espera hasta los 12 meses; el yogur está bien antes (CDC).",
+      "stages": [
+        {
+          "label": "6–8 meses",
+          "text": "Yogur natural sin azúcar añadida, con cuchara."
+        },
+        {
+          "label": "9–11 meses",
+          "text": "Yogur natural; si quieres, con fruta triturada."
+        },
+        {
+          "label": "12 meses en adelante",
+          "text": "Yogur natural en las comidas o las colaciones."
+        }
+      ]
+    },
+    "chicken": {
+      "watchFor": "Los trozos de carne duros o grandes están en la lista de atragantamiento de los CDC. Mantén la carne jugosa y pícala fino.",
+      "stages": [
+        {
+          "label": "6–8 meses",
+          "text": "Cocina el pollo por completo y licúalo o tritúralo con un poco de líquido."
+        },
+        {
+          "label": "9–11 meses",
+          "text": "Pollo blando, deshebrado fino o molido."
+        },
+        {
+          "label": "12 meses en adelante",
+          "text": "Trozos pequeños y suaves."
+        }
+      ]
+    },
+    "beef": {
+      "watchFor": "Los trozos de carne duros o grandes, los hot dogs y las salchichas están en la lista de atragantamiento de los CDC.",
+      "stages": [
+        {
+          "label": "6–8 meses",
+          "text": "Cocina la carne por completo y licúala, o usa carne molida suave, triturada con un poco de líquido."
+        },
+        {
+          "label": "9–11 meses",
+          "text": "Carne molida suave, o trozos muy tiernos y deshebrados."
+        },
+        {
+          "label": "12 meses en adelante",
+          "text": "Trozos pequeños y tiernos, o albóndigas blandas."
+        }
+      ]
+    },
+    "bread": {
+      "watchFor": "El pan con semillas, trozos de frutos secos o granos enteros está en la lista de atragantamiento de los CDC. El trigo es un alérgeno común.",
+      "stages": [
+        {
+          "label": "6–8 meses",
+          "text": "Espera con el pan hasta que tu bebé maneje texturas blandas y trituradas. Luego prueba tiras delgadas, apenas tostadas."
+        },
+        {
+          "label": "9–11 meses",
+          "text": "Tiras apenas tostadas, con una capa delgada."
+        },
+        {
+          "label": "12 meses en adelante",
+          "text": "Trozos pequeños de pan blando o de pan tostado."
+        }
+      ]
+    },
+    "pasta": {
+      "watchFor": "El trigo es un alérgeno común. Ofrécela junto con otros alimentos.",
+      "stages": [
+        {
+          "label": "6–8 meses",
+          "text": "Cocina la pasta pequeña hasta que quede muy blanda y tritúrala con salsa."
+        },
+        {
+          "label": "9–11 meses",
+          "text": "Figuras pequeñas bien cocidas, o trozos cortos y blandos."
+        },
+        {
+          "label": "12 meses en adelante",
+          "text": "Pasta de la comida familiar, cortada en trozos pequeños."
+        }
+      ]
+    },
+    "tofu": {
+      "watchFor": "La soya es un alérgeno común. Ofrécelo junto con otros alimentos.",
+      "stages": [
+        {
+          "label": "6–8 meses",
+          "text": "Tritura el tofu blando o sedoso hasta que quede liso."
+        },
+        {
+          "label": "9–11 meses",
+          "text": "Cubos o tiras blandas de tofu firme, ya cocido."
+        },
+        {
+          "label": "12 meses en adelante",
+          "text": "Cubos pequeños de la comida familiar."
+        }
+      ]
+    },
+    "lentils": {
+      "watchFor": "Cocina las lentejas hasta que se deshagan. Los frijoles enteros están en la lista de atragantamiento de los CDC, así que tritúralos también.",
+      "stages": [
+        {
+          "label": "6–8 meses",
+          "text": "Cocina las lentejas rojas hasta que queden muy blandas y tritúralas hasta que queden lisas."
+        },
+        {
+          "label": "9–11 meses",
+          "text": "Lentejas bien cocidas, ligeramente trituradas."
+        },
+        {
+          "label": "12 meses en adelante",
+          "text": "Lentejas blandas en comidas familiares, como dal o sopa."
+        }
+      ]
+    }
+  }
+}
