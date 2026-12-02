@@ -29,7 +29,7 @@ A quiet wind-down and the same bedtime each night help them know what to expect 
 Save this and follow for more tips. Napapp logs sleep and feeds in one tap. Link in bio.
 ```
 
-## TikTok · Mon Nov 30, 5:00 PM ET · Hand-post
+## TikTok · Mon Nov 30, 5:00 PM ET · Hand-post · POSTED
 
 video posted by you by hand (no inbox draft for video slots)
 
