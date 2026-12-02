@@ -1,0 +1,683 @@
+{
+  "foods": {
+    "apple": {
+      "name": "Pomme"
+    },
+    "apricot": {
+      "name": "Abricot"
+    },
+    "avocado": {
+      "name": "Avocat"
+    },
+    "banana": {
+      "name": "Banane"
+    },
+    "blackberries": {
+      "name": "Mûres"
+    },
+    "blueberries": {
+      "name": "Myrtilles"
+    },
+    "cherries": {
+      "name": "Cerises"
+    },
+    "dates": {
+      "name": "Dattes"
+    },
+    "figs": {
+      "name": "Figues"
+    },
+    "grapes": {
+      "name": "Raisins"
+    },
+    "kiwi": {
+      "name": "Kiwi"
+    },
+    "mango": {
+      "name": "Mangue"
+    },
+    "melon": {
+      "name": "Melon"
+    },
+    "nectarine": {
+      "name": "Nectarine"
+    },
+    "orange": {
+      "name": "Orange"
+    },
+    "papaya": {
+      "name": "Papaye"
+    },
+    "peach": {
+      "name": "Pêche"
+    },
+    "pear": {
+      "name": "Poire"
+    },
+    "pineapple": {
+      "name": "Ananas"
+    },
+    "plum": {
+      "name": "Prune"
+    },
+    "prunes": {
+      "name": "Pruneaux"
+    },
+    "raspberries": {
+      "name": "Framboises"
+    },
+    "strawberries": {
+      "name": "Fraises"
+    },
+    "watermelon": {
+      "name": "Pastèque"
+    },
+    "asparagus": {
+      "name": "Asperge"
+    },
+    "beet": {
+      "name": "Betterave"
+    },
+    "bell-pepper": {
+      "name": "Poivron"
+    },
+    "broccoli": {
+      "name": "Brocoli"
+    },
+    "butternut-squash": {
+      "name": "Courge"
+    },
+    "cabbage": {
+      "name": "Chou"
+    },
+    "carrot": {
+      "name": "Carotte"
+    },
+    "cauliflower": {
+      "name": "Chou-fleur"
+    },
+    "corn": {
+      "name": "Maïs"
+    },
+    "cucumber": {
+      "name": "Concombre"
+    },
+    "eggplant": {
+      "name": "Aubergine"
+    },
+    "green-beans": {
+      "name": "Haricots verts"
+    },
+    "kale": {
+      "name": "Chou kale"
+    },
+    "mushrooms": {
+      "name": "Champignons"
+    },
+    "onion": {
+      "name": "Oignon"
+    },
+    "parsnip": {
+      "name": "Panais"
+    },
+    "peas": {
+      "name": "Petits pois"
+    },
+    "potato": {
+      "name": "Pomme de terre"
+    },
+    "pumpkin": {
+      "name": "Potiron"
+    },
+    "spinach": {
+      "name": "Épinards"
+    },
+    "sweet-potato": {
+      "name": "Patate douce"
+    },
+    "tomato": {
+      "name": "Tomate"
+    },
+    "zucchini": {
+      "name": "Courgette"
+    },
+    "cassava": {
+      "name": "Manioc"
+    },
+    "oats": {
+      "name": "Avoine"
+    },
+    "rice": {
+      "name": "Riz"
+    },
+    "infant-cereal": {
+      "name": "Céréales enrichies en fer"
+    },
+    "quinoa": {
+      "name": "Quinoa"
+    },
+    "barley": {
+      "name": "Orge"
+    },
+    "millet": {
+      "name": "Millet"
+    },
+    "buckwheat": {
+      "name": "Sarrasin"
+    },
+    "polenta": {
+      "name": "Polenta"
+    },
+    "bread": {
+      "name": "Pain"
+    },
+    "pasta": {
+      "name": "Pâtes"
+    },
+    "couscous": {
+      "name": "Couscous"
+    },
+    "pancakes": {
+      "name": "Pancakes"
+    },
+    "egg": {
+      "name": "Œuf"
+    },
+    "chicken": {
+      "name": "Poulet"
+    },
+    "turkey": {
+      "name": "Dinde"
+    },
+    "beef": {
+      "name": "Bœuf"
+    },
+    "lamb": {
+      "name": "Agneau"
+    },
+    "pork": {
+      "name": "Porc"
+    },
+    "liver": {
+      "name": "Foie"
+    },
+    "tofu": {
+      "name": "Tofu"
+    },
+    "tempeh": {
+      "name": "Tempeh"
+    },
+    "edamame": {
+      "name": "Edamame"
+    },
+    "salmon": {
+      "name": "Saumon"
+    },
+    "cod": {
+      "name": "Cabillaud"
+    },
+    "sardines": {
+      "name": "Sardines"
+    },
+    "tuna": {
+      "name": "Thon listao"
+    },
+    "trout": {
+      "name": "Truite"
+    },
+    "shrimp": {
+      "name": "Crevette"
+    },
+    "yogurt": {
+      "name": "Yaourt"
+    },
+    "cheese": {
+      "name": "Fromage"
+    },
+    "cottage-cheese": {
+      "name": "Cottage cheese"
+    },
+    "ricotta": {
+      "name": "Ricotta"
+    },
+    "butter": {
+      "name": "Beurre"
+    },
+    "cow-milk": {
+      "name": "Lait de vache (à boire)"
+    },
+    "lentils": {
+      "name": "Lentilles"
+    },
+    "chickpeas": {
+      "name": "Pois chiches"
+    },
+    "black-beans": {
+      "name": "Haricots noirs"
+    },
+    "kidney-beans": {
+      "name": "Haricots rouges"
+    },
+    "white-beans": {
+      "name": "Haricots blancs"
+    },
+    "hummus": {
+      "name": "Houmous"
+    },
+    "peanut-butter": {
+      "name": "Beurre de cacahuète"
+    },
+    "almond-butter": {
+      "name": "Beurre d’amande"
+    },
+    "cashew-butter": {
+      "name": "Beurre de noix de cajou"
+    },
+    "ground-walnut": {
+      "name": "Noix moulue"
+    },
+    "ground-hazelnut": {
+      "name": "Noisette moulue"
+    },
+    "tahini": {
+      "name": "Tahini"
+    },
+    "chia": {
+      "name": "Graines de chia"
+    },
+    "ground-flax": {
+      "name": "Lin moulu"
+    },
+    "sunflower-butter": {
+      "name": "Beurre de graines de tournesol"
+    },
+    "cinnamon": {
+      "name": "Cannelle"
+    },
+    "cumin": {
+      "name": "Cumin"
+    },
+    "garlic": {
+      "name": "Ail"
+    },
+    "honey": {
+      "name": "Miel"
+    }
+  },
+  "guides": {
+    "avocado": {
+      "watchFor": "L’avocat ferme, pas assez mûr, se mange moins facilement. Attendez qu’il cède sous une légère pression.",
+      "stages": [
+        {
+          "label": "6–8 mois",
+          "text": "Écrasez l’avocat mûr jusqu’à une texture lisse, ou délayez-le avec du lait maternel ou du lait infantile."
+        },
+        {
+          "label": "9–11 mois",
+          "text": "Proposez des morceaux mous et mûrs qui s’écrasent facilement entre les doigts."
+        },
+        {
+          "label": "12 mois et plus",
+          "text": "Petits cubes ou tranches sur du pain grillé, tant que l’avocat est mûr et mou."
+        }
+      ]
+    },
+    "banana": {
+      "watchFor": "Les rondelles de banane peuvent être rondes et glissantes. Coupez-les plutôt dans la longueur.",
+      "stages": [
+        {
+          "label": "6–8 mois",
+          "text": "Écrasez la banane mûre à la fourchette, jusqu’à une texture lisse."
+        },
+        {
+          "label": "9–11 mois",
+          "text": "Tranches tendres coupées en bâtonnets dans la longueur, ou petits morceaux."
+        },
+        {
+          "label": "12 mois et plus",
+          "text": "Morceaux de la taille d’une bouchée, ou une demi-banane à tenir."
+        }
+      ]
+    },
+    "sweet-potato": {
+      "watchFor": "Les morceaux durs ou pas assez cuits présentent un risque d’étouffement. Cuisez jusqu’à ce qu’une fourchette s’enfonce sans forcer.",
+      "stages": [
+        {
+          "label": "6–8 mois",
+          "text": "Cuisez au four ou à la vapeur jusqu’à ce que ce soit très mou, puis écrasez en purée lisse."
+        },
+        {
+          "label": "9–11 mois",
+          "text": "Morceaux cuits et tendres qui s’écrasent sous une légère pression."
+        },
+        {
+          "label": "12 mois et plus",
+          "text": "Quartiers ou cubes tendres, pris dans le repas familial."
+        }
+      ]
+    },
+    "carrot": {
+      "watchFor": "Les morceaux de carotte crue figurent sur la liste du CDC des aliments à risque d’étouffement. Cuisez toujours la carotte pour qu’elle soit tendre, ou râpez-la finement.",
+      "stages": [
+        {
+          "label": "6–8 mois",
+          "text": "Cuisez à la vapeur ou à l’eau jusqu’à ce que ce soit très mou, puis mixez ou écrasez."
+        },
+        {
+          "label": "9–11 mois",
+          "text": "Bâtonnets cuits et tendres, ou petits morceaux qui s’écrasent facilement."
+        },
+        {
+          "label": "12 mois et plus",
+          "text": "Morceaux cuits et tendres. Si vous la proposez crue, râpez-la finement."
+        }
+      ]
+    },
+    "broccoli": {
+      "watchFor": "Cuisez à la vapeur jusqu’à ce que la tige soit tendre de part en part.",
+      "stages": [
+        {
+          "label": "6–8 mois",
+          "text": "Cuisez les bouquets à la vapeur jusqu’à ce qu’ils soient très mous, puis écrasez-les ou mixez-les."
+        },
+        {
+          "label": "9–11 mois",
+          "text": "Bouquets tendres cuits à la vapeur, avec une tige à tenir, ou petits morceaux."
+        },
+        {
+          "label": "12 mois et plus",
+          "text": "Bouquets cuits et tendres, avec le repas familial."
+        }
+      ]
+    },
+    "apple": {
+      "watchFor": "Les morceaux de pomme crue et dure figurent sur la liste du CDC des aliments à risque d’étouffement. Cuisez-la pour qu’elle soit tendre, ou râpez-la.",
+      "stages": [
+        {
+          "label": "6–8 mois",
+          "text": "Cuisez la pomme pelée jusqu’à ce qu’elle soit tendre, puis écrasez-la ou mixez-la."
+        },
+        {
+          "label": "9–11 mois",
+          "text": "Tranches cuites et tendres, ou pomme crue râpée finement."
+        },
+        {
+          "label": "12 mois et plus",
+          "text": "Tranches fines ou pomme crue râpée finement. Les morceaux cuits restent les plus faciles."
+        }
+      ]
+    },
+    "pear": {
+      "watchFor": "La poire ferme est dure comme la pomme. Cuisez-la jusqu’à ce qu’elle soit tendre.",
+      "stages": [
+        {
+          "label": "6–8 mois",
+          "text": "Écrasez une poire très mûre, ou cuisez une poire plus ferme jusqu’à ce qu’elle soit tendre."
+        },
+        {
+          "label": "9–11 mois",
+          "text": "Morceaux mûrs et tendres, ou tranches cuites."
+        },
+        {
+          "label": "12 mois et plus",
+          "text": "Petits morceaux de poire mûre."
+        }
+      ]
+    },
+    "mango": {
+      "watchFor": "Retirez le noyau et la peau dure.",
+      "stages": [
+        {
+          "label": "6–8 mois",
+          "text": "Écrasez la mangue mûre, ou mixez-la avec du lait maternel ou du lait infantile."
+        },
+        {
+          "label": "9–11 mois",
+          "text": "Bâtonnets mûrs et tendres, ou petits morceaux."
+        },
+        {
+          "label": "12 mois et plus",
+          "text": "Petits cubes de mangue mûre."
+        }
+      ]
+    },
+    "blueberries": {
+      "watchFor": "Les myrtilles entières figurent sur la liste du CDC des aliments à risque d’étouffement. Écrasez-les ou coupez-les.",
+      "stages": [
+        {
+          "label": "6–8 mois",
+          "text": "Écrasez ou aplatissez chaque myrtille, ou mixez-les en purée."
+        },
+        {
+          "label": "9–11 mois",
+          "text": "Aplatissez chaque myrtille entre les doigts, ou coupez-la en deux ou en quatre."
+        },
+        {
+          "label": "12 mois et plus",
+          "text": "Coupez-les en deux ou en quatre, jusqu’à ce que votre enfant mâche bien."
+        }
+      ]
+    },
+    "strawberries": {
+      "watchFor": "Les fraises entières peuvent bloquer les voies respiratoires. Coupez-les en tranches ou en morceaux.",
+      "stages": [
+        {
+          "label": "6–8 mois",
+          "text": "Écrasez les fraises mûres jusqu’à une texture lisse."
+        },
+        {
+          "label": "9–11 mois",
+          "text": "Tranches fines ou petits morceaux de fraises mûres."
+        },
+        {
+          "label": "12 mois et plus",
+          "text": "Petits morceaux ou tranches fines."
+        }
+      ]
+    },
+    "grapes": {
+      "watchFor": "Les raisins entiers ou non coupés figurent sur la liste du CDC des aliments à risque d’étouffement pour les jeunes enfants.",
+      "stages": [
+        {
+          "label": "6–8 mois",
+          "text": "Pas de raisins entiers. Si vous en proposez, écrasez-les une fois la peau retirée."
+        },
+        {
+          "label": "9–11 mois",
+          "text": "Coupez chaque raisin en quatre, dans la longueur."
+        },
+        {
+          "label": "12 mois et plus",
+          "text": "Continuez à couper les raisins en quatre, dans la longueur."
+        }
+      ]
+    },
+    "oats": {
+      "watchFor": "Les barres granola et les biscuits à l’avoine figurent sur la liste du CDC des aliments à éviter pour les jeunes enfants.",
+      "stages": [
+        {
+          "label": "6–8 mois",
+          "text": "Cuisez l’avoine jusqu’à ce qu’elle soit tendre, mixez-la ou écrasez-la, puis délayez-la avec du lait maternel, du lait infantile ou de l’eau."
+        },
+        {
+          "label": "9–11 mois",
+          "text": "Bouillie plus épaisse et plus grumeleuse, ou bâtonnets d’avoine tendres cuits au four."
+        },
+        {
+          "label": "12 mois et plus",
+          "text": "Bouillie avec des fruits tendres mélangés."
+        }
+      ]
+    },
+    "egg": {
+      "watchFor": "L’œuf est un allergène courant. Proposez-le avec d’autres aliments et surveillez les premières fois.",
+      "stages": [
+        {
+          "label": "6–8 mois",
+          "text": "Cuisez l’œuf à cœur. Écrasez un œuf dur, ou préparez des œufs brouillés tendres."
+        },
+        {
+          "label": "9–11 mois",
+          "text": "Morceaux d’œufs brouillés tendres, ou lanières d’omelette fine."
+        },
+        {
+          "label": "12 mois et plus",
+          "text": "Œuf dur coupé en morceaux, ou œufs brouillés du repas familial."
+        }
+      ]
+    },
+    "peanut-butter": {
+      "watchFor": "Ne proposez jamais de cacahuètes entières ou hachées, ni une cuillerée de beurre de cacahuète (liste du CDC des aliments à risque d’étouffement). Si votre bébé a un eczéma sévère ou une allergie à l’œuf, parlez-en d’abord à votre médecin.",
+      "stages": [
+        {
+          "label": "6–8 mois",
+          "text": "Délayez le beurre de cacahuète lisse avec de l’eau tiède, du lait maternel ou du lait infantile, ou mélangez-le à une purée."
+        },
+        {
+          "label": "9–11 mois",
+          "text": "Étalez-en une fine couche sur des bâtonnets de pain grillé, ou mélangez-le à la bouillie."
+        },
+        {
+          "label": "12 mois et plus",
+          "text": "Une fine couche sur du pain grillé ou des biscuits salés sans graines."
+        }
+      ]
+    },
+    "salmon": {
+      "watchFor": "Le poisson est un allergène courant et les arêtes présentent un risque d’étouffement. Vérifiez chaque morceau.",
+      "stages": [
+        {
+          "label": "6–8 mois",
+          "text": "Cuisez le saumon à cœur, émiettez-le ou écrasez-le, et vérifiez qu’il n’y a pas d’arêtes."
+        },
+        {
+          "label": "9–11 mois",
+          "text": "Miettes tendres, en vérifiant soigneusement les arêtes."
+        },
+        {
+          "label": "12 mois et plus",
+          "text": "Petites miettes ou morceaux du repas familial."
+        }
+      ]
+    },
+    "yogurt": {
+      "watchFor": "Les produits laitiers comptent parmi les allergènes courants. Le lait de vache comme boisson, c’est à partir de 12 mois ; le yaourt peut être proposé avant cet âge (CDC).",
+      "stages": [
+        {
+          "label": "6–8 mois",
+          "text": "Yaourt nature, sans sucre ajouté, à la cuillère."
+        },
+        {
+          "label": "9–11 mois",
+          "text": "Yaourt nature, avec des fruits écrasés mélangés si vous le souhaitez."
+        },
+        {
+          "label": "12 mois et plus",
+          "text": "Yaourt nature, aux repas ou aux collations."
+        }
+      ]
+    },
+    "chicken": {
+      "watchFor": "Les gros morceaux de viande et la viande dure figurent sur la liste du CDC des aliments à risque d’étouffement. Gardez-la juteuse et coupez-la finement.",
+      "stages": [
+        {
+          "label": "6–8 mois",
+          "text": "Cuisez le poulet à cœur, puis mixez-le ou écrasez-le avec un peu de liquide."
+        },
+        {
+          "label": "9–11 mois",
+          "text": "Poulet tendre, finement effiloché ou haché."
+        },
+        {
+          "label": "12 mois et plus",
+          "text": "Petits morceaux tendres."
+        }
+      ]
+    },
+    "beef": {
+      "watchFor": "Les morceaux de viande durs ou trop gros, les hot-dogs et les saucisses figurent sur la liste du CDC des aliments à risque d’étouffement.",
+      "stages": [
+        {
+          "label": "6–8 mois",
+          "text": "Cuisez à cœur et mixez, ou écrasez de la viande hachée tendre avec un peu de liquide."
+        },
+        {
+          "label": "9–11 mois",
+          "text": "Viande hachée tendre, ou morceaux effilochés très tendres."
+        },
+        {
+          "label": "12 mois et plus",
+          "text": "Petits morceaux tendres, ou boulettes tendres."
+        }
+      ]
+    },
+    "bread": {
+      "watchFor": "Les pains avec des graines, des morceaux de fruits à coque ou des grains de céréales entiers figurent sur la liste du CDC des aliments à risque d’étouffement. Le blé est un allergène courant.",
+      "stages": [
+        {
+          "label": "6–8 mois",
+          "text": "Attendez que votre bébé se débrouille avec les textures écrasées et tendres, puis proposez de fines lanières de pain légèrement grillées."
+        },
+        {
+          "label": "9–11 mois",
+          "text": "Lanières légèrement grillées, avec une fine couche tartinée."
+        },
+        {
+          "label": "12 mois et plus",
+          "text": "Petits morceaux de pain tendre ou de pain grillé."
+        }
+      ]
+    },
+    "pasta": {
+      "watchFor": "Le blé est un allergène courant. Proposez-les avec d’autres aliments.",
+      "stages": [
+        {
+          "label": "6–8 mois",
+          "text": "Cuisez de petites pâtes jusqu’à ce qu’elles soient très tendres, puis écrasez-les avec la sauce."
+        },
+        {
+          "label": "9–11 mois",
+          "text": "Petites formes ou morceaux courts, cuits et tendres."
+        },
+        {
+          "label": "12 mois et plus",
+          "text": "Pâtes du repas familial, coupées en petits morceaux."
+        }
+      ]
+    },
+    "tofu": {
+      "watchFor": "Le soja est un allergène courant. Proposez-le avec d’autres aliments.",
+      "stages": [
+        {
+          "label": "6–8 mois",
+          "text": "Écrasez le tofu mou ou soyeux jusqu’à une texture lisse."
+        },
+        {
+          "label": "9–11 mois",
+          "text": "Cubes tendres ou lanières de tofu ferme, après cuisson."
+        },
+        {
+          "label": "12 mois et plus",
+          "text": "Petits cubes du repas familial."
+        }
+      ]
+    },
+    "lentils": {
+      "watchFor": "Cuisez les lentilles jusqu’à ce qu’elles se défassent. Les haricots entiers figurent sur la liste du CDC des aliments à risque d’étouffement, donc écrasez-les aussi.",
+      "stages": [
+        {
+          "label": "6–8 mois",
+          "text": "Cuisez les lentilles corail jusqu’à ce qu’elles soient très tendres, puis écrasez-les en purée lisse."
+        },
+        {
+          "label": "9–11 mois",
+          "text": "Lentilles cuites et tendres, légèrement écrasées."
+        },
+        {
+          "label": "12 mois et plus",
+          "text": "Lentilles tendres dans les repas familiaux, comme un dal ou une soupe."
+        }
+      ]
+    }
+  }
+}

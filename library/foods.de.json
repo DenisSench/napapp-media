@@ -1,0 +1,683 @@
+{
+  "foods": {
+    "apple": {
+      "name": "Apfel"
+    },
+    "apricot": {
+      "name": "Aprikose"
+    },
+    "avocado": {
+      "name": "Avocado"
+    },
+    "banana": {
+      "name": "Banane"
+    },
+    "blackberries": {
+      "name": "Brombeeren"
+    },
+    "blueberries": {
+      "name": "Heidelbeeren"
+    },
+    "cherries": {
+      "name": "Kirschen"
+    },
+    "dates": {
+      "name": "Datteln"
+    },
+    "figs": {
+      "name": "Feigen"
+    },
+    "grapes": {
+      "name": "Weintrauben"
+    },
+    "kiwi": {
+      "name": "Kiwi"
+    },
+    "mango": {
+      "name": "Mango"
+    },
+    "melon": {
+      "name": "Melone"
+    },
+    "nectarine": {
+      "name": "Nektarine"
+    },
+    "orange": {
+      "name": "Orange"
+    },
+    "papaya": {
+      "name": "Papaya"
+    },
+    "peach": {
+      "name": "Pfirsich"
+    },
+    "pear": {
+      "name": "Birne"
+    },
+    "pineapple": {
+      "name": "Ananas"
+    },
+    "plum": {
+      "name": "Pflaume"
+    },
+    "prunes": {
+      "name": "Backpflaumen"
+    },
+    "raspberries": {
+      "name": "Himbeeren"
+    },
+    "strawberries": {
+      "name": "Erdbeeren"
+    },
+    "watermelon": {
+      "name": "Wassermelone"
+    },
+    "asparagus": {
+      "name": "Spargel"
+    },
+    "beet": {
+      "name": "Rote Bete"
+    },
+    "bell-pepper": {
+      "name": "Paprika"
+    },
+    "broccoli": {
+      "name": "Brokkoli"
+    },
+    "butternut-squash": {
+      "name": "Butternut-Kürbis"
+    },
+    "cabbage": {
+      "name": "Kohl"
+    },
+    "carrot": {
+      "name": "Karotte"
+    },
+    "cauliflower": {
+      "name": "Blumenkohl"
+    },
+    "corn": {
+      "name": "Mais"
+    },
+    "cucumber": {
+      "name": "Gurke"
+    },
+    "eggplant": {
+      "name": "Aubergine"
+    },
+    "green-beans": {
+      "name": "Grüne Bohnen"
+    },
+    "kale": {
+      "name": "Grünkohl"
+    },
+    "mushrooms": {
+      "name": "Pilze"
+    },
+    "onion": {
+      "name": "Zwiebel"
+    },
+    "parsnip": {
+      "name": "Pastinake"
+    },
+    "peas": {
+      "name": "Erbsen"
+    },
+    "potato": {
+      "name": "Kartoffel"
+    },
+    "pumpkin": {
+      "name": "Kürbis"
+    },
+    "spinach": {
+      "name": "Spinat"
+    },
+    "sweet-potato": {
+      "name": "Süßkartoffel"
+    },
+    "tomato": {
+      "name": "Tomate"
+    },
+    "zucchini": {
+      "name": "Zucchini"
+    },
+    "cassava": {
+      "name": "Maniok"
+    },
+    "oats": {
+      "name": "Haferflocken"
+    },
+    "rice": {
+      "name": "Reis"
+    },
+    "infant-cereal": {
+      "name": "Eisenangereicherter Getreidebrei"
+    },
+    "quinoa": {
+      "name": "Quinoa"
+    },
+    "barley": {
+      "name": "Gerste"
+    },
+    "millet": {
+      "name": "Hirse"
+    },
+    "buckwheat": {
+      "name": "Buchweizen"
+    },
+    "polenta": {
+      "name": "Polenta"
+    },
+    "bread": {
+      "name": "Brot"
+    },
+    "pasta": {
+      "name": "Nudeln"
+    },
+    "couscous": {
+      "name": "Couscous"
+    },
+    "pancakes": {
+      "name": "Pfannkuchen"
+    },
+    "egg": {
+      "name": "Ei"
+    },
+    "chicken": {
+      "name": "Hähnchen"
+    },
+    "turkey": {
+      "name": "Pute"
+    },
+    "beef": {
+      "name": "Rindfleisch"
+    },
+    "lamb": {
+      "name": "Lamm"
+    },
+    "pork": {
+      "name": "Schweinefleisch"
+    },
+    "liver": {
+      "name": "Leber"
+    },
+    "tofu": {
+      "name": "Tofu"
+    },
+    "tempeh": {
+      "name": "Tempeh"
+    },
+    "edamame": {
+      "name": "Edamame"
+    },
+    "salmon": {
+      "name": "Lachs"
+    },
+    "cod": {
+      "name": "Kabeljau"
+    },
+    "sardines": {
+      "name": "Sardinen"
+    },
+    "tuna": {
+      "name": "Heller Thunfisch"
+    },
+    "trout": {
+      "name": "Forelle"
+    },
+    "shrimp": {
+      "name": "Garnele"
+    },
+    "yogurt": {
+      "name": "Joghurt"
+    },
+    "cheese": {
+      "name": "Käse"
+    },
+    "cottage-cheese": {
+      "name": "Quark"
+    },
+    "ricotta": {
+      "name": "Ricotta"
+    },
+    "butter": {
+      "name": "Butter"
+    },
+    "cow-milk": {
+      "name": "Kuhmilch (zum Trinken)"
+    },
+    "lentils": {
+      "name": "Linsen"
+    },
+    "chickpeas": {
+      "name": "Kichererbsen"
+    },
+    "black-beans": {
+      "name": "Schwarze Bohnen"
+    },
+    "kidney-beans": {
+      "name": "Kidneybohnen"
+    },
+    "white-beans": {
+      "name": "Weiße Bohnen"
+    },
+    "hummus": {
+      "name": "Hummus"
+    },
+    "peanut-butter": {
+      "name": "Erdnussbutter"
+    },
+    "almond-butter": {
+      "name": "Mandelmus"
+    },
+    "cashew-butter": {
+      "name": "Cashewmus"
+    },
+    "ground-walnut": {
+      "name": "Gemahlene Walnuss"
+    },
+    "ground-hazelnut": {
+      "name": "Gemahlene Haselnuss"
+    },
+    "tahini": {
+      "name": "Tahini"
+    },
+    "chia": {
+      "name": "Chiasamen"
+    },
+    "ground-flax": {
+      "name": "Gemahlener Leinsamen"
+    },
+    "sunflower-butter": {
+      "name": "Sonnenblumenkernmus"
+    },
+    "cinnamon": {
+      "name": "Zimt"
+    },
+    "cumin": {
+      "name": "Kreuzkümmel"
+    },
+    "garlic": {
+      "name": "Knoblauch"
+    },
+    "honey": {
+      "name": "Honig"
+    }
+  },
+  "guides": {
+    "avocado": {
+      "watchFor": "Feste, unreife Avocado ist schwerer zu essen. Warte, bis sie bei leichtem Druck nachgibt.",
+      "stages": [
+        {
+          "label": "6–8 Monate",
+          "text": "Zerdrück reife Avocado, bis sie glatt ist, oder verdünne sie mit Muttermilch oder Milchnahrung."
+        },
+        {
+          "label": "9–11 Monate",
+          "text": "Biete weiche, reife Stücke an, die sich zwischen den Fingern leicht zerdrücken lassen."
+        },
+        {
+          "label": "12 Monate und älter",
+          "text": "Kleine Würfel oder Scheiben auf Toast, solange die Avocado reif und weich ist."
+        }
+      ]
+    },
+    "banana": {
+      "watchFor": "Runde Bananenscheiben können rutschig sein. Schneide sie lieber der Länge nach.",
+      "stages": [
+        {
+          "label": "6–8 Monate",
+          "text": "Zerdrück reife Banane mit einer Gabel, bis sie glatt ist."
+        },
+        {
+          "label": "9–11 Monate",
+          "text": "Weiche Scheiben, der Länge nach in Streifen geschnitten, oder kleine Stücke."
+        },
+        {
+          "label": "12 Monate und älter",
+          "text": "Mundgerechte Stücke oder eine halbe Banane zum Festhalten."
+        }
+      ]
+    },
+    "sweet-potato": {
+      "watchFor": "Harte oder zu wenig gegarte Stücke sind eine Erstickungsgefahr. Gare sie, bis eine Gabel ohne Druck hineingeht.",
+      "stages": [
+        {
+          "label": "6–8 Monate",
+          "text": "Backe oder dämpfe sie, bis sie ganz weich ist, und zerdrücke sie dann, bis sie glatt ist."
+        },
+        {
+          "label": "9–11 Monate",
+          "text": "Weich gegarte Stücke, die bei leichtem Druck zerfallen."
+        },
+        {
+          "label": "12 Monate und älter",
+          "text": "Weiche Spalten oder Würfel vom Familienessen."
+        }
+      ]
+    },
+    "carrot": {
+      "watchFor": "Rohe Karottenstücke stehen auf der Erstickungsliste der CDC. Gare Karotte immer weich, oder reibe sie fein.",
+      "stages": [
+        {
+          "label": "6–8 Monate",
+          "text": "Dämpfe oder koche sie, bis sie ganz weich ist, und püriere oder zerdrücke sie dann."
+        },
+        {
+          "label": "9–11 Monate",
+          "text": "Weich gegarte Stangen oder kleine Stücke, die sich leicht zerdrücken lassen."
+        },
+        {
+          "label": "12 Monate und älter",
+          "text": "Weich gegarte Stücke. Reib rohe Karotte fein, wenn du sie roh anbietest."
+        }
+      ]
+    },
+    "broccoli": {
+      "watchFor": "Dämpfe ihn, bis der Strunk durch und durch weich ist.",
+      "stages": [
+        {
+          "label": "6–8 Monate",
+          "text": "Dämpfe die Röschen, bis sie ganz weich sind, und zerdrücke oder püriere sie."
+        },
+        {
+          "label": "9–11 Monate",
+          "text": "Weich gedämpfte Röschen mit einem Strunk zum Festhalten, oder kleine Stücke."
+        },
+        {
+          "label": "12 Monate und älter",
+          "text": "Weich gegarte Röschen neben dem Familienessen."
+        }
+      ]
+    },
+    "apple": {
+      "watchFor": "Stücke von hartem, rohem Apfel stehen auf der Erstickungsliste der CDC. Gare ihn weich oder reibe ihn.",
+      "stages": [
+        {
+          "label": "6–8 Monate",
+          "text": "Gare geschälten Apfel, bis er weich ist, und zerdrücke oder püriere ihn."
+        },
+        {
+          "label": "9–11 Monate",
+          "text": "Weich gegarte Scheiben oder fein geriebener roher Apfel."
+        },
+        {
+          "label": "12 Monate und älter",
+          "text": "Dünne Scheiben oder fein geriebener roher Apfel. Gegarte Stücke sind am einfachsten."
+        }
+      ]
+    },
+    "pear": {
+      "watchFor": "Feste Birne ist hart wie Apfel. Gare sie, bis sie weich ist.",
+      "stages": [
+        {
+          "label": "6–8 Monate",
+          "text": "Zerdrück sehr reife Birne, oder gare festere Birne, bis sie weich ist."
+        },
+        {
+          "label": "9–11 Monate",
+          "text": "Weiche reife Stücke oder gegarte Scheiben."
+        },
+        {
+          "label": "12 Monate und älter",
+          "text": "Kleine Stücke reifer Birne."
+        }
+      ]
+    },
+    "mango": {
+      "watchFor": "Entferne den Kern und die feste Schale.",
+      "stages": [
+        {
+          "label": "6–8 Monate",
+          "text": "Zerdrück reife Mango, oder püriere sie mit Muttermilch oder Milchnahrung."
+        },
+        {
+          "label": "9–11 Monate",
+          "text": "Weiche reife Streifen oder kleine Stücke."
+        },
+        {
+          "label": "12 Monate und älter",
+          "text": "Kleine Würfel reifer Mango."
+        }
+      ]
+    },
+    "blueberries": {
+      "watchFor": "Ganze Beeren stehen auf der Erstickungsliste der CDC. Zerdrück oder schneide sie.",
+      "stages": [
+        {
+          "label": "6–8 Monate",
+          "text": "Zerdrück jede Beere oder drücke sie flach, oder püriere sie zu Brei."
+        },
+        {
+          "label": "9–11 Monate",
+          "text": "Drücke jede Beere zwischen den Fingern flach, oder schneide sie in Hälften oder Viertel."
+        },
+        {
+          "label": "12 Monate und älter",
+          "text": "Schneide sie in Hälften oder Viertel, bis dein Kind gut kaut."
+        }
+      ]
+    },
+    "strawberries": {
+      "watchFor": "Ganze Beeren können die Atemwege blockieren. Schneide sie in Scheiben oder kleine Stücke.",
+      "stages": [
+        {
+          "label": "6–8 Monate",
+          "text": "Zerdrück reife Erdbeeren, bis sie glatt sind."
+        },
+        {
+          "label": "9–11 Monate",
+          "text": "Dünne Scheiben oder kleine Stücke reifer Beeren."
+        },
+        {
+          "label": "12 Monate und älter",
+          "text": "Kleine Stücke oder dünne Scheiben."
+        }
+      ]
+    },
+    "grapes": {
+      "watchFor": "Ganze oder ungeschnittene Weintrauben stehen auf der Erstickungsliste der CDC für kleine Kinder.",
+      "stages": [
+        {
+          "label": "6–8 Monate",
+          "text": "Lass ganze Weintrauben weg. Wenn du Weintraube anbietest, entferne die Schale und zerdrücke sie."
+        },
+        {
+          "label": "9–11 Monate",
+          "text": "Schneide jede Weintraube der Länge nach in Viertel."
+        },
+        {
+          "label": "12 Monate und älter",
+          "text": "Schneide Weintrauben weiter der Länge nach in Viertel."
+        }
+      ]
+    },
+    "oats": {
+      "watchFor": "Müsliriegel und Haferkekse stehen auf der Liste der CDC mit Lebensmitteln, die für kleine Kinder zu meiden sind.",
+      "stages": [
+        {
+          "label": "6–8 Monate",
+          "text": "Koche Haferflocken weich. Püriere oder zerdrücke sie und lockere sie mit Muttermilch, Milchnahrung oder Wasser auf."
+        },
+        {
+          "label": "9–11 Monate",
+          "text": "Dickerer Brei mit Stückchen, oder weich gebackene Haferstreifen."
+        },
+        {
+          "label": "12 Monate und älter",
+          "text": "Brei mit weichem Obst verrührt."
+        }
+      ]
+    },
+    "egg": {
+      "watchFor": "Ei ist ein häufiges Allergen. Biete es neben anderen Lebensmitteln an und schau bei den ersten Malen hin.",
+      "stages": [
+        {
+          "label": "6–8 Monate",
+          "text": "Koche Ei ganz durch. Zerdrück hart gekochtes Ei oder rühre es weich."
+        },
+        {
+          "label": "9–11 Monate",
+          "text": "Stücke von weichem Rührei oder Streifen von dünnem Omelett."
+        },
+        {
+          "label": "12 Monate und älter",
+          "text": "Klein geschnittenes hart gekochtes Ei oder Rührei vom Familienessen."
+        }
+      ]
+    },
+    "peanut-butter": {
+      "watchFor": "Biete nie ganze oder gehackte Erdnüsse oder einen Löffel Erdnussbutter an (Erstickungsliste der CDC). Wenn dein Baby schwere Neurodermitis oder eine Allergie gegen Ei hat, sprich zuerst in der Kinderarztpraxis.",
+      "stages": [
+        {
+          "label": "6–8 Monate",
+          "text": "Verdünne feine Erdnussbutter mit warmem Wasser, Muttermilch oder Milchnahrung, oder rühre sie in Brei."
+        },
+        {
+          "label": "9–11 Monate",
+          "text": "Streiche sie dünn auf Toaststreifen oder rühre sie in Brei."
+        },
+        {
+          "label": "12 Monate und älter",
+          "text": "Dünn auf Toast gestrichen, oder auf Cracker ohne Samen."
+        }
+      ]
+    },
+    "salmon": {
+      "watchFor": "Fisch ist ein häufiges Allergen, und Gräten sind eine Erstickungsgefahr. Prüfe jedes Stück.",
+      "stages": [
+        {
+          "label": "6–8 Monate",
+          "text": "Gare Lachs durch und zerpflücke oder zerdrücke ihn. Achte auf Gräten."
+        },
+        {
+          "label": "9–11 Monate",
+          "text": "Weiche Flocken, sorgfältig auf Gräten geprüft."
+        },
+        {
+          "label": "12 Monate und älter",
+          "text": "Kleine Flocken oder Stücke vom Familienessen."
+        }
+      ]
+    },
+    "yogurt": {
+      "watchFor": "Milchprodukte sind ein häufiges Allergen. Kuhmilch zum Trinken kommt erst mit 12 Monaten. Joghurt ist vorher in Ordnung (CDC).",
+      "stages": [
+        {
+          "label": "6–8 Monate",
+          "text": "Naturjoghurt ohne Zuckerzusatz, vom Löffel."
+        },
+        {
+          "label": "9–11 Monate",
+          "text": "Naturjoghurt, mit zerdrücktem Obst verrührt, wenn du magst."
+        },
+        {
+          "label": "12 Monate und älter",
+          "text": "Naturjoghurt zu den Mahlzeiten oder als Zwischenmahlzeit."
+        }
+      ]
+    },
+    "chicken": {
+      "watchFor": "Zähe oder große Fleischstücke stehen auf der Erstickungsliste der CDC. Halte es saftig und schneide es fein.",
+      "stages": [
+        {
+          "label": "6–8 Monate",
+          "text": "Gare Hähnchen durch und püriere oder zerdrücke es mit etwas Flüssigkeit."
+        },
+        {
+          "label": "9–11 Monate",
+          "text": "Fein gezupftes oder fein gehacktes weiches Hähnchen."
+        },
+        {
+          "label": "12 Monate und älter",
+          "text": "Kleine, zarte Stücke."
+        }
+      ]
+    },
+    "beef": {
+      "watchFor": "Zähe oder große Fleischstücke, Hotdogs und Würste stehen auf der Erstickungsliste der CDC.",
+      "stages": [
+        {
+          "label": "6–8 Monate",
+          "text": "Gare es durch und püriere es, oder zerdrücke weiches Hackfleisch mit etwas Flüssigkeit."
+        },
+        {
+          "label": "9–11 Monate",
+          "text": "Weiches Hackfleisch oder sehr zart gezupfte Stücke."
+        },
+        {
+          "label": "12 Monate und älter",
+          "text": "Kleine, zarte Stücke oder weiche Fleischbällchen."
+        }
+      ]
+    },
+    "bread": {
+      "watchFor": "Brot mit Samen, Nussstücken oder ganzen Körnern steht auf der Erstickungsliste der CDC. Weizen ist ein häufiges Allergen.",
+      "stages": [
+        {
+          "label": "6–8 Monate",
+          "text": "Warte mit Brot, bis dein Baby mit weich zerdrücktem Essen zurechtkommt. Probier dann dünne, leicht getoastete Streifen."
+        },
+        {
+          "label": "9–11 Monate",
+          "text": "Leicht getoastete Streifen mit einem dünnen Aufstrich."
+        },
+        {
+          "label": "12 Monate und älter",
+          "text": "Kleine Stücke von weichem Brot oder Toast."
+        }
+      ]
+    },
+    "pasta": {
+      "watchFor": "Weizen ist ein häufiges Allergen. Biete Nudeln neben anderen Lebensmitteln an.",
+      "stages": [
+        {
+          "label": "6–8 Monate",
+          "text": "Koche kleine Nudeln ganz weich und zerdrücke sie mit Soße."
+        },
+        {
+          "label": "9–11 Monate",
+          "text": "Weich gegarte kleine Formen oder kurze Stücke."
+        },
+        {
+          "label": "12 Monate und älter",
+          "text": "Nudeln vom Familienessen, klein geschnitten."
+        }
+      ]
+    },
+    "tofu": {
+      "watchFor": "Soja ist ein häufiges Allergen. Biete Tofu neben anderen Lebensmitteln an.",
+      "stages": [
+        {
+          "label": "6–8 Monate",
+          "text": "Zerdrück weichen Tofu oder Seidentofu, bis er glatt ist."
+        },
+        {
+          "label": "9–11 Monate",
+          "text": "Weiche Würfel oder Streifen aus festem Tofu, gegart."
+        },
+        {
+          "label": "12 Monate und älter",
+          "text": "Kleine Würfel vom Familienessen."
+        }
+      ]
+    },
+    "lentils": {
+      "watchFor": "Koche Linsen, bis sie zerfallen. Ganze Bohnen stehen auf der Erstickungsliste der CDC, also zerdrück sie auch.",
+      "stages": [
+        {
+          "label": "6–8 Monate",
+          "text": "Koche rote Linsen ganz weich und zerdrücke sie glatt."
+        },
+        {
+          "label": "9–11 Monate",
+          "text": "Weich gegarte Linsen, leicht zerdrückt."
+        },
+        {
+          "label": "12 Monate und älter",
+          "text": "Weiche Linsen im Familienessen, etwa als Dal oder Suppe."
+        }
+      ]
+    }
+  }
+}
