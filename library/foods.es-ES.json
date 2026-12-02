@@ -1,0 +1,79 @@
+{
+  "foods": {
+    "peach": {
+      "name": "Melocotón"
+    },
+    "beet": {
+      "name": "Remolacha"
+    },
+    "black-beans": {
+      "name": "Alubias negras"
+    },
+    "corn": {
+      "name": "Maíz"
+    },
+    "green-beans": {
+      "name": "Judías verdes"
+    },
+    "kidney-beans": {
+      "name": "Alubias rojas"
+    },
+    "peas": {
+      "name": "Guisantes"
+    },
+    "potato": {
+      "name": "Patata"
+    },
+    "pumpkin": {
+      "name": "Calabaza"
+    },
+    "sweet-potato": {
+      "name": "Boniato"
+    },
+    "white-beans": {
+      "name": "Alubias blancas"
+    },
+    "zucchini": {
+      "name": "Calabacín"
+    },
+    "peanut-butter": {
+      "name": "Crema de cacahuete"
+    }
+  },
+  "guides": {
+    "peanut-butter": {
+      "watchFor": "Nunca ofrezcas cacahuetes enteros ni picados, ni una cucharada de crema de cacahuete (lista de atragantamiento de los CDC). Si tu bebé tiene eccema grave o alergia al huevo, habla primero con tu pediatra.",
+      "stages": [
+        {
+          "label": "6–8 meses",
+          "text": "Diluye la crema de cacahuete cremosa con agua tibia, leche materna o fórmula, o mézclala en una papilla."
+        },
+        {
+          "label": "9–11 meses",
+          "text": "Úntala en una capa delgada sobre tiras de pan tostado, o mézclala en la avena."
+        },
+        {
+          "label": "12 meses en adelante",
+          "text": "Una capa delgada sobre pan tostado o galletas saladas sin semillas."
+        }
+      ]
+    },
+    "lentils": {
+      "watchFor": "Cocina las lentejas hasta que se deshagan. Las alubias enteras están en la lista de atragantamiento de los CDC, así que tritúralas también.",
+      "stages": [
+        {
+          "label": "6–8 meses",
+          "text": "Cocina las lentejas rojas hasta que queden muy blandas y tritúralas hasta que queden lisas."
+        },
+        {
+          "label": "9–11 meses",
+          "text": "Lentejas bien cocidas, ligeramente trituradas."
+        },
+        {
+          "label": "12 meses en adelante",
+          "text": "Lentejas blandas en comidas familiares, como dal o sopa."
+        }
+      ]
+    }
+  }
+}
