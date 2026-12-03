@@ -1,0 +1,50 @@
+{
+  "post": "2026-12-10-app-taste-trail-first-foods",
+  "file": "reel.mp4",
+  "sha256": "73152a20026658eea74b0a900ea2c7b7ae7669d745b49ee9476a0afbf1af6f55",
+  "created_at": "2026-12-03T15:00:03-0500",
+  "source_video": {
+    "path": "/workspace/napapp-tiktok/proposals/2026-12-10/app-taste-trail-first-foods/render-v3/reel-tiktok.mp4",
+    "sha256": "2ce33e94804dc759d5c206aa015f8f7fbfcfe5e86296ff654e8ca5eaf8348938",
+    "size_bytes": 1874306,
+    "sidecar": null,
+    "sidecar_created_at": null,
+    "how": "video stream-copied (-c:v copy) + silent AAC 48 kHz stereo track added"
+  },
+  "frame_check": {
+    "frames_src": 600,
+    "frames_kit": 600,
+    "packet_md5_identical": true,
+    "decoded_md5_identical": true,
+    "decoded_lines_identical": true
+  },
+  "slides_source": {
+    "dir": null,
+    "how": "from the source video's sidecar json (not re-rendered)",
+    "meta_text": true
+  },
+  "audio": {
+    "mode": "silent"
+  },
+  "logo": null,
+  "total_s": 20.0,
+  "check": {
+    "duration_s": 20.0,
+    "size_bytes": 1895389,
+    "video_codec": "h264",
+    "profile": "High",
+    "width": 1080,
+    "height": 1920,
+    "pix_fmt": "yuv420p",
+    "fps": 30.0,
+    "frames": 600,
+    "avg_fps": 30.0,
+    "audio_codec": "aac",
+    "audio_rate": 48000,
+    "audio_channels": 2,
+    "faststart": true,
+    "edit_list": true,
+    "ok": true,
+    "problems": []
+  }
+}

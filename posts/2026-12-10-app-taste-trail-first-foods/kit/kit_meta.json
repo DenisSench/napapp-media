@@ -1,0 +1,60 @@
+{
+  "post": "2026-12-10-app-taste-trail-first-foods",
+  "kind": "video",
+  "meta_reels_only": false,
+  "meta_reel": null,
+  "approval": {
+    "state": "approved",
+    "label": "Approved",
+    "source": "STATUS",
+    "note": ""
+  },
+  "conflicts": [],
+  "sounds_fingerprint": "8c139b6a5295a80b",
+  "platforms": {
+    "tiktok": {
+      "date": "2026-12-10",
+      "time": "17:00",
+      "status": "Approved",
+      "posted": false,
+      "mode": "hand",
+      "url": ""
+    },
+    "ig": {
+      "date": "2026-12-10",
+      "time": "17:00",
+      "status": "Approved",
+      "posted": false,
+      "mode": "hand",
+      "url": ""
+    },
+    "fb": {
+      "date": "2026-12-10",
+      "time": "17:00",
+      "status": "Approved",
+      "posted": false,
+      "mode": "hand",
+      "url": ""
+    },
+    "yt": {
+      "date": "2026-12-10",
+      "time": "17:00",
+      "status": "Approved",
+      "posted": false,
+      "mode": "hand",
+      "url": ""
+    }
+  },
+  "files": {
+    "README.md": "03f72c5b270a7b79299d7b6715343f9973a77dadba1e1707965bb315d53ba35d",
+    "fb_caption.txt": "816d73a9e5c1d07a0c86081416a20c8cc618e4fb0dda420559ac7d5651aed80c",
+    "ig_caption.txt": "816d73a9e5c1d07a0c86081416a20c8cc618e4fb0dda420559ac7d5651aed80c",
+    "index.html": "a3362eca41b4b6396ac168ffa08c312a87e691dde4072d682f2e430d922567a7",
+    "tiktok_caption.txt": "816d73a9e5c1d07a0c86081416a20c8cc618e4fb0dda420559ac7d5651aed80c",
+    "youtube_description.txt": "99b961897fd6316ba66db8f38636b653d5ea04b572505e33b1716ef44c0a4581",
+    "youtube_title.txt": "9bfe2b87fce174d029d460dc5ef1ebe194967931c23e119a693ffcc0feac6177"
+  },
+  "refs": {
+    "reel_kit/reel.mp4": "73152a20026658eea74b0a900ea2c7b7ae7669d745b49ee9476a0afbf1af6f55"
+  }
+}
