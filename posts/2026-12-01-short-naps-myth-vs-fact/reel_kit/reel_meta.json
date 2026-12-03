@@ -1,19 +1,19 @@
 {
   "post": "2026-12-01-short-naps-myth-vs-fact",
   "file": "reel.mp4",
-  "sha256": "b1a801525bce0e943638019087852fe81cbbc0cad243fd9a2608c36720964698",
-  "created_at": "2026-11-30T15:40:46-0500",
+  "sha256": "dfc8f61482ab1f7fd646f183106757b0e106ba6a6c1c4395b66e99ce35c184a1",
+  "created_at": "2026-12-03T15:32:00-0500",
   "source_video": {
-    "path": "/workspace/napapp-tiktok/posts/2026-12-01-short-naps-myth-vs-fact/reel-tiktok.mp4",
-    "sha256": "2218bb8f18bc017e773b22949e9b6cec1763c99083f0c593fe1c09cbfb5c056f",
-    "size_bytes": 2381512,
+    "path": "/workspace/napapp-tiktok/proposals/2026-12-06/short-naps-myth-vs-fact/render-v3/reel-tiktok.mp4",
+    "sha256": "2cad54ffc72dcbf80b767bd1120c21261a7852dfa69c181587ba15a46255c1c3",
+    "size_bytes": 12794269,
     "sidecar": null,
     "sidecar_created_at": null,
     "how": "video stream-copied (-c:v copy) + silent AAC 48 kHz stereo track added"
   },
   "frame_check": {
-    "frames_src": 920,
-    "frames_kit": 920,
+    "frames_src": 682,
+    "frames_kit": 682,
     "packet_md5_identical": true,
     "decoded_md5_identical": true,
     "decoded_lines_identical": true
@@ -27,17 +27,17 @@
     "mode": "silent"
   },
   "logo": null,
-  "total_s": 30.667,
+  "total_s": 22.733,
   "check": {
-    "duration_s": 30.667,
-    "size_bytes": 2413533,
+    "duration_s": 22.733,
+    "size_bytes": 12817993,
     "video_codec": "h264",
     "profile": "High",
     "width": 1080,
     "height": 1920,
     "pix_fmt": "yuv420p",
     "fps": 30.0,
-    "frames": 920,
+    "frames": 682,
     "avg_fps": 30.0,
     "audio_codec": "aac",
     "audio_rate": 48000,

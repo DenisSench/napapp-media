@@ -1,0 +1,60 @@
+{
+  "post": "2026-12-07-feed-or-stir-night-waking",
+  "kind": "video",
+  "meta_reels_only": false,
+  "meta_reel": null,
+  "approval": {
+    "state": "approved",
+    "label": "Approved",
+    "source": "STATUS",
+    "note": ""
+  },
+  "conflicts": [],
+  "sounds_fingerprint": "a3fe01248b8be151",
+  "platforms": {
+    "tiktok": {
+      "date": "2026-12-07",
+      "time": "12:00",
+      "status": "Approved",
+      "posted": false,
+      "mode": "hand",
+      "url": ""
+    },
+    "ig": {
+      "date": "2026-12-07",
+      "time": "12:00",
+      "status": "Approved",
+      "posted": false,
+      "mode": "hand",
+      "url": ""
+    },
+    "fb": {
+      "date": "2026-12-07",
+      "time": "12:00",
+      "status": "Approved",
+      "posted": false,
+      "mode": "hand",
+      "url": ""
+    },
+    "yt": {
+      "date": "2026-12-07",
+      "time": "12:00",
+      "status": "Approved",
+      "posted": false,
+      "mode": "hand",
+      "url": ""
+    }
+  },
+  "files": {
+    "README.md": "b8ef9b0d8ba321012ec463af6616a9c5126d3fb232f08c7bdcd55716c4620986",
+    "fb_caption.txt": "d65ce0578aec6652e2629ab86c9d4a2fdacacbc91e7557cde690b1dff71f27cf",
+    "ig_caption.txt": "d65ce0578aec6652e2629ab86c9d4a2fdacacbc91e7557cde690b1dff71f27cf",
+    "index.html": "33a292b8c7f51d609d02725c0d3fdcaf014f92bc1f772f75722c552bf2e25868",
+    "tiktok_caption.txt": "d65ce0578aec6652e2629ab86c9d4a2fdacacbc91e7557cde690b1dff71f27cf",
+    "youtube_description.txt": "567a7cb6187ca5b6cfed67e2b51d8bafa9860e9f274c344ad3198a32c8963536",
+    "youtube_title.txt": "6ed6f64b6c1716614d3066dca3d20b2a0ada038807f374018573bdd6206f3b1f"
+  },
+  "refs": {
+    "reel_kit/reel.mp4": "0704e9a5f0a836ac760a4d7edaa1452b3bb9e71f73d347fce4347ac155ff709a"
+  }
+}
