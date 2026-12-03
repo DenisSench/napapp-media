@@ -5,7 +5,7 @@ Approval: Approved (one approval for all platforms)
 
 Asset: ../reel_kit/reel.mp4
 
-## YouTube Shorts · Wed Dec 2, 5:00 PM ET · Hand-post
+## YouTube Shorts · Mon Nov 30, 5:00 PM ET · Hand-post
 
 upload the 9:16 reel as a Short to @getnapapp by hand (paste the title and description from the kit)
 
@@ -29,7 +29,7 @@ Spotting early cues, like a zoned-out stare or ear pulling, can help head off an
 Save this and follow for more tips. Napapp logs sleep and feeds in one tap. Link in bio.
 ```
 
-## TikTok · Wed Dec 2, 5:00 PM ET · Hand-post
+## TikTok · Mon Nov 30, 5:00 PM ET · Hand-post
 
 video posted by you by hand (no inbox draft for video slots)
 
@@ -54,7 +54,7 @@ Save this and follow for more tips. Napapp logs sleep and feeds in one tap. Link
 #newmom #newborn #napapp #witchinghour
 ```
 
-## Instagram · Wed Dec 2, 5:00 PM ET · Hand-post
+## Instagram · Mon Nov 30, 5:00 PM ET · Hand-post
 
 Reel posted by you by hand
 
@@ -77,7 +77,7 @@ Save this and follow for more tips. Napapp logs sleep and feeds in one tap. Link
 #newmom #newborn #napapp #witchinghour
 ```
 
-## Facebook · Wed Dec 2, 5:00 PM ET · Hand-post
+## Facebook · Mon Nov 30, 5:00 PM ET · Hand-post
 
 Reel posted by you by hand
 
