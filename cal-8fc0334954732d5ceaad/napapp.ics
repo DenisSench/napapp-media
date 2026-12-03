@@ -719,4 +719,93 @@ DESCRIPTION:Post: Short naps myth vs fact [TT/IG/FB/YT] in 5 min
 TRIGGER:-PT5M
 END:VALARM
 END:VEVENT
+BEGIN:VEVENT
+UID:overtired-or-undertired-bedtime-tt-ig-fb-yt@napapp.io
+DTSTAMP:20261203T184356Z
+SEQUENCE:0
+DTSTART;TZID=America/Toronto:20261206T170000
+DTEND;TZID=America/Toronto:20261206T171500
+SUMMARY:Post: Overtired or undertired bedtime [TT/IG/FB/YT]
+DESCRIPTION:• TikTok: post the video by hand from the kit\n• Instagram:
+  post the Reel by hand\n• Facebook: post the Reel by hand\n• YouTube: 
+ upload the 9:16 reel as a Short to @getnapapp (hand-post\; paste the title
+  and description from the kit)\n\nApproval: Approved (one approval for all
+  platforms)\n⚠ Approvals disagree: STATUS says Approved but TikTok 'Plan
+ ned'\, IG 'Planned'\, FB 'Planned'\, YT 'Planned' on the calendar\nKit: ht
+ tps://media.napapp.io/cal-lvt4wit7/\nDashboard: https://media.napapp.io/ca
+ l-lvt4wit7/
+URL:https://media.napapp.io/cal-lvt4wit7/
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Post: Overtired or undertired bedtime [TT/IG/FB/YT] in 30 min
+TRIGGER:-PT30M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Post: Overtired or undertired bedtime [TT/IG/FB/YT] in 5 min
+TRIGGER:-PT5M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:feed-or-stir-night-waking-tt-ig-fb-yt@napapp.io
+DTSTAMP:20261203T184356Z
+SEQUENCE:0
+DTSTART;TZID=America/Toronto:20261207T120000
+DTEND;TZID=America/Toronto:20261207T121500
+SUMMARY:Post: Feed or stir night waking [TT/IG/FB/YT]
+DESCRIPTION:• TikTok: post the video by hand from the kit\n• Instagram:
+  post the Reel by hand\n• Facebook: post the Reel by hand\n• YouTube: 
+ upload the 9:16 reel as a Short to @getnapapp (hand-post\; paste the title
+  and description from the kit)\n\nApproval: Approved (one approval for all
+  platforms)\n⚠ Approvals disagree: STATUS says Approved but TikTok 'Plan
+ ned'\, IG 'Planned'\, FB 'Planned'\, YT 'Planned' on the calendar\nKit: ht
+ tps://media.napapp.io/cal-lvt4wit7/\nDashboard: https://media.napapp.io/ca
+ l-lvt4wit7/
+URL:https://media.napapp.io/cal-lvt4wit7/
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Post: Feed or stir night waking [TT/IG/FB/YT] in 30 min
+TRIGGER:-PT30M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Post: Feed or stir night waking [TT/IG/FB/YT] in 5 min
+TRIGGER:-PT5M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:witching-hour-expectation-vs-reality-tt-ig-fb-yt@napapp.io
+DTSTAMP:20261203T184356Z
+SEQUENCE:0
+DTSTART;TZID=America/Toronto:20261207T170000
+DTEND;TZID=America/Toronto:20261207T171500
+SUMMARY:Post: Witching hour expectation vs reality [TT/IG/FB/YT]
+DESCRIPTION:• TikTok: post the video by hand from the kit\n• Instagram:
+  post the Reel by hand\n• Facebook: post the Reel by hand\n• YouTube: 
+ upload the 9:16 reel as a Short to @getnapapp (hand-post\; paste the title
+  and description from the kit)\n\nApproval: Approved (one approval for all
+  platforms)\n⚠ Approvals disagree: STATUS says Approved but TikTok 'Plan
+ ned'\, IG 'Planned'\, FB 'Planned'\, YT 'Planned' on the calendar\nKit: ht
+ tps://media.napapp.io/cal-lvt4wit7/\nDashboard: https://media.napapp.io/ca
+ l-lvt4wit7/
+URL:https://media.napapp.io/cal-lvt4wit7/
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Post: Witching hour expectation vs reality [TT/IG/FB/YT] in 30 
+ min
+TRIGGER:-PT30M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Post: Witching hour expectation vs reality [TT/IG/FB/YT] in 5 m
+ in
+TRIGGER:-PT5M
+END:VALARM
+END:VEVENT
 END:VCALENDAR
