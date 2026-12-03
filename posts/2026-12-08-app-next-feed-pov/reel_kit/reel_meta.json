@@ -1,0 +1,50 @@
+{
+  "post": "2026-12-08-app-next-feed-pov",
+  "file": "reel.mp4",
+  "sha256": "eac2720a76b1197d1a27407804c735f394fd5ae134333a1db8089fcc49100e20",
+  "created_at": "2026-12-03T14:55:13-0500",
+  "source_video": {
+    "path": "/workspace/napapp-tiktok/proposals/2026-12-08/app-next-feed-pov/render-v3/reel-tiktok.mp4",
+    "sha256": "b82e61b670c269b2474734255be8ab67af1a2451540f69baee4f1e6b7ce30ab9",
+    "size_bytes": 3876185,
+    "sidecar": null,
+    "sidecar_created_at": null,
+    "how": "video stream-copied (-c:v copy) + silent AAC 48 kHz stereo track added"
+  },
+  "frame_check": {
+    "frames_src": 600,
+    "frames_kit": 600,
+    "packet_md5_identical": true,
+    "decoded_md5_identical": true,
+    "decoded_lines_identical": true
+  },
+  "slides_source": {
+    "dir": null,
+    "how": "from the source video's sidecar json (not re-rendered)",
+    "meta_text": true
+  },
+  "audio": {
+    "mode": "silent"
+  },
+  "logo": null,
+  "total_s": 20.0,
+  "check": {
+    "duration_s": 20.0,
+    "size_bytes": 3897236,
+    "video_codec": "h264",
+    "profile": "High",
+    "width": 1080,
+    "height": 1920,
+    "pix_fmt": "yuv420p",
+    "fps": 30.0,
+    "frames": 600,
+    "avg_fps": 30.0,
+    "audio_codec": "aac",
+    "audio_rate": 48000,
+    "audio_channels": 2,
+    "faststart": true,
+    "edit_list": true,
+    "ok": true,
+    "problems": []
+  }
+}
