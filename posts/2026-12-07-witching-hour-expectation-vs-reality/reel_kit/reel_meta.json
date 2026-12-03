@@ -1,0 +1,50 @@
+{
+  "post": "2026-12-07-witching-hour-expectation-vs-reality",
+  "file": "reel.mp4",
+  "sha256": "ee15af0a48e97540f79248cb91361e76cd521971a0e08bad5a78f1e0aced8004",
+  "created_at": "2026-12-03T15:48:10-0500",
+  "source_video": {
+    "path": "/workspace/napapp-tiktok/posts/2026-12-07-witching-hour-expectation-vs-reality/reel-tiktok.mp4",
+    "sha256": "2dccbf67de541504d801fce2b56ee37aef9686e707d4b60d3593494773f0a979",
+    "size_bytes": 2872188,
+    "sidecar": null,
+    "sidecar_created_at": null,
+    "how": "video stream-copied (-c:v copy) + silent AAC 48 kHz stereo track added"
+  },
+  "frame_check": {
+    "frames_src": 600,
+    "frames_kit": 600,
+    "packet_md5_identical": true,
+    "decoded_md5_identical": true,
+    "decoded_lines_identical": true
+  },
+  "slides_source": {
+    "dir": null,
+    "how": "from the source video's sidecar json (not re-rendered)",
+    "meta_text": true
+  },
+  "audio": {
+    "mode": "silent"
+  },
+  "logo": null,
+  "total_s": 20.0,
+  "check": {
+    "duration_s": 20.0,
+    "size_bytes": 2893255,
+    "video_codec": "h264",
+    "profile": "High",
+    "width": 1080,
+    "height": 1920,
+    "pix_fmt": "yuv420p",
+    "fps": 30.0,
+    "frames": 600,
+    "avg_fps": 30.0,
+    "audio_codec": "aac",
+    "audio_rate": 48000,
+    "audio_channels": 2,
+    "faststart": true,
+    "edit_list": true,
+    "ok": true,
+    "problems": []
+  }
+}
