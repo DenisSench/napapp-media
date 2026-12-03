@@ -1,0 +1,50 @@
+{
+  "post": "2026-12-06-overtired-or-undertired-bedtime",
+  "file": "reel.mp4",
+  "sha256": "fc3e35d567e48fe09420b4298b5313df43eb3f255217ac6f2a495e430d152680",
+  "created_at": "2026-12-03T14:10:59-0500",
+  "source_video": {
+    "path": "/workspace/napapp-tiktok/proposals/2026-12-06/overtired-or-undertired-bedtime/render-v3/reels-motionD/reel-tiktok/reel-tiktok.mp4",
+    "sha256": "4a8bd4862c1927f49f6b268e9b410316549e2847d7a3d403a714371d76b2b70f",
+    "size_bytes": 2214073,
+    "sidecar": null,
+    "sidecar_created_at": null,
+    "how": "video stream-copied (-c:v copy) + silent AAC 48 kHz stereo track added"
+  },
+  "frame_check": {
+    "frames_src": 600,
+    "frames_kit": 600,
+    "packet_md5_identical": true,
+    "decoded_md5_identical": true,
+    "decoded_lines_identical": true
+  },
+  "slides_source": {
+    "dir": null,
+    "how": "from the source video's sidecar json (not re-rendered)",
+    "meta_text": true
+  },
+  "audio": {
+    "mode": "silent"
+  },
+  "logo": null,
+  "total_s": 20.0,
+  "check": {
+    "duration_s": 20.0,
+    "size_bytes": 2235140,
+    "video_codec": "h264",
+    "profile": "High",
+    "width": 1080,
+    "height": 1920,
+    "pix_fmt": "yuv420p",
+    "fps": 30.0,
+    "frames": 600,
+    "avg_fps": 30.0,
+    "audio_codec": "aac",
+    "audio_rate": 48000,
+    "audio_channels": 2,
+    "faststart": true,
+    "edit_list": true,
+    "ok": true,
+    "problems": []
+  }
+}

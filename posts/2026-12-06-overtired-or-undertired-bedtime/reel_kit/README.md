@@ -1,0 +1,127 @@
+# Reel kit: 2026-12-06-overtired-or-undertired-bedtime
+
+**AI-GENERATED: this post must carry the AI-generated label on every platform (TikTok, Instagram, Facebook and YouTube).**
+
+`reel.mp4`: 20.0 s, 2.2 MB, 1080x1920, silent; slides from `None`.
+
+## Checklist
+
+1. AI label REQUIRED on Instagram: before sharing, Advanced settings → turn ON **AI label**.
+2. AI label REQUIRED on the Facebook Page: before sharing, turn ON the **AI info / AI label** toggle.
+3. AI label REQUIRED (this post uses AI-generated images): before posting, More options → turn ON **AI-generated content**. Do not post without it.
+4. YouTube (optional): set the altered/synthetic content toggle only if YouTube requires it (Denis, Nov 14: YouTube has a dedicated field; no AI line in the description).
+5. Download `reel.mp4` to your phone (on the kit page: tap **Download reel.mp4**, or long-press the video and save it).
+6. The video is **silent**. Sounds differ per platform; see the **Sound** block (Instagram and Facebook are separate). If it has no picks yet: on Instagram pick a trending sound that fits a calm, parent-friendly mood, and on the Facebook Page only a Sound Collection track tagged 'Royalty-free'.
+7. Instagram (from the **Instagram app**, not Meta Business Suite): on your phone open an Instagram pick's **audio link** → tap **Use audio** → pick `reel.mp4` → Next → paste the **IG caption** below. If none of the songs are available, use the Instagram backup (royalty-free).
+8. Don't boost (or tag as a paid partnership) a Reel that uses a licensed song.
+9. Cover: pick the first slide (the hook) as the cover / Reels-tab thumbnail.
+10. Facebook Page: switch to the Napapp Page → Reel → same `reel.mp4` → add a **Facebook** pick from the Sound block (Sound Collection, only tracks tagged 'Royalty-free'; or the CC0 re-render) → paste the **FB caption** below.
+11. Don't tick "also share to Facebook" in Instagram if you're posting the FB Reel separately (it would post twice; a licensed IG song may not carry over to the Page anyway).
+12. After posting, send Bob the two links so the stats script can match them to this post.
+13. Upload the 9:16 reel as a Short to @getnapapp, paste the title and description. Optional: set the altered/synthetic content toggle only if YouTube requires it.
+
+## Notes
+
+- AI-GENERATED: this post must carry the AI-generated label on every platform (TikTok, Instagram, Facebook and YouTube).
+- `reel.mp4` is Lee's `reel-tiktok.mp4` used as-is (video stream-copied (-c:v copy) + silent AAC 48 kHz stereo track added); frames verified identical.
+- TikTok caption: approved text from post.md (## TikTok Caption).
+
+## TikTok caption (posted from this kit)
+
+```
+Bedtime battle? Too tired, or not? 🌙
+Cleveland Clinic: overtired babies can fuss or rub their eyes, and spotting early sleepy cues may help you start settling sooner.
+If they're still playful and alert, they may not be sleepy yet. Try keeping the lead-up calm, and start when those cues show.
+Which one is yours tonight?
+Save this and follow for more tips. Napapp logs sleep and feeds in one tap. Link in bio.
+
+#newmom #newborn #napapp #bedtimebattle
+```
+
+## YouTube Shorts
+
+Title:
+
+```
+Bedtime battle? Too tired, or not tired enough? #shorts #bedtimebattle #newborn
+```
+
+Description:
+
+```
+Bedtime battle? Too tired, or not? 🌙
+Overtired babies can fuss or rub their eyes, and spotting early sleepy cues may help you start settling sooner (Cleveland Clinic).
+If they're still playful and alert, they may not be sleepy yet. Try keeping the lead-up calm, and start when those cues show.
+Which one is yours tonight?
+
+Save this and follow for more tips. Napapp logs sleep and feeds in one tap. Link in bio.
+```
+
+## Sound
+
+### Instagram (@getnapapp)
+
+> **How to post on Instagram:** Post from the Instagram app (not Meta Business Suite). Open the song's audio link on your phone and tap 'Use audio'. Don't boost (or tag as a paid partnership) a Reel that uses a licensed song.
+>
+> **Notes for this post:** SCHEDULE (tiktok_slots.json crew slot, Garry from Vira picks, Nov 30 2026; plan/viral-plan-2026-12-01_05.md, Vira): 2026-12-02 17:00 ET, short-naps-myth-vs-fact. Faceless motion-graphic MYTH vs FACT video (4 struck-through myth/fact pairs), v3 kit, 9:16. Crew decision under Denis via Commander, Nov 30 (no per-post approval; Lee locks FINAL). Hook: "Myth: a short nap means your baby's a bad napper.". Rendered with NO baked-in audio, so a sound is required on every platform; Denis adds it in-app when he hand-posts from the kit. IG/FB are Reels, so the CC0 --track bake-in fallback applies only if no IG/FB pick is available.
+ADDED Nov 30, 2:30 PM ET (NEW entry, Vira): Picks copied from the current Nov 30 9:00 AM ET recheck (daycare-naps-pov): TikTok Chopin Nocturne No. 2 (Piano Mono), then Ain't Nobody Else Like You, then Coming Up Roses (Chopin Nocturne No. 2 (Piano Mono) LEADS: calm, cleared for business, no vocals under text). IG The Blue Danube Waltz, then November, then Coming Up Roses. FB/ig_backup: Sound Collection 'Royalty-free' searches + CC0 --track soft-as-a-dry-pillow bake-in fallback. Kit posting notes must list Chopin Nocturne No. 2 as the sound Denis adds in the TikTok app, plus the AI-label note (turn on the platform AI-generated label at upload). Note: tiktok_slots.json currently sets sound_slug=daycare-naps-pov for this slot, so the kit Sound block resolves to that entry (same picks) until Garry/Bob clear or repoint sound_slug. Gets a day-ahead re-check.
+RECHECK Dec 1, 9:00 AM ET (RECHECK, Vira): 2026-12-01 17:00 ET short-naps-myth-vs-fact: CONFIRMED (today; render approved, kit posts/2026-12-01-short-naps-myth-vs-fact). IG pick change: 'November' dropped, 'Yellow' added as backup. IG now The Blue Danube Waltz, then Yellow, then Coming Up Roses. TikTok unchanged (Chopin Nocturne No. 2 (Piano Mono), then Ain't Nobody Else Like You, then Coming Up Roses). Rendered with no baked-in audio, so a sound is required on every platform. Trend check Dec 1, 9:00 AM ET (public sources only): TikTok: Octohog (updated Dec 1, 3:53 AM UTC = Nov 30, 10:53 PM ET) has Coming Up Roses at #8 'Cleared', 272.8K videos (270.2K Nov 30), flat but charting and cleared, so it stays the third, big-trend fallback, on watch. Chopin Nocturne No. 2 (Piano Mono) and Ain't Nobody Else Like You stay the calm, cleared leads. Top of the board unchanged (My Moon My Man #1 6.4K; Steve Lacy; holiday songs held back; Chasing Cars is a lyric love song, not added). IG CHANGE: SocialPilot published its Dec 2-10 edition (Deck The Halls (Jazz), white xmas, Vogue, Who You Share it With, Three Hand Jack, These Words, Easy, Yellow, ...). 'November' (Past Day) is a November photo-dump sound, now out of season and off the new list, so it is DROPPED; 'Yellow' (Coldplay, #9 Rising, 65K Reels) replaces it as IG backup. The Blue Danube Waltz (primary) and Coming Up Roses (backup) are off SocialPilot's new list but still on CreatorDB (still the week-of-Nov 18 edition), so they stay, ON WATCH: if not in the picker or fading next check, Yellow moves up. FB / ig_backup unchanged (Sound Collection 'Royalty-free' searches + CC0 --track bake-in fallback; IG/FB are Reels). No posts planned after Dec 5 yet.
+
+- **The Blue Danube Waltz** · Royal Symphony Orchestra (primary)
+  - link: https://www.instagram.com/reels/audio/2488033034771649/
+  - why: Gentle classical instrumental with no lyrics; the 'mundane as grand ballet' joke fits POV/bedtime-routine humour and loops smoothly
+  - how: Best: open https://www.instagram.com/reels/audio/2488033034771649/ on the phone and tap 'Use audio' (exact track). Or in the Reels editor, Add audio and search 'The Blue Danube Waltz Royal Symphony Orchestra', then pick the result whose artist is exactly 'Royal Symphony Orchestra' (not a cover, sped-up version or 'original audio').
+  - trend: CreatorDB week of Nov 18, 2026: #14, Rising, Heat 38, 50K reels ('treating the mundane like a grand ballet'); SocialPilot Nov 17-25: #11
+  - confidence: MEDIUM: trending on IG per CreatorDB week of Nov 18 and SocialPilot Nov 17-25; audio page link from SocialPilot's 'Instagram Audio Link'; availability on @getnapapp (Creator, Canada) is UNVERIFIED until it appears in the picker; instrumental, no lyrics; pick the exact 'Royal Symphony Orchestra' recording
+- **Yellow** · Coldplay (backup)
+  - link: https://www.instagram.com/reels/audio/1165523102698340/
+  - why: Warm, hopeful, rising 'hello December' sound; tender lyrics ('look at the stars, look how they shine for you') suit night-feed and newborn moments, nothing that clashes with baby sleep
+  - how: Best: open https://www.instagram.com/reels/audio/1165523102698340/ on the phone and tap 'Use audio' (exact track). Or in the Reels editor, Add audio and search 'Yellow Coldplay', then pick the result whose artist is exactly 'Coldplay' (not a cover, sped-up version or 'original audio').
+  - trend: SocialPilot Dec 2-10, 2026 edition: #9, Stage Rising, 65K Reels, mood 'Glowing, hopeful' (the 'hello December' sound)
+  - confidence: MEDIUM: trending on IG per SocialPilot Dec 2-10; audio page link from SocialPilot's 'Instagram Audio Link'; availability on @getnapapp (Creator, Canada) is UNVERIFIED until it appears in the picker; vocal track, so Denis should pick a soft section (verse) under the text
+- **Coming Up Roses** · Harry Styles (backup)
+  - link: https://www.instagram.com/reels/audio/1969670177763370/
+  - why: Warm, grateful-sounding trend play for 'small wins' parent moments; strongest IG momentum of the calm-compatible sounds
+  - how: Best: open https://www.instagram.com/reels/audio/1969670177763370/ on the phone and tap 'Use audio' (exact track). Or in the Reels editor, Add audio and search 'Coming Up Roses Harry Styles', then pick the result whose artist is exactly 'Harry Styles' (not a cover, sped-up version or 'original audio').
+  - trend: CreatorDB week of Nov 18, 2026: #6, Rising, Heat 55, 116K reels, #57 Spotify US +29 ('silly little life' gratitude montage); SocialPilot Nov 17-25: #6 (49K to 116K reels in under 3 weeks)
+  - confidence: MEDIUM: trending on IG per CreatorDB week of Nov 18 and SocialPilot Nov 17-25; audio page link from SocialPilot's 'Instagram Audio Link'; availability on @getnapapp (Creator, Canada) is UNVERIFIED until it appears in the picker; lyrics/section not listened to: Denis should check the chosen section before posting
+
+**Instagram backup (royalty-free):**
+
+- When: Use this if none of the IG songs appear or they're greyed out: a 'Royalty-free' Sound Collection track (any account type), or bake in the CC0 track.
+- Sound Collection ('Royalty-free'): In the Reels editor tap Add audio, type 'lullaby', and only pick a track tagged 'Royalty-free' (Meta's label for Sound Collection audio). Write the exact title and artist back here once you've picked one.
+- CC0 track (baked in): Soft as a dry pillow (Loyalty Freak Music), Not in the picker. Re-render with: reel/render_reel.py ... --track soft-as-a-dry-pillow (music baked in, -16 LUFS), then upload with no in-app sound
+
+### Facebook Page
+
+- **Meta Sound Collection: first result labelled 'Royalty-free' for 'lullaby' (exact title not verifiable from public sources)** · as listed in the picker (unverified) (primary)
+  - link: https://www.facebook.com/sound/collection/
+  - why: Soft, sleepy instrumental under a short Reel
+  - how: In the Reels editor tap Add audio, type 'lullaby', and only pick a track tagged 'Royalty-free' (Meta's label for Sound Collection audio). Write the exact title and artist back here once you've picked one.
+  - confidence: MEDIUM: Meta's docs confirm Sound Collection / 'Royalty-free' audio is usable by business accounts and Pages; no specific track verified (the catalogue needs a login, which isn't allowed)
+- **Meta Sound Collection: first result labelled 'Royalty-free' for 'soft piano' (exact title not verifiable from public sources)** · as listed in the picker (unverified) (backup)
+  - link: https://www.facebook.com/sound/collection/
+  - why: Quiet piano bed; lets the on-screen text do the work
+  - how: In the Reels editor tap Add audio, type 'soft piano', and only pick a track tagged 'Royalty-free' (Meta's label for Sound Collection audio). Write the exact title and artist back here once you've picked one.
+  - confidence: MEDIUM: Meta's docs confirm Sound Collection / 'Royalty-free' audio is usable by business accounts and Pages; no specific track verified (the catalogue needs a login, which isn't allowed)
+- **Soft as a dry pillow** · Loyalty Freak Music (backup (baked-in))
+  - link: https://archive.org/details/loyalty-freak-music-chill-for-real
+  - why: Chill, low-key bed for an informational post
+  - how: Not in the picker. Re-render with: reel/render_reel.py ... --track soft-as-a-dry-pillow (music baked in, -16 LUFS), then upload with no in-app sound
+  - licence: CC0 1.0 (reel/music/manifest.json, sha256-checked)
+  - confidence: HIGH for licence (CC0, commercial use OK, confirmed on archive.org + artist page); mood UNVERIFIED (nobody has listened yet); small risk of a false Content ID claim (artist FAQ)
+
+**TikTok picks:**
+
+- Chopin Nocturne No. 2 (Piano Mono) (https://www.tiktok.com/music/chopin-nocturne-no-2-piano-mono-6817665487665629186) · moshimo sound design
+  - why: Calm piano under a silent video or slides; no vocals under the text overlays [DataSocial: Cleared for business, no vocals]
+- Ain't Nobody Else Like You (https://www.tiktok.com/music/aint-nobody-else-like-you-6929011722951624705) · Cass Elliot
+  - why: Tender, wind-down mood [Octohog: Cleared, Oct 29 10:04 AM ET]
+- Coming Up Roses (https://www.tiktok.com/music/coming-up-roses-7613798254214187009) · Harry Styles
+  - why: Big-trend option if the calmer picks are missing in the picker [Octohog: Cleared, Oct 29 10:04 AM ET]
+
+Picks as of Dec 1, 2026, 9:00 AM ET
+
+_Only use sounds cleared for business use: TikTok's Commercial sounds list; on the Facebook Page only Sound Collection tracks tagged 'Royalty-free' (or the baked-in CC0 track); on Instagram only the songs listed here, added via their audio link, or the royalty-free backup._
+
+Captions: see `captions.md` (or the kit page).
