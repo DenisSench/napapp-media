@@ -1,12 +1,12 @@
 {
   "post": "2026-12-05-night-feed-kit-checklist",
   "file": "reel.mp4",
-  "sha256": "6125bb60ad5078ce96f6466159a43b04bc0088c65392ed13dc10cef3e71af03e",
-  "created_at": "2026-12-04T15:21:36-0500",
+  "sha256": "09a64335b96998fc2e4051af00d874ca374e3f869f016f201a3db52c0f39dad6",
+  "created_at": "2026-12-04T17:33:35-0500",
   "source_video": {
     "path": "/workspace/napapp-tiktok/posts/2026-12-05-night-feed-kit-checklist/reel-tiktok.mp4",
-    "sha256": "38c6ddbf6d37be64508e41dcf8a22584b6d9e4c836891a52c380c040d5765b2e",
-    "size_bytes": 9391943,
+    "sha256": "41a2f5810f7b7d37ef3a104e89cc10fabd3d7ab3940e59bc7b16ec9f3a16e701",
+    "size_bytes": 13505453,
     "sidecar": "reel-tiktok.json",
     "sidecar_created_at": null,
     "how": "video stream-copied (-c:v copy) + silent AAC 48 kHz stereo track added"
@@ -30,7 +30,7 @@
   "total_s": 24.033,
   "check": {
     "duration_s": 24.033,
-    "size_bytes": 9417045,
+    "size_bytes": 13530491,
     "video_codec": "h264",
     "profile": "High",
     "width": 1080,
