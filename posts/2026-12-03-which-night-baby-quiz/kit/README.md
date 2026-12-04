@@ -56,7 +56,7 @@ Save this and follow for more tips. Napapp logs sleep and feeds in one tap. Link
 #newmom #newborn #napapp #babyquiz
 ```
 
-## Instagram · Thu Dec 3, 5:00 PM ET · Hand-post
+## Instagram · Thu Dec 3, 5:00 PM ET · Hand-post · POSTED
 
 Reel posted by you by hand
 
@@ -79,7 +79,7 @@ Save this and follow for more tips. Napapp logs sleep and feeds in one tap. Link
 #newmom #newborn #napapp #babyquiz
 ```
 
-## Facebook · Thu Dec 3, 5:00 PM ET · Hand-post
+## Facebook · Thu Dec 3, 5:00 PM ET · Hand-post · POSTED
 
 Reel posted by you by hand
 
