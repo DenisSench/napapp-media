@@ -1,12 +1,12 @@
 {
   "post": "2026-12-09-gas-or-hungry-night-fuss",
   "file": "reel.mp4",
-  "sha256": "9d75b94219cfeb3148f55fb57f80d529775081b88d9ba2ba28cb8107b8e32dea",
-  "created_at": "2026-12-04T16:24:47-0500",
+  "sha256": "caf3b9349b6739430af5adb10dd9c9fce569310d2bcb3c29176b5638aee7f7f8",
+  "created_at": "2026-12-04T17:53:42-0500",
   "source_video": {
     "path": "/workspace/napapp-tiktok/posts/2026-12-09-gas-or-hungry-night-fuss/reel-tiktok.mp4",
-    "sha256": "fa9895c0871bcd08012000b4b49909660382e080ebbc727296c71761db81708a",
-    "size_bytes": 8349689,
+    "sha256": "8d7d89cf2c0abcd056945617287d25c99c20c523e23fa9d41c5a1f151dbb8fd2",
+    "size_bytes": 8396782,
     "sidecar": null,
     "sidecar_created_at": null,
     "how": "video stream-copied (-c:v copy) + silent AAC 48 kHz stereo track added"
@@ -30,7 +30,7 @@
   "total_s": 23.0,
   "check": {
     "duration_s": 23.0,
-    "size_bytes": 8373755,
+    "size_bytes": 8420848,
     "video_codec": "h264",
     "profile": "High",
     "width": 1080,

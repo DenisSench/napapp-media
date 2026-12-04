@@ -1,12 +1,12 @@
 {
   "post": "2026-12-08-falling-asleep-during-feeds",
   "file": "reel.mp4",
-  "sha256": "b206d8b208b357061a2d45cee37fe8721591e27110e895ae60ea817101245e62",
-  "created_at": "2026-12-04T16:24:40-0500",
+  "sha256": "c0f09b41c03aca0f4291f9f8da1079bcfaf096c40ccc62326a7bdd3041eb2360",
+  "created_at": "2026-12-04T17:53:32-0500",
   "source_video": {
     "path": "/workspace/napapp-tiktok/posts/2026-12-08-falling-asleep-during-feeds/reel-tiktok.mp4",
-    "sha256": "84de6337c382213fdf0b030403dc31d7de65ab963e1093f8e523a33ab7b5c30e",
-    "size_bytes": 8981064,
+    "sha256": "e45f08bd905dc0d23224acabe5ce57d51dd574e751b00860925abde9ae0786cd",
+    "size_bytes": 9175260,
     "sidecar": null,
     "sidecar_created_at": null,
     "how": "video stream-copied (-c:v copy) + silent AAC 48 kHz stereo track added"
@@ -30,7 +30,7 @@
   "total_s": 23.0,
   "check": {
     "duration_s": 23.0,
-    "size_bytes": 9005154,
+    "size_bytes": 9199350,
     "video_codec": "h264",
     "profile": "High",
     "width": 1080,

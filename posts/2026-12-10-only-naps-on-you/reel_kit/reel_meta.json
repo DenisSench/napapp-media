@@ -1,12 +1,12 @@
 {
   "post": "2026-12-10-only-naps-on-you",
   "file": "reel.mp4",
-  "sha256": "162940b0e4bf78c712cccc6a1bb7bbf3e8d5d2ccd572edb25e9001f0b8d8f087",
-  "created_at": "2026-12-04T16:24:54-0500",
+  "sha256": "5416accf4f81967bc1385c61db626602691ecbee6fc7141bf2071a3e4d26c80e",
+  "created_at": "2026-12-04T17:53:52-0500",
   "source_video": {
     "path": "/workspace/napapp-tiktok/posts/2026-12-10-only-naps-on-you/reel-tiktok.mp4",
-    "sha256": "a04698fa7c4f0014cf923818c37e5d5161109bc03c41ed566cd72eefa6a366f7",
-    "size_bytes": 9670213,
+    "sha256": "28e6b114150d1d197501aa08e238134d3cbe26cfb258f43f8e23971b52865360",
+    "size_bytes": 10046810,
     "sidecar": null,
     "sidecar_created_at": null,
     "how": "video stream-copied (-c:v copy) + silent AAC 48 kHz stereo track added"
@@ -30,7 +30,7 @@
   "total_s": 23.0,
   "check": {
     "duration_s": 23.0,
-    "size_bytes": 9694263,
+    "size_bytes": 10070860,
     "video_codec": "h264",
     "profile": "High",
     "width": 1080,
