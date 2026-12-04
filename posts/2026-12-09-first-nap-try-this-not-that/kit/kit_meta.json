@@ -1,0 +1,60 @@
+{
+  "post": "2026-12-09-first-nap-try-this-not-that",
+  "kind": "video",
+  "meta_reels_only": false,
+  "meta_reel": null,
+  "approval": {
+    "state": "approved",
+    "label": "Approved",
+    "source": "STATUS",
+    "note": ""
+  },
+  "conflicts": [],
+  "sounds_fingerprint": "d5e2eec1728c0a12",
+  "platforms": {
+    "tiktok": {
+      "date": "2026-12-09",
+      "time": "17:00",
+      "status": "Approved",
+      "posted": false,
+      "mode": "hand",
+      "url": ""
+    },
+    "ig": {
+      "date": "2026-12-09",
+      "time": "17:00",
+      "status": "Approved",
+      "posted": false,
+      "mode": "hand",
+      "url": ""
+    },
+    "fb": {
+      "date": "2026-12-09",
+      "time": "17:00",
+      "status": "Approved",
+      "posted": false,
+      "mode": "hand",
+      "url": ""
+    },
+    "yt": {
+      "date": "2026-12-09",
+      "time": "17:00",
+      "status": "Approved",
+      "posted": false,
+      "mode": "hand",
+      "url": ""
+    }
+  },
+  "files": {
+    "README.md": "b9fff566651091d4e6d66edfcf3bd5cd4dd63468bac6983e291cb9dc7d4b3f17",
+    "fb_caption.txt": "8047ae17d23c92355aef4a492cbd3c46ff2f6ded1be83b178ea3429964afd8e0",
+    "ig_caption.txt": "8047ae17d23c92355aef4a492cbd3c46ff2f6ded1be83b178ea3429964afd8e0",
+    "index.html": "c79966557182ae24d3a782410e9682f724f4ea7f387fdab32320b70a093bcc5f",
+    "tiktok_caption.txt": "8047ae17d23c92355aef4a492cbd3c46ff2f6ded1be83b178ea3429964afd8e0",
+    "youtube_description.txt": "1228cad32c549435315d7ff549d682e083482e1e7993be82033806df6212e146",
+    "youtube_title.txt": "ccc01948bbb6f6313b87209602dd96ec3bd09414856277f809d092d8b008fe71"
+  },
+  "refs": {
+    "reel_kit/reel.mp4": "91726216cec7395a924e84e346b58194b909d3b050bbf6786b425b54574f9159"
+  }
+}

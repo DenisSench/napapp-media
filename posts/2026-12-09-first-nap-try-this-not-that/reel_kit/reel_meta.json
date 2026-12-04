@@ -1,0 +1,50 @@
+{
+  "post": "2026-12-09-first-nap-try-this-not-that",
+  "file": "reel.mp4",
+  "sha256": "91726216cec7395a924e84e346b58194b909d3b050bbf6786b425b54574f9159",
+  "created_at": "2026-12-04T15:01:47-0500",
+  "source_video": {
+    "path": "/workspace/napapp-tiktok/posts/2026-12-09-first-nap-try-this-not-that/reel-tiktok.mp4",
+    "sha256": "7953a5a0c966db8da166edf558a9cd269cb0f8f053e1126316c4f79f4850e64a",
+    "size_bytes": 3188231,
+    "sidecar": null,
+    "sidecar_created_at": null,
+    "how": "video stream-copied (-c:v copy) + silent AAC 48 kHz stereo track added"
+  },
+  "frame_check": {
+    "frames_src": 720,
+    "frames_kit": 720,
+    "packet_md5_identical": true,
+    "decoded_md5_identical": true,
+    "decoded_lines_identical": true
+  },
+  "slides_source": {
+    "dir": null,
+    "how": "from the source video's sidecar json (not re-rendered)",
+    "meta_text": true
+  },
+  "audio": {
+    "mode": "silent"
+  },
+  "logo": null,
+  "total_s": 24.0,
+  "check": {
+    "duration_s": 24.0,
+    "size_bytes": 3213381,
+    "video_codec": "h264",
+    "profile": "High",
+    "width": 1080,
+    "height": 1920,
+    "pix_fmt": "yuv420p",
+    "fps": 30.0,
+    "frames": 720,
+    "avg_fps": 30.0,
+    "audio_codec": "aac",
+    "audio_rate": 48000,
+    "audio_channels": 2,
+    "faststart": true,
+    "edit_list": true,
+    "ok": true,
+    "problems": []
+  }
+}
