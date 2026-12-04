@@ -837,8 +837,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:first-nap-try-this-not-that-tt-ig-fb-yt@napapp.io
-DTSTAMP:20261204T195144Z
-SEQUENCE:0
+DTSTAMP:20261204T200854Z
+SEQUENCE:1
 DTSTART;TZID=America/Toronto:20261209T170000
 DTEND;TZID=America/Toronto:20261209T171500
 SUMMARY:Post: First nap try this not that [TT/IG/FB/YT]
@@ -846,11 +846,10 @@ DESCRIPTION:• TikTok: post the video by hand from the kit\n• Instagram:
   post the Reel by hand\n• Facebook: post the Reel by hand\n• YouTube: 
  upload the 9:16 reel as a Short to @getnapapp (hand-post\; paste the title
   and description from the kit)\n\nApproval: Approved (one approval for all
-  platforms)\n⚠ Approvals disagree: STATUS says Approved but TikTok 'Plan
- ned'\, IG 'Planned'\, FB 'Planned'\, YT 'Planned' on the calendar\nKit: ht
- tps://media.napapp.io/cal-lvt4wit7/\nDashboard: https://media.napapp.io/ca
- l-lvt4wit7/
-URL:https://media.napapp.io/cal-lvt4wit7/
+  platforms)\nKit: https://media.napapp.io/posts/2026-12-09-first-nap-try-t
+ his-not-that/kit/\nDashboard: https://media.napapp.io/cal-lvt4wit7/
+URL:https://media.napapp.io/posts/2026-12-09-first-nap-try-this-not-that/ki
+ t/
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 BEGIN:VALARM
