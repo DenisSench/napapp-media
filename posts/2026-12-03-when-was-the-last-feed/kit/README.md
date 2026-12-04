@@ -29,7 +29,7 @@ Safe sleep: on their back, on a firm, flat surface, in an empty crib, every slee
 Save this and follow for more tips. Napapp logs sleep and feeds in one tap. Link in bio.
 ```
 
-## TikTok · Thu Dec 3, 12:00 PM ET · Hand-post
+## TikTok · Thu Dec 3, 12:00 PM ET · Hand-post · POSTED
 
 video posted by you by hand (no inbox draft for video slots)
 
@@ -52,7 +52,7 @@ Save this and follow for more tips. Napapp logs sleep and feeds in one tap. Link
 #newmom #newborn #napapp #feedinglog
 ```
 
-## Instagram · Thu Dec 3, 12:00 PM ET · Hand-post
+## Instagram · Thu Dec 3, 12:00 PM ET · Hand-post · POSTED
 
 Reel posted by you by hand
 
@@ -74,7 +74,7 @@ Link in bio.
 #newmom #newborn #napapp #feedinglog
 ```
 
-## Facebook · Thu Dec 3, 12:00 PM ET · Hand-post
+## Facebook · Thu Dec 3, 12:00 PM ET · Hand-post · POSTED
 
 Reel posted by you by hand
 
