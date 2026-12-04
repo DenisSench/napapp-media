@@ -1,0 +1,158 @@
+# Kit: 2026-12-09-gas-or-hungry-night-fuss (TikTok, Instagram, Facebook and YouTube)
+
+Approval: Approved (one approval for all platforms)
+
+
+Asset: ../reel_kit/reel.mp4
+
+## YouTube Shorts · Wed Dec 9, 12:00 PM ET · Hand-post
+
+upload the 9:16 reel as a Short to @getnapapp by hand (paste the title and description from the kit)
+
+1. YouTube (optional): set the altered/synthetic content toggle only if YouTube requires it (Denis, Nov 14: YouTube has a dedicated field; no AI line in the description).
+2. Upload the 9:16 reel as a Short to @getnapapp, paste the title and description. Optional: set the altered/synthetic content toggle only if YouTube requires it.
+
+Title:
+
+```
+Night fussing: gas, or hungry? #shorts #nightwakes #newborn
+```
+
+Description:
+
+```
+Night fussing: gas, or hungry? These are common looks, not a diagnosis.
+Hungry can look like rooting, hands to mouth and fussiness. Gas can look like squirming and legs pulled up.
+Not sure? Try a feed. Young babies need night feeds. For possible gas, try a burp break upright on your shoulder.
+Save this and follow for more tips. Napapp logs sleep and feeds in one tap. Link in bio.
+```
+
+## TikTok · Wed Dec 9, 12:00 PM ET · Hand-post
+
+video posted by you by hand (no inbox draft for video slots)
+
+1. AI label REQUIRED (this post uses AI-generated images): before posting, More options → turn ON AI-generated content. Do not post without it.
+2. Download reel.mp4 (top of this page).
+3. TikTok (logged in as @nap_app): + → Upload → reel.mp4.
+4. Add sound: a TikTok pick below, or a trending sound cleared for business use (Commercial sounds only).
+5. Tap Copy TikTok caption and paste it (caption + hashtags).
+6. More options → Content disclosure ON → "Your brand". Do NOT tick "Branded content".
+7. Post, then send the TikTok link to Bob/Commander so it's logged.
+
+Caption (reel_kit/captions.md):
+
+```
+Night fussing: gas, or hungry? 🌙
+Hungry can look like rooting, hands to mouth and fussiness (AAP). Gas can look like squirming and legs pulled up (Cleveland Clinic). Not sure? Try a feed. Young babies need night feeds. For possible gas, try a burp break upright on your shoulder. Keep lights dim either way.
+Which one was it last night?
+Save this and follow for more tips. Napapp logs sleep and feeds in one tap. Link in bio.
+
+#newmom #newborn #napapp #nightwakes
+```
+
+## Instagram · Wed Dec 9, 12:00 PM ET · Hand-post
+
+Reel posted by you by hand
+
+1. AI label REQUIRED on Instagram: before sharing, Advanced settings → turn ON AI label.
+2. Instagram app (not Meta Business Suite): open an Instagram pick's audio link → Use audio → pick reel.mp4 → Next.
+3. Paste the IG caption. Cover: the first slide (the hook).
+4. Don't tick "also share to Facebook" (FB Reel is posted separately). Don't boost a Reel that uses a licensed song.
+5. Send Bob the link after posting.
+
+Caption (reel_kit/captions.md):
+
+```
+Night fussing: gas, or hungry? 🌙
+Hungry can look like rooting, hands to mouth and fussiness (AAP). Gas can look like squirming and legs pulled up (Cleveland Clinic). Not sure? Try a feed. Young babies need night feeds. For possible gas, try a burp break upright on your shoulder. Keep lights dim either way.
+Which one was it last night?
+Save this and follow for more tips. Napapp logs sleep and feeds in one tap. Link in bio.
+
+#newmom #newborn #napapp #nightwakes
+```
+
+## Facebook · Wed Dec 9, 12:00 PM ET · Hand-post
+
+Reel posted by you by hand
+
+1. AI label REQUIRED on the Facebook Page: before sharing, turn ON the AI info / AI label toggle.
+2. Facebook: switch to the Napapp Page → Reel → the same reel.mp4.
+3. Add a Facebook pick below (Sound Collection, only tracks tagged 'Royalty-free').
+4. Paste the FB caption → Post. Send Bob the link.
+
+Caption (reel_kit/captions.md):
+
+```
+Night fussing: gas, or hungry? 🌙
+Hungry can look like rooting, hands to mouth and fussiness (AAP). Gas can look like squirming and legs pulled up (Cleveland Clinic). Not sure? Try a feed. Young babies need night feeds. For possible gas, try a burp break upright on your shoulder. Keep lights dim either way.
+Which one was it last night?
+Save this and follow for more tips. Napapp logs sleep and feeds in one tap. Link in bio.
+
+#newmom #newborn #napapp #nightwakes
+```
+
+## Sound
+
+**TikTok picks:**
+
+- Chopin Nocturne No. 2 (Piano Mono) (https://www.tiktok.com/music/chopin-nocturne-no-2-piano-mono-6817665487665629186) · moshimo sound design
+  - why: Calm piano under a silent video or slides; no vocals under the text overlays [DataSocial: Cleared for business, no vocals]
+- Ain't Nobody Else Like You (https://www.tiktok.com/music/aint-nobody-else-like-you-6929011722951624705) · Cass Elliot
+  - why: Tender, wind-down mood [Octohog: Cleared, Oct 29 10:04 AM ET]
+- Coming Up Roses (https://www.tiktok.com/music/coming-up-roses-7613798254214187009) · Harry Styles
+  - why: Big-trend option if the calmer picks are missing in the picker [Octohog: Cleared, Oct 29 10:04 AM ET]
+
+### Instagram (@getnapapp)
+
+> **How to post on Instagram:** Post from the Instagram app (not Meta Business Suite). Open the song's audio link on your phone and tap 'Use audio'. Don't boost (or tag as a paid partnership) a Reel that uses a licensed song.
+>
+> **Notes for this post:** SCHEDULE (Vira daily plan Dec 4 2026 rerun, plan/viral-plan-2026-12-01_05.md; Garry to slot): 2026-12-09 12:00 ET, gas-or-hungry-night-fuss. Footage tips, 'gas or hungry' comparison, question hook. Crew decision under Denis's Nov 30 words (no per-post approval; Lee locks FINAL). Picks copied from feed-or-stir-night-waking. Rendered with no baked-in audio; Chopin added in-app on TikTok. AI label ON at upload.
+
+- **The Blue Danube Waltz** · Royal Symphony Orchestra (primary)
+  - link: https://www.instagram.com/reels/audio/2488033034771649/
+  - why: Gentle classical instrumental with no lyrics; the 'mundane as grand ballet' joke fits POV/bedtime-routine humour and loops smoothly
+  - how: Best: open https://www.instagram.com/reels/audio/2488033034771649/ on the phone and tap 'Use audio' (exact track). Or in the Reels editor, Add audio and search 'The Blue Danube Waltz Royal Symphony Orchestra', then pick the result whose artist is exactly 'Royal Symphony Orchestra' (not a cover, sped-up version or 'original audio').
+  - trend: CreatorDB week of Nov 18, 2026: #14, Rising, Heat 38, 50K reels ('treating the mundane like a grand ballet'); SocialPilot Nov 17-25: #11
+  - confidence: MEDIUM: trending on IG per CreatorDB week of Nov 18 and SocialPilot Nov 17-25; audio page link from SocialPilot's 'Instagram Audio Link'; availability on @getnapapp (Creator, Canada) is UNVERIFIED until it appears in the picker; instrumental, no lyrics; pick the exact 'Royal Symphony Orchestra' recording
+- **Yellow** · Coldplay (backup)
+  - link: https://www.instagram.com/reels/audio/1165523102698340/
+  - why: Warm, hopeful, rising 'hello December' sound; tender lyrics ('look at the stars, look how they shine for you') suit night-feed and newborn moments, nothing that clashes with baby sleep
+  - how: Best: open https://www.instagram.com/reels/audio/1165523102698340/ on the phone and tap 'Use audio' (exact track). Or in the Reels editor, Add audio and search 'Yellow Coldplay', then pick the result whose artist is exactly 'Coldplay' (not a cover, sped-up version or 'original audio').
+  - trend: SocialPilot Dec 2-10, 2026 edition: #9, Stage Rising, 65K Reels, mood 'Glowing, hopeful' (the 'hello December' sound)
+  - confidence: MEDIUM: trending on IG per SocialPilot Dec 2-10; audio page link from SocialPilot's 'Instagram Audio Link'; availability on @getnapapp (Creator, Canada) is UNVERIFIED until it appears in the picker; vocal track, so Denis should pick a soft section (verse) under the text
+- **Coming Up Roses** · Harry Styles (backup)
+  - link: https://www.instagram.com/reels/audio/1969670177763370/
+  - why: Warm, grateful-sounding trend play for 'small wins' parent moments; strongest IG momentum of the calm-compatible sounds
+  - how: Best: open https://www.instagram.com/reels/audio/1969670177763370/ on the phone and tap 'Use audio' (exact track). Or in the Reels editor, Add audio and search 'Coming Up Roses Harry Styles', then pick the result whose artist is exactly 'Harry Styles' (not a cover, sped-up version or 'original audio').
+  - trend: CreatorDB week of Nov 18, 2026: #6, Rising, Heat 55, 116K reels, #57 Spotify US +29 ('silly little life' gratitude montage); SocialPilot Nov 17-25: #6 (49K to 116K reels in under 3 weeks)
+  - confidence: MEDIUM: trending on IG per CreatorDB week of Nov 18 and SocialPilot Nov 17-25; audio page link from SocialPilot's 'Instagram Audio Link'; availability on @getnapapp (Creator, Canada) is UNVERIFIED until it appears in the picker; lyrics/section not listened to: Denis should check the chosen section before posting
+
+**Instagram backup (royalty-free):**
+
+- When: Use this if none of the IG songs appear or they're greyed out: a 'Royalty-free' Sound Collection track (any account type), or bake in the CC0 track.
+- Sound Collection ('Royalty-free'): In the Reels editor tap Add audio, type 'lullaby', and only pick a track tagged 'Royalty-free' (Meta's label for Sound Collection audio). Write the exact title and artist back here once you've picked one.
+- CC0 track (baked in): Soft as a dry pillow (Loyalty Freak Music), Not in the picker. Re-render with: reel/render_reel.py ... --track soft-as-a-dry-pillow (music baked in, -16 LUFS), then upload with no in-app sound
+
+### Facebook Page
+
+- **Meta Sound Collection: first result labelled 'Royalty-free' for 'lullaby' (exact title not verifiable from public sources)** · as listed in the picker (unverified) (primary)
+  - link: https://www.facebook.com/sound/collection/
+  - why: Soft, sleepy instrumental under a short Reel
+  - how: In the Reels editor tap Add audio, type 'lullaby', and only pick a track tagged 'Royalty-free' (Meta's label for Sound Collection audio). Write the exact title and artist back here once you've picked one.
+  - confidence: MEDIUM: Meta's docs confirm Sound Collection / 'Royalty-free' audio is usable by business accounts and Pages; no specific track verified (the catalogue needs a login, which isn't allowed)
+- **Meta Sound Collection: first result labelled 'Royalty-free' for 'soft piano' (exact title not verifiable from public sources)** · as listed in the picker (unverified) (backup)
+  - link: https://www.facebook.com/sound/collection/
+  - why: Quiet piano bed; lets the on-screen text do the work
+  - how: In the Reels editor tap Add audio, type 'soft piano', and only pick a track tagged 'Royalty-free' (Meta's label for Sound Collection audio). Write the exact title and artist back here once you've picked one.
+  - confidence: MEDIUM: Meta's docs confirm Sound Collection / 'Royalty-free' audio is usable by business accounts and Pages; no specific track verified (the catalogue needs a login, which isn't allowed)
+- **Soft as a dry pillow** · Loyalty Freak Music (backup (baked-in))
+  - link: https://archive.org/details/loyalty-freak-music-chill-for-real
+  - why: Chill, low-key bed for an informational post
+  - how: Not in the picker. Re-render with: reel/render_reel.py ... --track soft-as-a-dry-pillow (music baked in, -16 LUFS), then upload with no in-app sound
+  - licence: CC0 1.0 (reel/music/manifest.json, sha256-checked)
+  - confidence: HIGH for licence (CC0, commercial use OK, confirmed on archive.org + artist page); mood UNVERIFIED (nobody has listened yet); small risk of a false Content ID claim (artist FAQ)
+
+Picks as of Dec 4, 2026, 2:32 PM ET
+
+_Only use sounds cleared for business use: TikTok's Commercial sounds list; on the Facebook Page only Sound Collection tracks tagged 'Royalty-free' (or the baked-in CC0 track); on Instagram only the songs listed here, added via their audio link, or the royalty-free backup._
+

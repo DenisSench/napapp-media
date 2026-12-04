@@ -1,0 +1,50 @@
+{
+  "post": "2026-12-09-gas-or-hungry-night-fuss",
+  "file": "reel.mp4",
+  "sha256": "9d75b94219cfeb3148f55fb57f80d529775081b88d9ba2ba28cb8107b8e32dea",
+  "created_at": "2026-12-04T16:24:47-0500",
+  "source_video": {
+    "path": "/workspace/napapp-tiktok/posts/2026-12-09-gas-or-hungry-night-fuss/reel-tiktok.mp4",
+    "sha256": "fa9895c0871bcd08012000b4b49909660382e080ebbc727296c71761db81708a",
+    "size_bytes": 8349689,
+    "sidecar": null,
+    "sidecar_created_at": null,
+    "how": "video stream-copied (-c:v copy) + silent AAC 48 kHz stereo track added"
+  },
+  "frame_check": {
+    "frames_src": 690,
+    "frames_kit": 690,
+    "packet_md5_identical": true,
+    "decoded_md5_identical": true,
+    "decoded_lines_identical": true
+  },
+  "slides_source": {
+    "dir": null,
+    "how": "from the source video's sidecar json (not re-rendered)",
+    "meta_text": true
+  },
+  "audio": {
+    "mode": "silent"
+  },
+  "logo": null,
+  "total_s": 23.0,
+  "check": {
+    "duration_s": 23.0,
+    "size_bytes": 8373755,
+    "video_codec": "h264",
+    "profile": "High",
+    "width": 1080,
+    "height": 1920,
+    "pix_fmt": "yuv420p",
+    "fps": 30.0,
+    "frames": 690,
+    "avg_fps": 30.0,
+    "audio_codec": "aac",
+    "audio_rate": 48000,
+    "audio_channels": 2,
+    "faststart": true,
+    "edit_list": true,
+    "ok": true,
+    "problems": []
+  }
+}

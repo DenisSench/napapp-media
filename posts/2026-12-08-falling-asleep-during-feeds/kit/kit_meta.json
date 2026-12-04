@@ -1,0 +1,60 @@
+{
+  "post": "2026-12-08-falling-asleep-during-feeds",
+  "kind": "video",
+  "meta_reels_only": false,
+  "meta_reel": null,
+  "approval": {
+    "state": "approved",
+    "label": "Approved",
+    "source": "STATUS",
+    "note": ""
+  },
+  "conflicts": [],
+  "sounds_fingerprint": "e228672f05b34621",
+  "platforms": {
+    "tiktok": {
+      "date": "2026-12-08",
+      "time": "12:00",
+      "status": "Approved",
+      "posted": false,
+      "mode": "hand",
+      "url": ""
+    },
+    "ig": {
+      "date": "2026-12-08",
+      "time": "12:00",
+      "status": "Approved",
+      "posted": false,
+      "mode": "hand",
+      "url": ""
+    },
+    "fb": {
+      "date": "2026-12-08",
+      "time": "12:00",
+      "status": "Approved",
+      "posted": false,
+      "mode": "hand",
+      "url": ""
+    },
+    "yt": {
+      "date": "2026-12-08",
+      "time": "12:00",
+      "status": "Approved",
+      "posted": false,
+      "mode": "hand",
+      "url": ""
+    }
+  },
+  "files": {
+    "README.md": "9f5c7a10281b9c319dd8c52f4abd15aa9ee83a06042fc46cbb2d89537bf4abf2",
+    "fb_caption.txt": "ba805e2aff62f268139f16c9414e776b3ba07271d482c76efe27eedfd9f8152b",
+    "ig_caption.txt": "ba805e2aff62f268139f16c9414e776b3ba07271d482c76efe27eedfd9f8152b",
+    "index.html": "2a67e747894a842321ffd834c22e21925ab14a8cc5b1062248e764bae416a139",
+    "tiktok_caption.txt": "ba805e2aff62f268139f16c9414e776b3ba07271d482c76efe27eedfd9f8152b",
+    "youtube_description.txt": "a02c1f1fa97301d29216ac2d8169a6c4db89ddc66d8ff4284768696f8e3eec1b",
+    "youtube_title.txt": "76b35dca4750edbe89f3425482185dc494447a344fffcdc5ba3b08cc68401d98"
+  },
+  "refs": {
+    "reel_kit/reel.mp4": "b206d8b208b357061a2d45cee37fe8721591e27110e895ae60ea817101245e62"
+  }
+}

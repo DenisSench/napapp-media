@@ -1,12 +1,12 @@
 {
   "post": "2026-12-07-feed-or-stir-night-waking",
   "file": "reel.mp4",
-  "sha256": "0704e9a5f0a836ac760a4d7edaa1452b3bb9e71f73d347fce4347ac155ff709a",
-  "created_at": "2026-12-03T15:31:52-0500",
+  "sha256": "c6d712d1a1f71a62005e91988b4ff5d62e2af3c9bdeb50c1705dc964f3500d9d",
+  "created_at": "2026-12-04T16:24:33-0500",
   "source_video": {
-    "path": "/workspace/napapp-tiktok/proposals/2026-12-07/feed-or-stir-night-waking/render-v3/reel-tiktok.mp4",
-    "sha256": "a2cb02bbbdea9a7b0429f245d99fef3d352af254f8da2adac4a7122e2a226b7c",
-    "size_bytes": 10954552,
+    "path": "/workspace/napapp-tiktok/posts/2026-12-07-feed-or-stir-night-waking/reel-tiktok.mp4",
+    "sha256": "098779d56c4a7657d7bacb993459752cc887ee3705564840a4500e93de4bb116",
+    "size_bytes": 9447137,
     "sidecar": null,
     "sidecar_created_at": null,
     "how": "video stream-copied (-c:v copy) + silent AAC 48 kHz stereo track added"
@@ -30,7 +30,7 @@
   "total_s": 22.0,
   "check": {
     "duration_s": 22.0,
-    "size_bytes": 10977564,
+    "size_bytes": 9470177,
     "video_codec": "h264",
     "profile": "High",
     "width": 1080,
