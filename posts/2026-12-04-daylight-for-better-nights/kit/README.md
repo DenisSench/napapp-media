@@ -15,13 +15,13 @@ upload the 9:16 reel as a Short to @getnapapp by hand (paste the title and descr
 Title:
 
 ```
-POV: you haven't been outside all day. Daylight by day, calm evenings #shorts #outdoorplay #newborn
+Baby fights sleep every night? Check today's daylight #shorts #outdoorplay #newborn
 ```
 
 Description:
 
 ```
-POV: you haven't been outside all day 🌳☀️
+Baby fights sleep every night? Check how much daylight they got today. ☀️
 Try to get out for a walk with your baby every day (NHS); a morning walk can help set a baby's internal clock (AASM). Indoors, choose bright or sunny spaces by day (Cleveland Clinic).
 Under 6 months, keep babies out of direct sunlight (NHS). In the evening, dim the lights and wind down with calmer activities, like reading (NHS).
 Safe sleep: on their back, on a firm, flat surface, in an empty crib, every sleep until age 1.
@@ -44,10 +44,11 @@ video posted by you by hand (no inbox draft for video slots)
 Caption (reel_kit/captions.md):
 
 ```
-POV: you haven't been outside all day 🌳☀️
+Baby fights sleep every night? Check how much daylight they got today. ☀️
 NHS: try to get out for a walk with your baby every day. Under 6 months? Keep them out of direct sunlight.
 Indoors, Cleveland Clinic suggests bright or sunny spaces by day.
 Evenings: the NHS suggests dimming the lights and winding down with calmer activities, like reading.
+Where's your favourite daily walk?
 Save this and follow for more tips. Napapp logs sleep and feeds in one tap. Link in bio.
 
 #newmom #newborn #napapp #outdoorplay
@@ -66,10 +67,12 @@ Reel posted by you by hand
 Caption (reel_kit/captions.md):
 
 ```
-POV: you haven't been outside all day 🌳☀️
+Baby fights sleep every night? Check how much daylight they got today. ☀️
+
 NHS: try to get out for a walk with your baby every day. Under 6 months? Keep them out of direct sunlight.
 Indoors, Cleveland Clinic suggests bright or sunny spaces by day.
 Evenings: the NHS suggests dimming the lights and winding down with calmer activities, like reading.
+Where's your favourite daily walk?
 Save this and follow for more tips. Napapp logs sleep and feeds in one tap.
 Link in bio.
 
@@ -88,10 +91,11 @@ Reel posted by you by hand
 Caption (reel_kit/captions.md):
 
 ```
-POV: you haven't been outside all day 🌳☀️
+Baby fights sleep every night? Check how much daylight they got today. ☀️
 NHS: try to get out for a walk with your baby every day. Under 6 months? Keep them out of direct sunlight.
 Indoors, Cleveland Clinic suggests bright or sunny spaces by day.
 Evenings: the NHS suggests dimming the lights and winding down with calmer activities, like reading.
+Where's your favourite daily walk?
 Save this and follow for more tips. Napapp logs sleep and feeds in one tap. Link in bio.
 
 #newmom #newborn #napapp #outdoorplay

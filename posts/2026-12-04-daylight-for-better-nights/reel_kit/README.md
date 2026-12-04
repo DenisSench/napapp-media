@@ -2,7 +2,7 @@
 
 **AI-GENERATED: this post must carry the AI-generated label on every platform (TikTok, Instagram, Facebook and YouTube).**
 
-`reel.mp4`: 23.9 s, 9.8 MB, 1080x1920, silent; slides from `None`.
+`reel.mp4`: 23.9 s, 11.9 MB, 1080x1920, silent; slides from `None`.
 
 ## Checklist
 
@@ -29,10 +29,11 @@
 ## TikTok caption (posted from this kit)
 
 ```
-POV: you haven't been outside all day 🌳☀️
+Baby fights sleep every night? Check how much daylight they got today. ☀️
 NHS: try to get out for a walk with your baby every day. Under 6 months? Keep them out of direct sunlight.
 Indoors, Cleveland Clinic suggests bright or sunny spaces by day.
 Evenings: the NHS suggests dimming the lights and winding down with calmer activities, like reading.
+Where's your favourite daily walk?
 Save this and follow for more tips. Napapp logs sleep and feeds in one tap. Link in bio.
 
 #newmom #newborn #napapp #outdoorplay
@@ -43,13 +44,13 @@ Save this and follow for more tips. Napapp logs sleep and feeds in one tap. Link
 Title:
 
 ```
-POV: you haven't been outside all day. Daylight by day, calm evenings #shorts #outdoorplay #newborn
+Baby fights sleep every night? Check today's daylight #shorts #outdoorplay #newborn
 ```
 
 Description:
 
 ```
-POV: you haven't been outside all day 🌳☀️
+Baby fights sleep every night? Check how much daylight they got today. ☀️
 Try to get out for a walk with your baby every day (NHS); a morning walk can help set a baby's internal clock (AASM). Indoors, choose bright or sunny spaces by day (Cleveland Clinic).
 Under 6 months, keep babies out of direct sunlight (NHS). In the evening, dim the lights and wind down with calmer activities, like reading (NHS).
 Safe sleep: on their back, on a firm, flat surface, in an empty crib, every sleep until age 1.
