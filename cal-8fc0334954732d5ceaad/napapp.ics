@@ -527,6 +527,34 @@ TRIGGER:-PT5M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:daylight-for-better-nights-tt-ig-fb-yt@napapp.io
+DTSTAMP:20261130T195352Z
+SEQUENCE:1
+DTSTART;TZID=America/Toronto:20261204T120000
+DTEND;TZID=America/Toronto:20261204T121500
+SUMMARY:Post: Daylight for better nights [TT/IG/FB/YT]
+DESCRIPTION:• TikTok: post the video by hand from the kit\n• Instagram:
+  post the Reel by hand\n• Facebook: post the Reel by hand\n• YouTube: 
+ upload the 9:16 reel as a Short to @getnapapp (hand-post\; paste the title
+  and description from the kit)\n\nApproval: Approved (one approval for all
+  platforms)\nKit: https://media.napapp.io/posts/2026-12-04-daylight-for-be
+ tter-nights/kit/\nDashboard: https://media.napapp.io/cal-lvt4wit7/
+URL:https://media.napapp.io/posts/2026-12-04-daylight-for-better-nights/kit
+ /
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Post: Daylight for better nights [TT/IG/FB/YT] in 30 min
+TRIGGER:-PT30M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Post: Daylight for better nights [TT/IG/FB/YT] in 5 min
+TRIGGER:-PT5M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:things-i-wish-i-knew-newborn-sleep-tt-ig-fb-yt@napapp.io
 DTSTAMP:20261130T201754Z
 SEQUENCE:1
@@ -723,6 +751,35 @@ TRIGGER:-PT5M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:falling-asleep-during-feeds-tt-ig-fb-yt@napapp.io
+DTSTAMP:20261204T195144Z
+SEQUENCE:0
+DTSTART;TZID=America/Toronto:20261208T120000
+DTEND;TZID=America/Toronto:20261208T121500
+SUMMARY:Post: Falling asleep during feeds [TT/IG/FB/YT]
+DESCRIPTION:• TikTok: post the video by hand from the kit\n• Instagram:
+  post the Reel by hand\n• Facebook: post the Reel by hand\n• YouTube: 
+ upload the 9:16 reel as a Short to @getnapapp (hand-post\; paste the title
+  and description from the kit)\n\nApproval: Approved (one approval for all
+  platforms)\n⚠ Approvals disagree: STATUS says Approved but TikTok 'Plan
+ ned'\, IG 'Planned'\, FB 'Planned'\, YT 'Planned' on the calendar\nKit: ht
+ tps://media.napapp.io/cal-lvt4wit7/\nDashboard: https://media.napapp.io/ca
+ l-lvt4wit7/
+URL:https://media.napapp.io/cal-lvt4wit7/
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Post: Falling asleep during feeds [TT/IG/FB/YT] in 30 min
+TRIGGER:-PT30M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Post: Falling asleep during feeds [TT/IG/FB/YT] in 5 min
+TRIGGER:-PT5M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:app-next-feed-pov-tt-ig-fb-yt@napapp.io
 DTSTAMP:20261203T195736Z
 SEQUENCE:1
@@ -746,6 +803,93 @@ END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Post: App next feed pov [TT/IG/FB/YT] in 5 min
+TRIGGER:-PT5M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:gas-or-hungry-night-fuss-tt-ig-fb-yt@napapp.io
+DTSTAMP:20261204T195144Z
+SEQUENCE:0
+DTSTART;TZID=America/Toronto:20261209T120000
+DTEND;TZID=America/Toronto:20261209T121500
+SUMMARY:Post: Gas or hungry night fuss [TT/IG/FB/YT]
+DESCRIPTION:• TikTok: post the video by hand from the kit\n• Instagram:
+  post the Reel by hand\n• Facebook: post the Reel by hand\n• YouTube: 
+ upload the 9:16 reel as a Short to @getnapapp (hand-post\; paste the title
+  and description from the kit)\n\nApproval: Approved (one approval for all
+  platforms)\n⚠ Approvals disagree: STATUS says Approved but TikTok 'Plan
+ ned'\, IG 'Planned'\, FB 'Planned'\, YT 'Planned' on the calendar\nKit: ht
+ tps://media.napapp.io/cal-lvt4wit7/\nDashboard: https://media.napapp.io/ca
+ l-lvt4wit7/
+URL:https://media.napapp.io/cal-lvt4wit7/
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Post: Gas or hungry night fuss [TT/IG/FB/YT] in 30 min
+TRIGGER:-PT30M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Post: Gas or hungry night fuss [TT/IG/FB/YT] in 5 min
+TRIGGER:-PT5M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:first-nap-try-this-not-that-tt-ig-fb-yt@napapp.io
+DTSTAMP:20261204T195144Z
+SEQUENCE:0
+DTSTART;TZID=America/Toronto:20261209T170000
+DTEND;TZID=America/Toronto:20261209T171500
+SUMMARY:Post: First nap try this not that [TT/IG/FB/YT]
+DESCRIPTION:• TikTok: post the video by hand from the kit\n• Instagram:
+  post the Reel by hand\n• Facebook: post the Reel by hand\n• YouTube: 
+ upload the 9:16 reel as a Short to @getnapapp (hand-post\; paste the title
+  and description from the kit)\n\nApproval: Approved (one approval for all
+  platforms)\n⚠ Approvals disagree: STATUS says Approved but TikTok 'Plan
+ ned'\, IG 'Planned'\, FB 'Planned'\, YT 'Planned' on the calendar\nKit: ht
+ tps://media.napapp.io/cal-lvt4wit7/\nDashboard: https://media.napapp.io/ca
+ l-lvt4wit7/
+URL:https://media.napapp.io/cal-lvt4wit7/
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Post: First nap try this not that [TT/IG/FB/YT] in 30 min
+TRIGGER:-PT30M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Post: First nap try this not that [TT/IG/FB/YT] in 5 min
+TRIGGER:-PT5M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:only-naps-on-you-tt-ig-fb-yt@napapp.io
+DTSTAMP:20261204T195144Z
+SEQUENCE:0
+DTSTART;TZID=America/Toronto:20261210T120000
+DTEND;TZID=America/Toronto:20261210T121500
+SUMMARY:Post: Only naps on you [TT/IG/FB/YT]
+DESCRIPTION:• TikTok: post the video by hand from the kit\n• Instagram:
+  post the Reel by hand\n• Facebook: post the Reel by hand\n• YouTube: 
+ upload the 9:16 reel as a Short to @getnapapp (hand-post\; paste the title
+  and description from the kit)\n\nApproval: Approved (one approval for all
+  platforms)\n⚠ Approvals disagree: STATUS says Approved but TikTok 'Plan
+ ned'\, IG 'Planned'\, FB 'Planned'\, YT 'Planned' on the calendar\nKit: ht
+ tps://media.napapp.io/cal-lvt4wit7/\nDashboard: https://media.napapp.io/ca
+ l-lvt4wit7/
+URL:https://media.napapp.io/cal-lvt4wit7/
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Post: Only naps on you [TT/IG/FB/YT] in 30 min
+TRIGGER:-PT30M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Post: Only naps on you [TT/IG/FB/YT] in 5 min
 TRIGGER:-PT5M
 END:VALARM
 END:VEVENT
