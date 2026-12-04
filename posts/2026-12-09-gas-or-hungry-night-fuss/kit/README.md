@@ -21,7 +21,7 @@ Night fussing: gas, or hungry? #shorts #nightwakes #newborn
 Description:
 
 ```
-Night fussing: gas, or hungry? These are common looks, not a diagnosis.
+Night fussing: gas, or hungry?
 Hungry can look like rooting, hands to mouth and fussiness. Gas can look like squirming and legs pulled up.
 Not sure? Try a feed. Young babies need night feeds. For possible gas, try a burp break upright on your shoulder.
 Save this and follow for more tips. Napapp logs sleep and feeds in one tap. Link in bio.
