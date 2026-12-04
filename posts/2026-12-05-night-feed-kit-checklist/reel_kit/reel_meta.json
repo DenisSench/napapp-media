@@ -1,19 +1,19 @@
 {
   "post": "2026-12-05-night-feed-kit-checklist",
   "file": "reel.mp4",
-  "sha256": "835c94e7df9416c21cc87c197c6b9b2c7af23d27cff248fb5c94bf4439c76c67",
-  "created_at": "2026-12-03T15:40:39-0500",
+  "sha256": "6125bb60ad5078ce96f6466159a43b04bc0088c65392ed13dc10cef3e71af03e",
+  "created_at": "2026-12-04T15:21:36-0500",
   "source_video": {
     "path": "/workspace/napapp-tiktok/posts/2026-12-05-night-feed-kit-checklist/reel-tiktok.mp4",
-    "sha256": "e17872d3400a0a0ba9b33fb4388c05fcb5861576e03f80c43bb5732af17fc5db",
-    "size_bytes": 16619009,
+    "sha256": "38c6ddbf6d37be64508e41dcf8a22584b6d9e4c836891a52c380c040d5765b2e",
+    "size_bytes": 9391943,
     "sidecar": "reel-tiktok.json",
     "sidecar_created_at": null,
     "how": "video stream-copied (-c:v copy) + silent AAC 48 kHz stereo track added"
   },
   "frame_check": {
-    "frames_src": 717,
-    "frames_kit": 717,
+    "frames_src": 721,
+    "frames_kit": 721,
     "packet_md5_identical": true,
     "decoded_md5_identical": true,
     "decoded_lines_identical": true
@@ -27,17 +27,17 @@
     "mode": "silent"
   },
   "logo": null,
-  "total_s": 23.9,
+  "total_s": 24.033,
   "check": {
-    "duration_s": 23.9,
-    "size_bytes": 16643859,
+    "duration_s": 24.033,
+    "size_bytes": 9417045,
     "video_codec": "h264",
     "profile": "High",
     "width": 1080,
     "height": 1920,
     "pix_fmt": "yuv420p",
     "fps": 30.0,
-    "frames": 717,
+    "frames": 721,
     "avg_fps": 30.0,
     "audio_codec": "aac",
     "audio_rate": 48000,
