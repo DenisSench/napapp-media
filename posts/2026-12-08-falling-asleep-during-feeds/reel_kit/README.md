@@ -61,6 +61,7 @@ Save this and follow for more tips. Napapp logs sleep and feeds in one tap. Link
 > **How to post on Instagram:** Post from the Instagram app (not Meta Business Suite). Open the song's audio link on your phone and tap 'Use audio'. Don't boost (or tag as a paid partnership) a Reel that uses a licensed song.
 >
 > **Notes for this post:** SCHEDULE (Vira daily plan Dec 4 2026 rerun, plan/viral-plan-2026-12-01_05.md; Garry to slot): 2026-12-08 12:00 ET, falling-asleep-during-feeds. Footage tips (AI parent-and-baby GenerateVideo behind v3 motion D text), mid-feed doze topic, problem-first hook. Crew decision under Denis's Nov 30 words (no per-post approval; Lee locks FINAL). Picks copied from feed-or-stir-night-waking. Rendered with no baked-in audio; Chopin added in-app on TikTok. AI label ON at upload.
+RECHECK Dec 5, 8:58 AM ET (RECHECK, Vira): 2026-12-08 12:00 ET falling-asleep-during-feeds: Picks valid, no change; gets a day-ahead re-check (status approved). Rendered with no baked-in audio, so a sound is required on every platform. Trend check Dec 5, 8:58 AM ET (public sources only): TikTok: Octohog (updated Dec 5, 9:39 AM UTC = 4:39 AM ET) has Coming Up Roses slipping from #8 to #16 but still 'Cleared' and growing (278.8K videos vs 277K Dec 4), so it stays the third, big-trend fallback, on watch; if it leaves the board, drop it. Chopin Nocturne No. 2 (Piano Mono) and Ain't Nobody Else Like You stay the calm, cleared leads. Top of board otherwise unchanged (My Moon My Man #1 7K; holiday songs held back; Steve Lacy 'the feeling', Travis Scott not a fit). IG: SocialPilot's Dec 2-10 edition unchanged (Coldplay 'Yellow' still the 'hello December' sound); CreatorDB still the week-of-Nov 18 edition (Coming Up Roses rising, Blue Danube rising). No calm, sleep-safe new song worth adding. Blue Danube (primary) and Coming Up Roses stay ON WATCH; Yellow moves up if either is missing from the picker. FB / ig_backup unchanged (Sound Collection 'Royalty-free' searches + CC0 --track bake-in fallback; IG/FB are Reels). Planned posts run through Dec 10; all have entries.
 
 - **The Blue Danube Waltz** · Royal Symphony Orchestra (primary)
   - link: https://www.instagram.com/reels/audio/2488033034771649/
@@ -115,7 +116,7 @@ Save this and follow for more tips. Napapp logs sleep and feeds in one tap. Link
 - Coming Up Roses (https://www.tiktok.com/music/coming-up-roses-7613798254214187009) · Harry Styles
   - why: Big-trend option if the calmer picks are missing in the picker [Octohog: Cleared, Oct 29 10:04 AM ET]
 
-Picks as of Dec 4, 2026, 2:32 PM ET
+Picks as of Dec 5, 2026, 8:58 AM ET
 
 _Only use sounds cleared for business use: TikTok's Commercial sounds list; on the Facebook Page only Sound Collection tracks tagged 'Royalty-free' (or the baked-in CC0 track); on Instagram only the songs listed here, added via their audio link, or the royalty-free backup._
 
