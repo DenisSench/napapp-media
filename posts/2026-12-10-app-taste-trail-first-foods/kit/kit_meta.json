@@ -10,7 +10,7 @@
     "note": ""
   },
   "conflicts": [],
-  "sounds_fingerprint": "e40a777b67224a9c",
+  "sounds_fingerprint": "6312deeb2f58449b",
   "platforms": {
     "tiktok": {
       "date": "2026-12-10",
@@ -46,10 +46,10 @@
     }
   },
   "files": {
-    "README.md": "029c118fee755f5d7893282097edcdc2cce0c17c9cd3e6aa36e5082fa45bb961",
+    "README.md": "92566913d1349b10b6f10e43eaa261425e5ad5564012ab36dd557d699047189a",
     "fb_caption.txt": "816d73a9e5c1d07a0c86081416a20c8cc618e4fb0dda420559ac7d5651aed80c",
     "ig_caption.txt": "816d73a9e5c1d07a0c86081416a20c8cc618e4fb0dda420559ac7d5651aed80c",
-    "index.html": "3251cdaaba62f74db27ea119ff5b3ca500e7a011f1638181747ede1849751cbd",
+    "index.html": "dfb0d8a5c5b7229b1fba14226e43bd2b2d28388a2342ce7b2b987465d2d974e2",
     "tiktok_caption.txt": "816d73a9e5c1d07a0c86081416a20c8cc618e4fb0dda420559ac7d5651aed80c",
     "youtube_description.txt": "99b961897fd6316ba66db8f38636b653d5ea04b572505e33b1716ef44c0a4581",
     "youtube_title.txt": "9bfe2b87fce174d029d460dc5ef1ebe194967931c23e119a693ffcc0feac6177"
