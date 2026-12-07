@@ -5,12 +5,11 @@ Approval: Approved (one approval for all platforms)
 
 Asset: ../reel_kit/reel.mp4
 
-## YouTube Shorts · Wed Dec 9, 5:00 PM ET · Hand-post
+## YouTube Shorts · Sat Dec 12, 5:00 PM ET · Hand-post
 
 upload the 9:16 reel as a Short to @getnapapp by hand (paste the title and description from the kit)
 
-1. YouTube (optional): set the altered/synthetic content toggle only if YouTube requires it (Denis, Nov 14: YouTube has a dedicated field; no AI line in the description).
-2. Upload the 9:16 reel as a Short to @getnapapp, paste the title and description. Optional: set the altered/synthetic content toggle only if YouTube requires it.
+1. Upload the 9:16 reel as a Short to @getnapapp, paste the title and description. Optional: set the altered/synthetic content toggle only if YouTube requires it.
 
 Title:
 
@@ -27,17 +26,17 @@ Try dim light, few distractions and the same steps in the same order. A short na
 Save this and follow for more tips. Napapp logs sleep and feeds in one tap. Link in bio.
 ```
 
-## TikTok · Wed Dec 9, 5:00 PM ET · Hand-post
+## TikTok · Sat Dec 12, 5:00 PM ET · Hand-post
 
 video posted by you by hand (no inbox draft for video slots)
 
-1. AI label REQUIRED (this post uses AI-generated images): before posting, More options → turn ON AI-generated content. Do not post without it.
-2. Download reel.mp4 (top of this page).
-3. TikTok (logged in as @nap_app): + → Upload → reel.mp4.
-4. Add sound: a TikTok pick below, or a trending sound cleared for business use (Commercial sounds only).
-5. Tap Copy TikTok caption and paste it (caption + hashtags).
-6. More options → Content disclosure ON → "Your brand". Do NOT tick "Branded content".
-7. Post, then send the TikTok link to Bob/Commander so it's logged.
+1. Download reel.mp4 (top of this page).
+2. TikTok (logged in as @nap_app): + → Upload → reel.mp4.
+3. Add sound: a TikTok pick below, or a trending sound cleared for business use (Commercial sounds only).
+4. Tap Copy TikTok caption and paste it (caption + hashtags).
+5. More options → Content disclosure ON → "Your brand". Do NOT tick "Branded content".
+6. Post, then send the TikTok link to Bob/Commander so it's logged.
+7. AI label: OFF for this post (no AI-generated imagery; real-app demo). Leave TikTok's AI-generated content, Instagram's AI label and the Facebook AI info toggle OFF.
 
 Caption (reel_kit/captions.md):
 
@@ -50,15 +49,14 @@ Save this and follow for more tips. Napapp logs sleep and feeds in one tap. Link
 #newmom #newborn #napapp #babynaps
 ```
 
-## Instagram · Wed Dec 9, 5:00 PM ET · Hand-post
+## Instagram · Sat Dec 12, 5:00 PM ET · Hand-post
 
 Reel posted by you by hand
 
-1. AI label REQUIRED on Instagram: before sharing, Advanced settings → turn ON AI label.
-2. Instagram app (not Meta Business Suite): open an Instagram pick's audio link → Use audio → pick reel.mp4 → Next.
-3. Paste the IG caption. Cover: the first slide (the hook).
-4. Don't tick "also share to Facebook" (FB Reel is posted separately). Don't boost a Reel that uses a licensed song.
-5. Send Bob the link after posting.
+1. Instagram app (not Meta Business Suite): open an Instagram pick's audio link → Use audio → pick reel.mp4 → Next.
+2. Paste the IG caption. Cover: the first slide (the hook).
+3. Don't tick "also share to Facebook" (FB Reel is posted separately). Don't boost a Reel that uses a licensed song.
+4. Send Bob the link after posting.
 
 Caption (reel_kit/captions.md):
 
@@ -71,14 +69,13 @@ Save this and follow for more tips. Napapp logs sleep and feeds in one tap. Link
 #newmom #newborn #napapp #babynaps
 ```
 
-## Facebook · Wed Dec 9, 5:00 PM ET · Hand-post
+## Facebook · Sat Dec 12, 5:00 PM ET · Hand-post
 
 Reel posted by you by hand
 
-1. AI label REQUIRED on the Facebook Page: before sharing, turn ON the AI info / AI label toggle.
-2. Facebook: switch to the Napapp Page → Reel → the same reel.mp4.
-3. Add a Facebook pick below (Sound Collection, only tracks tagged 'Royalty-free').
-4. Paste the FB caption → Post. Send Bob the link.
+1. Facebook: switch to the Napapp Page → Reel → the same reel.mp4.
+2. Add a Facebook pick below (Sound Collection, only tracks tagged 'Royalty-free').
+3. Paste the FB caption → Post. Send Bob the link.
 
 Caption (reel_kit/captions.md):
 
@@ -106,7 +103,8 @@ Save this and follow for more tips. Napapp logs sleep and feeds in one tap. Link
 
 > **How to post on Instagram:** Post from the Instagram app (not Meta Business Suite). Open the song's audio link on your phone and tap 'Use audio'. Don't boost (or tag as a paid partnership) a Reel that uses a licensed song.
 >
-> **Notes for this post:** SCHEDULE (Vira daily plan Dec 4 2026 rerun, plan/viral-plan-2026-12-01_05.md; Garry to slot): 2026-12-09 17:00 ET, first-nap-try-this-not-that. Faceless 'try this, not that' swap-card text post in the v3 template (new format test; animated control for the footage A/B). Crew decision under Denis's Nov 30 words (no per-post approval; Lee locks FINAL). Picks copied from feed-or-stir-night-waking. Rendered with no baked-in audio; Chopin added in-app on TikTok.
+> **Notes for this post:** SCHEDULE (Vira, Mon Dec 7 2026, Denis postpone +3 days, verbatim: "I have postponed all the social posting, reschedule everything starting today noon"; plan/viral-plan-2026-12-07_13.md): 2026-12-12 17:00 ET, first-nap-try-this-not-that. Shifted +3 days from 2026-12-09 17:00. Same picks; folder slug unchanged.
+SCHEDULE (Vira daily plan Dec 4 2026 rerun, plan/viral-plan-2026-12-01_05.md; Garry to slot): 2026-12-12 17:00 ET, first-nap-try-this-not-that. Faceless 'try this, not that' swap-card text post in the v3 template (new format test; animated control for the footage A/B). Crew decision under Denis's Nov 30 words (no per-post approval; Lee locks FINAL). Picks copied from feed-or-stir-night-waking. Rendered with no baked-in audio; Chopin added in-app on TikTok.
 RECHECK Dec 5, 8:58 AM ET (RECHECK, Vira): 2026-12-09 17:00 ET first-nap-try-this-not-that: Picks valid, no change; gets a day-ahead re-check (status approved). Rendered with no baked-in audio, so a sound is required on every platform. Trend check Dec 5, 8:58 AM ET (public sources only): TikTok: Octohog (updated Dec 5, 9:39 AM UTC = 4:39 AM ET) has Coming Up Roses slipping from #8 to #16 but still 'Cleared' and growing (278.8K videos vs 277K Dec 4), so it stays the third, big-trend fallback, on watch; if it leaves the board, drop it. Chopin Nocturne No. 2 (Piano Mono) and Ain't Nobody Else Like You stay the calm, cleared leads. Top of board otherwise unchanged (My Moon My Man #1 7K; holiday songs held back; Steve Lacy 'the feeling', Travis Scott not a fit). IG: SocialPilot's Dec 2-10 edition unchanged (Coldplay 'Yellow' still the 'hello December' sound); CreatorDB still the week-of-Nov 18 edition (Coming Up Roses rising, Blue Danube rising). No calm, sleep-safe new song worth adding. Blue Danube (primary) and Coming Up Roses stay ON WATCH; Yellow moves up if either is missing from the picker. FB / ig_backup unchanged (Sound Collection 'Royalty-free' searches + CC0 --track bake-in fallback; IG/FB are Reels). Planned posts run through Dec 10; all have entries.
 RECHECK Dec 6, 8:55 AM ET (RECHECK, Vira): 2026-12-09 17:00 ET first-nap-try-this-not-that: Picks valid, no change; gets a day-ahead re-check (status approved). Rendered with no baked-in audio, so a sound is required on every platform. Trend check Dec 6, 8:55 AM ET (public sources only): TikTok: Octohog (updated Dec 6, 10:58 AM UTC = 5:58 AM ET) has Coming Up Roses steady at #16, still 'Cleared' and growing (280.3K videos vs 278.8K Dec 5), so it stays the third, big-trend fallback, on watch; if it leaves the board, drop it. Chopin Nocturne No. 2 (Piano Mono) and Ain't Nobody Else Like You stay the calm, cleared leads. Top of board otherwise unchanged (My Moon My Man #1 7.1K; holiday songs held back; Steve Lacy 'the feeling', Travis Scott not a fit). IG: SocialPilot's Dec 2-10 edition unchanged (Coldplay 'Yellow' still the 'hello December' sound); CreatorDB still the week-of-Nov 18 edition (Coming Up Roses rising, Blue Danube rising). No calm, sleep-safe new song worth adding. Blue Danube (primary) and Coming Up Roses stay ON WATCH; Yellow moves up if either is missing from the picker. FB / ig_backup unchanged (Sound Collection 'Royalty-free' searches + CC0 --track bake-in fallback; IG/FB are Reels). Planned posts run through Dec 10; all have entries.
 RECHECK Dec 7, 8:55 AM ET (RECHECK, Vira): 2026-12-09 17:00 ET first-nap-try-this-not-that: Picks valid, no change; gets a day-ahead re-check (status approved). Rendered with no baked-in audio, so a sound is required on every platform. Trend check Dec 7, 8:55 AM ET (public sources only): TikTok: Octohog (updated Dec 7, 12:30 PM UTC = 7:30 AM ET) has Coming Up Roses steady at #16, still 'Cleared' and growing (283.1K videos vs 280.3K Dec 6), so it stays the third, big-trend fallback, on watch; if it leaves the board, drop it. Chopin Nocturne No. 2 (Piano Mono) and Ain't Nobody Else Like You stay the calm, cleared leads. Top of board otherwise unchanged (My Moon My Man #1 7.2K; holiday songs held back; Steve Lacy 'the feeling', Travis Scott not a fit). IG: SocialPilot's Dec 2-10 edition unchanged (Coldplay 'Yellow' still the 'hello December' sound); CreatorDB still the week-of-Nov 18 edition (Coming Up Roses rising, Blue Danube rising). No calm, sleep-safe new song worth adding. Blue Danube (primary) and Coming Up Roses stay ON WATCH; Yellow moves up if either is missing from the picker. FB / ig_backup unchanged (Sound Collection 'Royalty-free' searches + CC0 --track bake-in fallback; IG/FB are Reels). Planned posts run through Dec 10; all have entries.
@@ -155,7 +153,7 @@ RECHECK Dec 7, 8:55 AM ET (RECHECK, Vira): 2026-12-09 17:00 ET first-nap-try-thi
   - licence: CC0 1.0 (reel/music/manifest.json, sha256-checked)
   - confidence: HIGH for licence (CC0, commercial use OK, confirmed on archive.org + artist page); mood UNVERIFIED (nobody has listened yet); small risk of a false Content ID claim (artist FAQ)
 
-Picks as of Dec 7, 2026, 8:55 AM ET
+Picks as of Dec 7, 2026, 11:19 AM ET
 
 _Only use sounds cleared for business use: TikTok's Commercial sounds list; on the Facebook Page only Sound Collection tracks tagged 'Royalty-free' (or the baked-in CC0 track); on Instagram only the songs listed here, added via their audio link, or the royalty-free backup._
 

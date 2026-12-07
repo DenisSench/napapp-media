@@ -5,7 +5,7 @@ Approval: Approved (one approval for all platforms)
 
 Asset: ../reel_kit/reel.mp4
 
-## YouTube Shorts · Fri Dec 4, 12:00 PM ET · Hand-post
+## YouTube Shorts · Mon Dec 7, 12:00 PM ET · Hand-post
 
 upload the 9:16 reel as a Short to @getnapapp by hand (paste the title and description from the kit)
 
@@ -29,7 +29,7 @@ Safe sleep: on their back, on a firm, flat surface, in an empty crib, every slee
 Save this and follow for more tips. Napapp logs sleep and feeds in one tap. Link in bio.
 ```
 
-## TikTok · Fri Dec 4, 12:00 PM ET · Hand-post
+## TikTok · Mon Dec 7, 12:00 PM ET · Hand-post
 
 video posted by you by hand (no inbox draft for video slots)
 
@@ -54,7 +54,7 @@ Save this and follow for more tips. Napapp logs sleep and feeds in one tap. Link
 #newmom #newborn #napapp #outdoorplay
 ```
 
-## Instagram · Fri Dec 4, 12:00 PM ET · Hand-post
+## Instagram · Mon Dec 7, 12:00 PM ET · Hand-post
 
 Reel posted by you by hand
 
@@ -79,7 +79,7 @@ Link in bio.
 #newmom #newborn #napapp #outdoorplay
 ```
 
-## Facebook · Fri Dec 4, 12:00 PM ET · Hand-post
+## Facebook · Mon Dec 7, 12:00 PM ET · Hand-post
 
 Reel posted by you by hand
 
@@ -116,7 +116,8 @@ Save this and follow for more tips. Napapp logs sleep and feeds in one tap. Link
 
 > **How to post on Instagram:** Post from the Instagram app (not Meta Business Suite). Open the song's audio link on your phone and tap 'Use audio'. Don't boost (or tag as a paid partnership) a Reel that uses a licensed song.
 >
-> **Notes for this post:** SCHEDULE (tiktok_slots.json crew slot, Garry from Vira picks, Nov 30 2026; plan/viral-plan-2026-12-01_05.md, Vira): 2026-12-04 12:00 ET, daylight-for-better-nights. Faceless v3 tips video (slideshow-video), 9:16. Crew decision under Denis via Commander, Nov 30 (no per-post approval; Lee locks FINAL). Hook: "POV: you haven't been outside all day (Luna pick)". Rendered with NO baked-in audio, so a sound is required on every platform; Denis adds it in-app when he hand-posts from the kit. IG/FB are Reels, so the CC0 --track bake-in fallback applies only if no IG/FB pick is available.
+> **Notes for this post:** SCHEDULE (Vira, Mon Dec 7 2026, Denis postpone +3 days, verbatim: "I have postponed all the social posting, reschedule everything starting today noon"; plan/viral-plan-2026-12-07_13.md): 2026-12-07 12:00 ET, daylight-for-better-nights. Shifted +3 days from 2026-12-04 12:00. Same picks; folder slug unchanged.
+SCHEDULE (tiktok_slots.json crew slot, Garry from Vira picks, Nov 30 2026; plan/viral-plan-2026-12-01_05.md, Vira): 2026-12-07 12:00 ET, daylight-for-better-nights. Faceless v3 tips video (slideshow-video), 9:16. Crew decision under Denis via Commander, Nov 30 (no per-post approval; Lee locks FINAL). Hook: "POV: you haven't been outside all day (Luna pick)". Rendered with NO baked-in audio, so a sound is required on every platform; Denis adds it in-app when he hand-posts from the kit. IG/FB are Reels, so the CC0 --track bake-in fallback applies only if no IG/FB pick is available.
 ADDED Nov 30, 2:30 PM ET (NEW entry, Vira): Picks copied from the current Nov 30 9:00 AM ET recheck (daycare-naps-pov): TikTok Chopin Nocturne No. 2 (Piano Mono), then Ain't Nobody Else Like You, then Coming Up Roses (Chopin Nocturne No. 2 (Piano Mono) LEADS: calm, cleared for business, no vocals under text). IG The Blue Danube Waltz, then November, then Coming Up Roses. FB/ig_backup: Sound Collection 'Royalty-free' searches + CC0 --track soft-as-a-dry-pillow bake-in fallback. Kit posting notes must list Chopin Nocturne No. 2 as the sound Denis adds in the TikTok app, plus the AI-label note (turn on the platform AI-generated label at upload). Note: tiktok_slots.json currently sets sound_slug=daycare-naps-pov for this slot, so the kit Sound block resolves to that entry (same picks) until Garry/Bob clear or repoint sound_slug. Gets a day-ahead re-check.
 RECHECK Dec 1, 9:00 AM ET (RECHECK, Vira): 2026-12-04 12:00 ET daylight-for-better-nights: Picks valid (render approved, kit posts/2026-12-04-daylight-for-better-nights) with the IG change ('November' dropped, 'Yellow' added; IG now The Blue Danube Waltz, then Yellow, then Coming Up Roses); gets a day-ahead re-check. Rendered with no baked-in audio, so a sound is required on every platform. Trend check Dec 1, 9:00 AM ET (public sources only): TikTok: Octohog (updated Dec 1, 3:53 AM UTC = Nov 30, 10:53 PM ET) has Coming Up Roses at #8 'Cleared', 272.8K videos (270.2K Nov 30), flat but charting and cleared, so it stays the third, big-trend fallback, on watch. Chopin Nocturne No. 2 (Piano Mono) and Ain't Nobody Else Like You stay the calm, cleared leads. Top of the board unchanged (My Moon My Man #1 6.4K; Steve Lacy; holiday songs held back; Chasing Cars is a lyric love song, not added). IG CHANGE: SocialPilot published its Dec 2-10 edition (Deck The Halls (Jazz), white xmas, Vogue, Who You Share it With, Three Hand Jack, These Words, Easy, Yellow, ...). 'November' (Past Day) is a November photo-dump sound, now out of season and off the new list, so it is DROPPED; 'Yellow' (Coldplay, #9 Rising, 65K Reels) replaces it as IG backup. The Blue Danube Waltz (primary) and Coming Up Roses (backup) are off SocialPilot's new list but still on CreatorDB (still the week-of-Nov 18 edition), so they stay, ON WATCH: if not in the picker or fading next check, Yellow moves up. FB / ig_backup unchanged (Sound Collection 'Royalty-free' searches + CC0 --track bake-in fallback; IG/FB are Reels). No posts planned after Dec 5 yet.
 RECHECK Dec 2, 8:45 AM ET (RECHECK, Vira): 2026-12-04 12:00 ET daylight-for-better-nights: Picks valid, no change (render approved, kit posts/2026-12-04-daylight-for-better-nights); gets a day-ahead re-check. Rendered with no baked-in audio, so a sound is required on every platform. Trend check Dec 2, 8:45 AM ET (public sources only): TikTok: Octohog (updated Dec 2, 4:49 AM UTC = Dec 1, 11:49 PM ET) has Coming Up Roses at #8 'Cleared', 273.3K videos (272.8K Dec 1), flat but charting and cleared, so it stays the third, big-trend fallback, on watch. Chopin Nocturne No. 2 (Piano Mono) and Ain't Nobody Else Like You stay the calm, cleared leads. Top of board unchanged (My Moon My Man #1 6.5K; Steve Lacy; holiday songs held back). IG: SocialPilot's Dec 2-10 edition unchanged since yesterday (Yellow still #9 Rising, the 'hello December' sound); CreatorDB still the week-of-Nov 18 edition. Blue Danube (primary) and Coming Up Roses stay ON WATCH; Yellow moves up if either is missing from the picker. FB / ig_backup unchanged (Sound Collection 'Royalty-free' searches + CC0 --track bake-in fallback; IG/FB are Reels). No posts planned after Dec 5 yet.
@@ -167,7 +168,7 @@ RECHECK Dec 4, 8:46 AM ET (RECHECK, Vira): 2026-12-04 12:00 ET daylight-for-bett
   - licence: CC0 1.0 (reel/music/manifest.json, sha256-checked)
   - confidence: HIGH for licence (CC0, commercial use OK, confirmed on archive.org + artist page); mood UNVERIFIED (nobody has listened yet); small risk of a false Content ID claim (artist FAQ)
 
-Picks as of Dec 4, 2026, 8:46 AM ET
+Picks as of Dec 7, 2026, 11:19 AM ET
 
 _Only use sounds cleared for business use: TikTok's Commercial sounds list; on the Facebook Page only Sound Collection tracks tagged 'Royalty-free' (or the baked-in CC0 track); on Instagram only the songs listed here, added via their audio link, or the royalty-free backup._
 

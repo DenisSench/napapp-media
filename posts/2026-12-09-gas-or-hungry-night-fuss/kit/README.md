@@ -5,7 +5,7 @@ Approval: Approved (one approval for all platforms)
 
 Asset: ../reel_kit/reel.mp4
 
-## YouTube Shorts · Wed Dec 9, 12:00 PM ET · Hand-post
+## YouTube Shorts · Sat Dec 12, 12:00 PM ET · Hand-post
 
 upload the 9:16 reel as a Short to @getnapapp by hand (paste the title and description from the kit)
 
@@ -27,7 +27,7 @@ Not sure? Try a feed. Young babies need night feeds. For possible gas, try a bur
 Save this and follow for more tips. Napapp logs sleep and feeds in one tap. Link in bio.
 ```
 
-## TikTok · Wed Dec 9, 12:00 PM ET · Hand-post
+## TikTok · Sat Dec 12, 12:00 PM ET · Hand-post
 
 video posted by you by hand (no inbox draft for video slots)
 
@@ -50,7 +50,7 @@ Save this and follow for more tips. Napapp logs sleep and feeds in one tap. Link
 #newmom #newborn #napapp #nightwakes
 ```
 
-## Instagram · Wed Dec 9, 12:00 PM ET · Hand-post
+## Instagram · Sat Dec 12, 12:00 PM ET · Hand-post
 
 Reel posted by you by hand
 
@@ -71,7 +71,7 @@ Save this and follow for more tips. Napapp logs sleep and feeds in one tap. Link
 #newmom #newborn #napapp #nightwakes
 ```
 
-## Facebook · Wed Dec 9, 12:00 PM ET · Hand-post
+## Facebook · Sat Dec 12, 12:00 PM ET · Hand-post
 
 Reel posted by you by hand
 
@@ -106,7 +106,8 @@ Save this and follow for more tips. Napapp logs sleep and feeds in one tap. Link
 
 > **How to post on Instagram:** Post from the Instagram app (not Meta Business Suite). Open the song's audio link on your phone and tap 'Use audio'. Don't boost (or tag as a paid partnership) a Reel that uses a licensed song.
 >
-> **Notes for this post:** SCHEDULE (Vira daily plan Dec 4 2026 rerun, plan/viral-plan-2026-12-01_05.md; Garry to slot): 2026-12-09 12:00 ET, gas-or-hungry-night-fuss. Footage tips, 'gas or hungry' comparison, question hook. Crew decision under Denis's Nov 30 words (no per-post approval; Lee locks FINAL). Picks copied from feed-or-stir-night-waking. Rendered with no baked-in audio; Chopin added in-app on TikTok. AI label ON at upload.
+> **Notes for this post:** SCHEDULE (Vira, Mon Dec 7 2026, Denis postpone +3 days, verbatim: "I have postponed all the social posting, reschedule everything starting today noon"; plan/viral-plan-2026-12-07_13.md): 2026-12-12 12:00 ET, gas-or-hungry-night-fuss. Shifted +3 days from 2026-12-09 12:00. Same picks; folder slug unchanged.
+SCHEDULE (Vira daily plan Dec 4 2026 rerun, plan/viral-plan-2026-12-01_05.md; Garry to slot): 2026-12-12 12:00 ET, gas-or-hungry-night-fuss. Footage tips, 'gas or hungry' comparison, question hook. Crew decision under Denis's Nov 30 words (no per-post approval; Lee locks FINAL). Picks copied from feed-or-stir-night-waking. Rendered with no baked-in audio; Chopin added in-app on TikTok. AI label ON at upload.
 RECHECK Dec 5, 8:58 AM ET (RECHECK, Vira): 2026-12-09 12:00 ET gas-or-hungry-night-fuss: Picks valid, no change; gets a day-ahead re-check (status approved). Rendered with no baked-in audio, so a sound is required on every platform. Trend check Dec 5, 8:58 AM ET (public sources only): TikTok: Octohog (updated Dec 5, 9:39 AM UTC = 4:39 AM ET) has Coming Up Roses slipping from #8 to #16 but still 'Cleared' and growing (278.8K videos vs 277K Dec 4), so it stays the third, big-trend fallback, on watch; if it leaves the board, drop it. Chopin Nocturne No. 2 (Piano Mono) and Ain't Nobody Else Like You stay the calm, cleared leads. Top of board otherwise unchanged (My Moon My Man #1 7K; holiday songs held back; Steve Lacy 'the feeling', Travis Scott not a fit). IG: SocialPilot's Dec 2-10 edition unchanged (Coldplay 'Yellow' still the 'hello December' sound); CreatorDB still the week-of-Nov 18 edition (Coming Up Roses rising, Blue Danube rising). No calm, sleep-safe new song worth adding. Blue Danube (primary) and Coming Up Roses stay ON WATCH; Yellow moves up if either is missing from the picker. FB / ig_backup unchanged (Sound Collection 'Royalty-free' searches + CC0 --track bake-in fallback; IG/FB are Reels). Planned posts run through Dec 10; all have entries.
 RECHECK Dec 6, 8:55 AM ET (RECHECK, Vira): 2026-12-09 12:00 ET gas-or-hungry-night-fuss: Picks valid, no change; gets a day-ahead re-check (status approved). Rendered with no baked-in audio, so a sound is required on every platform. Trend check Dec 6, 8:55 AM ET (public sources only): TikTok: Octohog (updated Dec 6, 10:58 AM UTC = 5:58 AM ET) has Coming Up Roses steady at #16, still 'Cleared' and growing (280.3K videos vs 278.8K Dec 5), so it stays the third, big-trend fallback, on watch; if it leaves the board, drop it. Chopin Nocturne No. 2 (Piano Mono) and Ain't Nobody Else Like You stay the calm, cleared leads. Top of board otherwise unchanged (My Moon My Man #1 7.1K; holiday songs held back; Steve Lacy 'the feeling', Travis Scott not a fit). IG: SocialPilot's Dec 2-10 edition unchanged (Coldplay 'Yellow' still the 'hello December' sound); CreatorDB still the week-of-Nov 18 edition (Coming Up Roses rising, Blue Danube rising). No calm, sleep-safe new song worth adding. Blue Danube (primary) and Coming Up Roses stay ON WATCH; Yellow moves up if either is missing from the picker. FB / ig_backup unchanged (Sound Collection 'Royalty-free' searches + CC0 --track bake-in fallback; IG/FB are Reels). Planned posts run through Dec 10; all have entries.
 RECHECK Dec 7, 8:55 AM ET (RECHECK, Vira): 2026-12-09 12:00 ET gas-or-hungry-night-fuss: Picks valid, no change; gets a day-ahead re-check (status approved). Rendered with no baked-in audio, so a sound is required on every platform. Trend check Dec 7, 8:55 AM ET (public sources only): TikTok: Octohog (updated Dec 7, 12:30 PM UTC = 7:30 AM ET) has Coming Up Roses steady at #16, still 'Cleared' and growing (283.1K videos vs 280.3K Dec 6), so it stays the third, big-trend fallback, on watch; if it leaves the board, drop it. Chopin Nocturne No. 2 (Piano Mono) and Ain't Nobody Else Like You stay the calm, cleared leads. Top of board otherwise unchanged (My Moon My Man #1 7.2K; holiday songs held back; Steve Lacy 'the feeling', Travis Scott not a fit). IG: SocialPilot's Dec 2-10 edition unchanged (Coldplay 'Yellow' still the 'hello December' sound); CreatorDB still the week-of-Nov 18 edition (Coming Up Roses rising, Blue Danube rising). No calm, sleep-safe new song worth adding. Blue Danube (primary) and Coming Up Roses stay ON WATCH; Yellow moves up if either is missing from the picker. FB / ig_backup unchanged (Sound Collection 'Royalty-free' searches + CC0 --track bake-in fallback; IG/FB are Reels). Planned posts run through Dec 10; all have entries.
@@ -155,7 +156,7 @@ RECHECK Dec 7, 8:55 AM ET (RECHECK, Vira): 2026-12-09 12:00 ET gas-or-hungry-nig
   - licence: CC0 1.0 (reel/music/manifest.json, sha256-checked)
   - confidence: HIGH for licence (CC0, commercial use OK, confirmed on archive.org + artist page); mood UNVERIFIED (nobody has listened yet); small risk of a false Content ID claim (artist FAQ)
 
-Picks as of Dec 7, 2026, 8:55 AM ET
+Picks as of Dec 7, 2026, 11:19 AM ET
 
 _Only use sounds cleared for business use: TikTok's Commercial sounds list; on the Facebook Page only Sound Collection tracks tagged 'Royalty-free' (or the baked-in CC0 track); on Instagram only the songs listed here, added via their audio link, or the royalty-free backup._
 

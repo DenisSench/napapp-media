@@ -10,10 +10,10 @@
     "note": ""
   },
   "conflicts": [],
-  "sounds_fingerprint": "087d38ceee4ed154",
+  "sounds_fingerprint": "b87b69b2002608b5",
   "platforms": {
     "tiktok": {
-      "date": "2026-12-05",
+      "date": "2026-12-08",
       "time": "17:00",
       "status": "Approved",
       "posted": false,
@@ -21,7 +21,7 @@
       "url": ""
     },
     "ig": {
-      "date": "2026-12-05",
+      "date": "2026-12-08",
       "time": "17:00",
       "status": "Approved",
       "posted": false,
@@ -29,7 +29,7 @@
       "url": ""
     },
     "fb": {
-      "date": "2026-12-05",
+      "date": "2026-12-08",
       "time": "17:00",
       "status": "Approved",
       "posted": false,
@@ -37,7 +37,7 @@
       "url": ""
     },
     "yt": {
-      "date": "2026-12-05",
+      "date": "2026-12-08",
       "time": "17:00",
       "status": "Approved",
       "posted": false,
@@ -46,10 +46,10 @@
     }
   },
   "files": {
-    "README.md": "19d37d8b21c69d44ffff0dd0c91776d28719c8ff7a84bb3c69e37f13e8c24818",
+    "README.md": "8b202763f84445960a6d788cba87b9448a71e72eac62a72d203a552af38eb218",
     "fb_caption.txt": "b814b744706e935ab02fac62d180a3783f92cad0dc2ffc8d6c140a2a2322ff70",
     "ig_caption.txt": "b814b744706e935ab02fac62d180a3783f92cad0dc2ffc8d6c140a2a2322ff70",
-    "index.html": "7bbecf2b1153ef4181341c11cf78bb60ba3f525d636dddd4e421872de1ab83d9",
+    "index.html": "0c2e73b9ac483c286afd8ba36fdd9205e1ea0bf434291d2bf5ce36c3ae27697b",
     "tiktok_caption.txt": "b814b744706e935ab02fac62d180a3783f92cad0dc2ffc8d6c140a2a2322ff70",
     "youtube_description.txt": "2108f92ad194fe83e403bedcc16497ffacbf1b489a67982fb10a9ad63bdcd374",
     "youtube_title.txt": "b7cb51203426bb8f910aaa854bac53dca8e53d02a35c1147d450ae3622d91123"
