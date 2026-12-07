@@ -471,10 +471,10 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:daylight-for-better-nights-tt-ig-fb-yt@napapp.io
-DTSTAMP:20261130T195352Z
-SEQUENCE:1
-DTSTART;TZID=America/Toronto:20261204T120000
-DTEND;TZID=America/Toronto:20261204T121500
+DTSTAMP:20261207T162058Z
+SEQUENCE:2
+DTSTART;TZID=America/Toronto:20261207T120000
+DTEND;TZID=America/Toronto:20261207T121500
 SUMMARY:Post: Daylight for better nights [TT/IG/FB/YT]
 DESCRIPTION:• TikTok: post the video by hand from the kit\n• Instagram:
   post the Reel by hand\n• Facebook: post the Reel by hand\n• YouTube: 
@@ -499,10 +499,10 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:things-i-wish-i-knew-newborn-sleep-tt-ig-fb-yt@napapp.io
-DTSTAMP:20261130T201754Z
-SEQUENCE:1
-DTSTART;TZID=America/Toronto:20261204T170000
-DTEND;TZID=America/Toronto:20261204T171500
+DTSTAMP:20261207T162058Z
+SEQUENCE:2
+DTSTART;TZID=America/Toronto:20261207T170000
+DTEND;TZID=America/Toronto:20261207T171500
 SUMMARY:Post: Things i wish i knew newborn sleep [TT/IG/FB/YT]
 DESCRIPTION:• TikTok: post the video by hand from the kit\n• Instagram:
   post the Reel by hand\n• Facebook: post the Reel by hand\n• YouTube: 
@@ -528,10 +528,10 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:night-feed-kit-checklist-tt-ig-fb-yt@napapp.io
-DTSTAMP:20261130T195352Z
-SEQUENCE:1
-DTSTART;TZID=America/Toronto:20261205T120000
-DTEND;TZID=America/Toronto:20261205T121500
+DTSTAMP:20261207T162058Z
+SEQUENCE:2
+DTSTART;TZID=America/Toronto:20261208T120000
+DTEND;TZID=America/Toronto:20261208T121500
 SUMMARY:Post: Night feed kit checklist [TT/IG/FB/YT]
 DESCRIPTION:• TikTok: post the video by hand from the kit\n• Instagram:
   post the Reel by hand\n• Facebook: post the Reel by hand\n• YouTube: 
@@ -555,10 +555,10 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:night-feed-club-ep1-tt-ig-fb-yt@napapp.io
-DTSTAMP:20261130T201754Z
-SEQUENCE:1
-DTSTART;TZID=America/Toronto:20261205T170000
-DTEND;TZID=America/Toronto:20261205T171500
+DTSTAMP:20261207T162058Z
+SEQUENCE:2
+DTSTART;TZID=America/Toronto:20261208T170000
+DTEND;TZID=America/Toronto:20261208T171500
 SUMMARY:Post: Night feed club ep1 [TT/IG/FB/YT]
 DESCRIPTION:• TikTok: post the video by hand from the kit\n• Instagram:
   post the Reel by hand\n• Facebook: post the Reel by hand\n• YouTube: 
@@ -582,10 +582,10 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:short-naps-myth-vs-fact-tt-ig-fb-yt@napapp.io
-DTSTAMP:20261202T150544Z
-SEQUENCE:3
-DTSTART;TZID=America/Toronto:20261206T120000
-DTEND;TZID=America/Toronto:20261206T121500
+DTSTAMP:20261207T162058Z
+SEQUENCE:4
+DTSTART;TZID=America/Toronto:20261209T120000
+DTEND;TZID=America/Toronto:20261209T121500
 SUMMARY:Post: Short naps myth vs fact [TT/IG/FB/YT]
 DESCRIPTION:• TikTok: post the video by hand from the kit\n• Instagram:
   post the Reel by hand\n• Facebook: post the Reel by hand\n• YouTube: 
@@ -609,10 +609,10 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:overtired-or-undertired-bedtime-tt-ig-fb-yt@napapp.io
-DTSTAMP:20261203T191225Z
-SEQUENCE:1
-DTSTART;TZID=America/Toronto:20261206T170000
-DTEND;TZID=America/Toronto:20261206T171500
+DTSTAMP:20261207T162058Z
+SEQUENCE:2
+DTSTART;TZID=America/Toronto:20261209T170000
+DTEND;TZID=America/Toronto:20261209T171500
 SUMMARY:Post: Overtired or undertired bedtime [TT/IG/FB/YT]
 DESCRIPTION:• TikTok: post the video by hand from the kit\n• Instagram:
   post the Reel by hand\n• Facebook: post the Reel by hand\n• YouTube: 
@@ -637,10 +637,10 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feed-or-stir-night-waking-tt-ig-fb-yt@napapp.io
-DTSTAMP:20261203T203322Z
-SEQUENCE:1
-DTSTART;TZID=America/Toronto:20261207T120000
-DTEND;TZID=America/Toronto:20261207T121500
+DTSTAMP:20261207T162058Z
+SEQUENCE:2
+DTSTART;TZID=America/Toronto:20261210T120000
+DTEND;TZID=America/Toronto:20261210T121500
 SUMMARY:Post: Feed or stir night waking [TT/IG/FB/YT]
 DESCRIPTION:• TikTok: post the video by hand from the kit\n• Instagram:
   post the Reel by hand\n• Facebook: post the Reel by hand\n• YouTube: 
@@ -664,10 +664,10 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:witching-hour-expectation-vs-reality-tt-ig-fb-yt@napapp.io
-DTSTAMP:20261203T204910Z
-SEQUENCE:1
-DTSTART;TZID=America/Toronto:20261207T170000
-DTEND;TZID=America/Toronto:20261207T171500
+DTSTAMP:20261207T162058Z
+SEQUENCE:2
+DTSTART;TZID=America/Toronto:20261210T170000
+DTEND;TZID=America/Toronto:20261210T171500
 SUMMARY:Post: Witching hour expectation vs reality [TT/IG/FB/YT]
 DESCRIPTION:• TikTok: post the video by hand from the kit\n• Instagram:
   post the Reel by hand\n• Facebook: post the Reel by hand\n• YouTube: 
@@ -695,10 +695,10 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:falling-asleep-during-feeds-tt-ig-fb-yt@napapp.io
-DTSTAMP:20261204T213236Z
-SEQUENCE:1
-DTSTART;TZID=America/Toronto:20261208T120000
-DTEND;TZID=America/Toronto:20261208T121500
+DTSTAMP:20261207T162058Z
+SEQUENCE:2
+DTSTART;TZID=America/Toronto:20261211T120000
+DTEND;TZID=America/Toronto:20261211T121500
 SUMMARY:Post: Falling asleep during feeds [TT/IG/FB/YT]
 DESCRIPTION:• TikTok: post the video by hand from the kit\n• Instagram:
   post the Reel by hand\n• Facebook: post the Reel by hand\n• YouTube: 
@@ -723,10 +723,10 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:app-next-feed-pov-tt-ig-fb-yt@napapp.io
-DTSTAMP:20261203T195736Z
-SEQUENCE:1
-DTSTART;TZID=America/Toronto:20261208T170000
-DTEND;TZID=America/Toronto:20261208T171500
+DTSTAMP:20261207T162058Z
+SEQUENCE:2
+DTSTART;TZID=America/Toronto:20261211T170000
+DTEND;TZID=America/Toronto:20261211T171500
 SUMMARY:Post: App next feed pov [TT/IG/FB/YT]
 DESCRIPTION:• TikTok: post the video by hand from the kit\n• Instagram:
   post the Reel by hand\n• Facebook: post the Reel by hand\n• YouTube: 
@@ -750,10 +750,10 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:gas-or-hungry-night-fuss-tt-ig-fb-yt@napapp.io
-DTSTAMP:20261204T213236Z
-SEQUENCE:1
-DTSTART;TZID=America/Toronto:20261209T120000
-DTEND;TZID=America/Toronto:20261209T121500
+DTSTAMP:20261207T162058Z
+SEQUENCE:2
+DTSTART;TZID=America/Toronto:20261212T120000
+DTEND;TZID=America/Toronto:20261212T121500
 SUMMARY:Post: Gas or hungry night fuss [TT/IG/FB/YT]
 DESCRIPTION:• TikTok: post the video by hand from the kit\n• Instagram:
   post the Reel by hand\n• Facebook: post the Reel by hand\n• YouTube: 
@@ -777,10 +777,10 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:first-nap-try-this-not-that-tt-ig-fb-yt@napapp.io
-DTSTAMP:20261204T200854Z
-SEQUENCE:1
-DTSTART;TZID=America/Toronto:20261209T170000
-DTEND;TZID=America/Toronto:20261209T171500
+DTSTAMP:20261207T162058Z
+SEQUENCE:2
+DTSTART;TZID=America/Toronto:20261212T170000
+DTEND;TZID=America/Toronto:20261212T171500
 SUMMARY:Post: First nap try this not that [TT/IG/FB/YT]
 DESCRIPTION:• TikTok: post the video by hand from the kit\n• Instagram:
   post the Reel by hand\n• Facebook: post the Reel by hand\n• YouTube: 
@@ -805,10 +805,10 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:only-naps-on-you-tt-ig-fb-yt@napapp.io
-DTSTAMP:20261204T213236Z
-SEQUENCE:1
-DTSTART;TZID=America/Toronto:20261210T120000
-DTEND;TZID=America/Toronto:20261210T121500
+DTSTAMP:20261207T162058Z
+SEQUENCE:2
+DTSTART;TZID=America/Toronto:20261213T120000
+DTEND;TZID=America/Toronto:20261213T121500
 SUMMARY:Post: Only naps on you [TT/IG/FB/YT]
 DESCRIPTION:• TikTok: post the video by hand from the kit\n• Instagram:
   post the Reel by hand\n• Facebook: post the Reel by hand\n• YouTube: 
@@ -832,10 +832,10 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:app-taste-trail-first-foods-tt-ig-fb-yt@napapp.io
-DTSTAMP:20261203T200137Z
-SEQUENCE:1
-DTSTART;TZID=America/Toronto:20261210T170000
-DTEND;TZID=America/Toronto:20261210T171500
+DTSTAMP:20261207T162058Z
+SEQUENCE:2
+DTSTART;TZID=America/Toronto:20261213T170000
+DTEND;TZID=America/Toronto:20261213T171500
 SUMMARY:Post: App taste trail first foods [TT/IG/FB/YT]
 DESCRIPTION:• TikTok: post the video by hand from the kit\n• Instagram:
   post the Reel by hand\n• Facebook: post the Reel by hand\n• YouTube: 
