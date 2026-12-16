@@ -1,11 +1,20 @@
 {
-  "kind": "photo-carousel",
+  "kind": "video",
   "slug": "newborn-noises",
   "date": "2026-12-16",
   "time_et": "17:00",
-  "built_by": "Bob, Dec 16 2026",
-  "source": "proposals/2026-12-15/newborn-noises/plain-logo",
-  "slides_md5": {
+  "built_by": "Bob, Dec 16 2026 (video swap)",
+  "source": "proposals/2026-12-16/newborn-noises-video/newborn-noises-reel.mp4",
+  "reel_md5": "a3ea0dedcc1a2dee3f89595fdd6e1089",
+  "cover_md5": "e91208d3cb06cff325c831d47e8fef4c",
+  "cover_carousel_md5": "862cc0cb0d58a0ce0317bfb1f57bec22",
+  "platforms": {
+    "tiktok": "video",
+    "instagram": "reel",
+    "facebook": "reel",
+    "youtube": "short"
+  },
+  "backup_slides_md5": {
     "01.png": "862cc0cb0d58a0ce0317bfb1f57bec22",
     "02.png": "d8d011a1a0739a1b18dcfc855b9ec3b7",
     "03.png": "530138c3c7f76eb58ab55af2534a525c",
@@ -14,8 +23,8 @@
     "06.png": "224a467203749b48bb7f21f4dc40a50e",
     "07.png": "f99b631428fcfaa0c3708b28616d6c18"
   },
-  "cover_md5": "862cc0cb0d58a0ce0317bfb1f57bec22",
   "ai_label": true,
+  "audio": "silent track; add a sound in the app",
   "files_sha256": {
     "01.png": "b9fed551979074b23aced91f8c24f99cd648eb28ef83077780b1744f5899baff",
     "02.png": "f25903c407e9ab744bac4e6ba5d96ac58a1828d14ce1c637f2da47fcf9970863",
@@ -24,12 +33,16 @@
     "05.png": "36e1aabb9e72566ecb0de86399f68fa7f8553860922a7d2ac3f16d02405b408f",
     "06.png": "5357fd4a409c0453cf8ff459c319186504e8e6e047345dc3f954de7ad9a374cf",
     "07.png": "133f9fdc86b7d5e339a5bf800c20577d76ddc7cf4beab2f7060101d18a984749",
-    "README.md": "895a1ab1f8e805fae897486be1a7d76c3450e3e05611e7d09984a39d1909fd9d",
-    "cover.png": "b9fed551979074b23aced91f8c24f99cd648eb28ef83077780b1744f5899baff",
+    "README.md": "6ade7dd7fa74545f191e9f951d896a074db345e4eef7fe98076a9a592e568558",
+    "cover-carousel.png": "b9fed551979074b23aced91f8c24f99cd648eb28ef83077780b1744f5899baff",
+    "cover.png": "69ad7bc1c2a9dfbfe03d068f5813922c9f1961f27bfc66802cfa0821d2c005c5",
     "fb_caption.txt": "759aed81d7fda11e5a59c80d118d3d2620a28e571a1af9da5fea92a5d884264d",
     "ig_caption.txt": "759aed81d7fda11e5a59c80d118d3d2620a28e571a1af9da5fea92a5d884264d",
-    "index.html": "2bf8770452a911044cf5e70168e3916aa43449371f6a993c285b63a0486b6736",
+    "index.html": "753cebe5b4d4a2d8d87dc4701c773907cf355684ed573d3b7e97fd5533c99296",
+    "reel.mp4": "947173ee8ba44e708da117ec280969e6a0f17f4b7974acd7143044167caddf10",
     "slides.zip": "5415992d1ec09b792d64d9096b2f73ae217f6e270fef82ca9c4a86cac8b5b3a3",
-    "tiktok_caption.txt": "759aed81d7fda11e5a59c80d118d3d2620a28e571a1af9da5fea92a5d884264d"
+    "tiktok_caption.txt": "759aed81d7fda11e5a59c80d118d3d2620a28e571a1af9da5fea92a5d884264d",
+    "youtube_description.txt": "38f00df0b73c06d50f60afc56a614a30365bfffac166acada67bab0af8321b08",
+    "youtube_title.txt": "abece5fa1d6bff4427dae00b0575e15c5cd3b463f4c03e40fb1226fced4c3f2c"
   }
 }
