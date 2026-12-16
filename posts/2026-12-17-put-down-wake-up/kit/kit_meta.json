@@ -1,0 +1,29 @@
+{
+  "kind": "video",
+  "slug": "put-down-wake-up",
+  "date": "2026-12-17",
+  "time_et": "12:00",
+  "built_by": "Bob, Dec 16 2026",
+  "source": "proposals/2026-12-17/put-down-wake-up/put-down-wake-up-reel.mp4",
+  "reel_md5": "2737aa492a2eab0996e9603e66ccd987",
+  "cover_md5": "77895d26e14fa67fa51498cbd74e4fb7",
+  "platforms": {
+    "tiktok": "video",
+    "instagram": "reel",
+    "facebook": "reel",
+    "youtube": "short"
+  },
+  "ai_label": true,
+  "audio": "silent track; add a sound in-app before posting",
+  "files_sha256": {
+    "README.md": "0c3898002e1c14131cb5d0c487d9b4869634ea7aaafeb9f1df9d9a65f6f155b0",
+    "cover.png": "351a3b75e0a8528e46ee3608c1c564366754508aafda91afc5b8216d9441211c",
+    "fb_caption.txt": "3a821a9824ef270ea9c3c4bb25e2384b777724e3f0e87fe5bdc8df4db7b0bf48",
+    "ig_caption.txt": "4ddfd080054cf486d37a6e56932fbc40a7fe9a0dbcc82d08287373b03b9cc6e7",
+    "index.html": "456f225c31ccd62af2fc25f25591add531ea4e988d24d2d5b20418fa93e7f62d",
+    "reel.mp4": "a7dbd53289c0198f6feb9fd8b5245bfcddeca3dbc8df6ed6cffdf4ead7d30100",
+    "tiktok_caption.txt": "4522ebdc4ba5038fe142f45595eedd5ee880d7a772fb7205e56bdf8136bda02b",
+    "youtube_description.txt": "2c484cbc855ebc9f14952fbb2966dd3009e610678550ab7fc24ac18ac0dc09c6",
+    "youtube_title.txt": "4daf7a397fc5c9665bb108591d215f09b1630b2d8b3f266afa11356ded642b6b"
+  }
+}
