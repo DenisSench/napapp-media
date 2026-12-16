@@ -1,0 +1,36 @@
+{
+  "kind": "photo-carousel",
+  "slug": "baby-house-rules",
+  "date": "2026-12-16",
+  "time_et": "12:00",
+  "built_by": "Bob, Dec 16 2026",
+  "source": "proposals/2026-12-15/baby-house-rules/plain-logo",
+  "slides_md5": {
+    "01.png": "c08be4898be7b3f7a3fa61b9baf93c1b",
+    "02.png": "fd410c6a2af0622a71f4430d82da219b",
+    "03.png": "126869770414dc339758dc6fe83a157d",
+    "04.png": "9e47f7820a368dddcb2feb3b39ae40f9",
+    "05.png": "0e5c53e0edbe02485763d11d1c5763d3",
+    "06.png": "4da1d63963e78c171a3e983d337ec0d7",
+    "07.png": "21d1be377aa77cdf57f813d679239033"
+  },
+  "cover_md5": "c08be4898be7b3f7a3fa61b9baf93c1b",
+  "ai_label": true,
+  "files_sha256": {
+    "01.png": "758adc4096ddd729b30df18ee765ee3b9504313da409d4c630f51a90e1f85721",
+    "02.png": "b6a7e020b8b7b583d28656bab604e6f05b34c9d5c91e50015ea4a3cdd266342e",
+    "03.png": "74fd9a7a519e67419b5343058674cd4077e55794056c82c06b198e9b5924ef1e",
+    "04.png": "f65d63f023a148e3ff2592cb4c7496fbbfbfb0967ed369915107cb7c875b1f50",
+    "05.png": "98157a9d6b6988c2e55652eb54b2a05d5303a8773b30f58235d2cd0afd42a40a",
+    "06.png": "465b946407ce054c885b7d0aa266e00f582ebe05fbf1d7947ca8634011a9baad",
+    "07.png": "414315a847428e755dd71ce4083bcc8b807b61dddf79ccae1530d5cc96213282",
+    "README.md": "3bce7df7ad0fc71a586e082ebf24f964220c9034dcf2e8edd390bc478f1070eb",
+    "cover.png": "758adc4096ddd729b30df18ee765ee3b9504313da409d4c630f51a90e1f85721",
+    "fb_caption.txt": "275755e07388320f5378797d9c35c88e07f5effff18f6f02944daf9bc0f8593e",
+    "ig_caption.txt": "275755e07388320f5378797d9c35c88e07f5effff18f6f02944daf9bc0f8593e",
+    "index.html": "0cc58a71718e358636760b4077f23dc42a2f43eaf93cdc2da380d1158c89e2b2",
+    "slides.zip": "18aa0be4b68ce5febd610cc21760d2043f5b1aa4629ed17637f07736b9a14754",
+    "tiktok_caption.txt": "275755e07388320f5378797d9c35c88e07f5effff18f6f02944daf9bc0f8593e",
+    "youtube_description.txt": "275755e07388320f5378797d9c35c88e07f5effff18f6f02944daf9bc0f8593e"
+  }
+}
