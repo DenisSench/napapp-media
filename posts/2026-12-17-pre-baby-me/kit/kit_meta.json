@@ -1,0 +1,29 @@
+{
+  "kind": "video",
+  "slug": "pre-baby-me",
+  "date": "2026-12-17",
+  "time_et": "17:00",
+  "built_by": "Bob, Dec 16 2026",
+  "source": "proposals/2026-12-17/pre-baby-me/pre-baby-me-reel.mp4",
+  "reel_md5": "2362a1a1b95c9394fb543c7139d7f220",
+  "cover_md5": "9045d52324d40d837bf36e0cc2668605",
+  "platforms": {
+    "tiktok": "video",
+    "instagram": "reel",
+    "facebook": "reel",
+    "youtube": "short"
+  },
+  "ai_label": true,
+  "audio": "silent track; add a sound in-app before posting",
+  "files_sha256": {
+    "README.md": "3bdeb2bb5420e89fc8eec919469f051c0d05b322bc817d594c1dc328d9a8d52b",
+    "cover.png": "4c9f9df70deb0a6b125a050dc9f4b84316ef4399a2b83ba586f78683a0a4a638",
+    "fb_caption.txt": "1d8fb8b44432ac6c2be14b802810cfa0fbf4c748d73e5212970deb3285d30368",
+    "ig_caption.txt": "97a2d97dc5163a2b7cf60af12f2a0015a2ae727372538784754c8f2ab9db572f",
+    "index.html": "e2ef1d2cd9a988f0b7605a7506439fb946ec28ba1c4356798ff461052106ca91",
+    "reel.mp4": "41183523b40d72ab6df6b20a61d011614f0e2080e3f5bfd4e37f5f724f950683",
+    "tiktok_caption.txt": "6d0742eb1159376967211d791cd76553b0256dc930f2762f3fdf196b6284fd5b",
+    "youtube_description.txt": "f52064558f44a4189eb6d0baf8c5e5c77a78a09da1aebca9d7e3eaa8f4e273c4",
+    "youtube_title.txt": "f410bdc3c042924e491a6acf7f33dd319dc48986c4877052944a312787438b7c"
+  }
+}
