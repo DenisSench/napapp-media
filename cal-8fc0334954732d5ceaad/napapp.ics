@@ -586,13 +586,13 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:baby-house-rules-tt-ig-fb-yt@napapp.io
-DTSTAMP:20261216T173139Z
-SEQUENCE:3
+DTSTAMP:20261217T030852Z
+SEQUENCE:4
 DTSTART;TZID=America/Toronto:20261216T120000
 DTEND;TZID=America/Toronto:20261216T121500
 SUMMARY:Post: Baby house rules [TT/IG/FB]
-DESCRIPTION:• TikTok: post the photo carousel by hand from the kit (Photo
-  mode)\n• Instagram: hand-post the carousel\n• Facebook: hand-post the
+DESCRIPTION:✅ TikTok: post the photo carousel by hand from the kit (Photo
+  mode)\n✅ Instagram: hand-post the carousel\n✅ Facebook: hand-post the
   carousel\n\nApproval: Approved (one approval for all platforms)\nKit: htt
  ps://media.napapp.io/posts/2026-12-16-baby-house-rules/kit/\nDashboard: ht
  tps://media.napapp.io/cal-lvt4wit7/
@@ -612,13 +612,13 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:newborn-noises-tt-ig-fb-yt@napapp.io
-DTSTAMP:20261216T214511Z
-SEQUENCE:4
+DTSTAMP:20261217T030852Z
+SEQUENCE:5
 DTSTART;TZID=America/Toronto:20261216T170000
 DTEND;TZID=America/Toronto:20261216T171500
-SUMMARY:Post: Newborn noises [TT/IG/FB/YT]
-DESCRIPTION:• TikTok: post the video by hand from the kit\n• Instagram:
-  post the Reel by hand\n• Facebook: post the Reel by hand\n• YouTube: 
+SUMMARY:✅ Posted: Newborn noises [TT/IG/FB/YT]
+DESCRIPTION:✅ TikTok: post the video by hand from the kit\n✅ Instagram:
+  post the Reel by hand\n✅ Facebook: post the Reel by hand\n✅ YouTube: 
  approved: swapped to video Dec 16\; upload reel.mp4 as a Short to @getnapa
  pp (hand-post\; paste the title and description from the kit)\n\nApproval:
   Approved (one approval for all platforms)\nKit: https://media.napapp.io/p
@@ -629,12 +629,12 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Post: Newborn noises [TT/IG/FB/YT] in 30 min
+DESCRIPTION:✅ Posted: Newborn noises [TT/IG/FB/YT] in 30 min
 TRIGGER:-PT30M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Post: Newborn noises [TT/IG/FB/YT] in 5 min
+DESCRIPTION:✅ Posted: Newborn noises [TT/IG/FB/YT] in 5 min
 TRIGGER:-PT5M
 END:VALARM
 END:VEVENT
