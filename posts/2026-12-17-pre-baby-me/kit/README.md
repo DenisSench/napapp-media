@@ -1,8 +1,8 @@
 # Pre-baby me kit
 
-Thu Dec 17, 5:00 PM ET · TikTok (video), Instagram (Reel), Facebook (Reel), YouTube (Short) · hand-post by Denis.
+Fri Dec 18, 5:00 PM ET · TikTok (video), Instagram (Reel), Facebook (Reel), YouTube (Short) · hand-post by Denis.
 
-Asset: reel.mp4 (9:16, 1080x1920, 16.8 s, md5 2362a1a1b95c9394fb543c7139d7f220). Cover: cover.png (9:16, md5 9045d52324d40d837bf36e0cc2668605).
+Asset: reel.mp4 (9:16, 1080x1920, 18.0 s, md5 cf2b5feab77fd7070b289fb7fced7924). Cover: cover.png (9:16, md5 c80357316ebb703acc96bd11ad45aaa3).
 Silent audio, add a sound in-app before posting.
 AI label ON on TikTok, Instagram, Facebook.
 
