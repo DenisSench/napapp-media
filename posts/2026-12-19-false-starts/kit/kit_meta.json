@@ -1,0 +1,30 @@
+{
+  "kind": "video",
+  "slug": "false-starts",
+  "date": "2026-12-19",
+  "time_et": "14:00",
+  "built_by": "Bob, Dec 19 2026",
+  "video_version": "Kling-animated (Lee FINAL, Dec 19)",
+  "source": "proposals/2026-12-19/false-starts/reel.mp4",
+  "reel_md5": "6dfbaaab00fe0e3a093333309fabc8f3",
+  "cover_md5": "4b4dc0d016ccc3f1bba798f1210d1ad7",
+  "platforms": {
+    "tiktok": "video",
+    "instagram": "reel",
+    "facebook": "reel",
+    "youtube": "short"
+  },
+  "ai_label": true,
+  "audio": "silent track; add a sound in-app before posting",
+  "files_sha256": {
+    "README.md": "73ada1ec46426fb1fade67bcac8c8da4c6d6cbf5f7e3da230b90e82e8b6fe521",
+    "cover.png": "8d4e82b5cd7224344fbebe606f16eaa38ee8f9a713227880bc832f84c2b33a30",
+    "fb_caption.txt": "ad0e28401cf1cbf8a35866c1126c4b16acd2706122e49c3948db8dd2660b4b21",
+    "ig_caption.txt": "b7eabf194b987f30f9e1fb6215755cb03c6dc0827fee1eb5063df6d8cf693a35",
+    "index.html": "3aa9c802e72de60b09ec84879b45ad1ee2d055081fe254ccb528db054aeffcc0",
+    "reel.mp4": "27aa9213e6c847f628b9276be17bfd67b79224862c6aad37247ca1ea26052ad8",
+    "tiktok_caption.txt": "14e7c3e0a06bb36ed0f88c613f9fed1ec91c9000b79663ca8b7f081a6774476a",
+    "youtube_description.txt": "0136e120bd713d0c4b7003aa7345abff0ce24d837cb22843d5d121e9bd4b0a6c",
+    "youtube_title.txt": "1394d7c7e3e912545983c0d186294b716641fc233ca63c054d14828d53b9cf4d"
+  }
+}

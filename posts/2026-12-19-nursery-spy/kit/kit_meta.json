@@ -1,0 +1,30 @@
+{
+  "kind": "video",
+  "slug": "nursery-spy",
+  "date": "2026-12-19",
+  "time_et": "19:00",
+  "built_by": "Bob, Dec 19 2026",
+  "video_version": "Kling-animated (Lee FINAL, Dec 19)",
+  "source": "proposals/2026-12-19/nursery-spy/reel.mp4",
+  "reel_md5": "ebd982a2461a1675fe907708742946c0",
+  "cover_md5": "059119ddef2a862a6cb0394587d03c93",
+  "platforms": {
+    "tiktok": "video",
+    "instagram": "reel",
+    "facebook": "reel",
+    "youtube": "short"
+  },
+  "ai_label": true,
+  "audio": "silent track; add a sound in-app before posting",
+  "files_sha256": {
+    "README.md": "fb61635b7dcae78d2f3cc6e64ecdd58c1ddef460be3e88d058de18b9390ca5b2",
+    "cover.png": "a1ea3c924af15bb007c5905882a854f3def370ca58c840803cd4dc394186ad28",
+    "fb_caption.txt": "459dd4be7be85aeddda6355d56ac142da5fbe22cbfa785c87f62f41c8a654668",
+    "ig_caption.txt": "9cafe9ee38ef1c22e98f431b15dec2095eb5d3cf0a09212bfec4df3ae20e0d8a",
+    "index.html": "7c1b778e2576e0c51ab9d53dc056b9759d409ba2096fa30934f4ed0a5ca20fc9",
+    "reel.mp4": "51688020da42225e21e8157dec3b45afe555a257b770dfa53c788f579056fa00",
+    "tiktok_caption.txt": "a87b579dcf753b8301e2d867d77905fa9644244c19aa8975a7b37cf42dd2e4a7",
+    "youtube_description.txt": "0cb653d2d191c39bb9e30b65d37b78b25c0a44c22b9ada68328791c4f4b41020",
+    "youtube_title.txt": "7e1341191711e54ba37eae7d001421358d650fbd55e97231304077620f8d9627"
+  }
+}
