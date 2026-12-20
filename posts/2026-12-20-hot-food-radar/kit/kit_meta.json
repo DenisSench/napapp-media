@@ -1,0 +1,30 @@
+{
+  "kind": "video",
+  "slug": "hot-food-radar",
+  "date": "2026-12-20",
+  "time_et": "19:00",
+  "built_by": "Bob, Dec 20 2026",
+  "video_version": "Kling-animated (Lee FINAL, Dec 20)",
+  "source": "proposals/2026-12-20/hot-food-radar/reel.mp4",
+  "reel_md5": "59faa2d3500cbf94c4f3fce3436b5eca",
+  "cover_md5": "9a298e43028675dd2f79e5e792516f42",
+  "platforms": {
+    "tiktok": "video",
+    "instagram": "reel",
+    "facebook": "reel",
+    "youtube": "short"
+  },
+  "ai_label": true,
+  "audio": "silent track; add a sound in-app before posting",
+  "files_sha256": {
+    "README.md": "5417fe6f9f551a8912c315579c4f9fb6b51232281d3c5be199c34da1042ca1b3",
+    "cover.png": "52f9e90245de14e0798c096530069ec940cb268f7337bcbd14d7409e81ebfb6d",
+    "fb_caption.txt": "a607d99d0a128faaf472a7aea0d370aa73a4a50866fc92930eda2d90d5db51f5",
+    "ig_caption.txt": "fad10311a6b32fb31fb42d11a932c88d5226c0bb030d0b9823831d21f04b3b04",
+    "index.html": "b74f3df4f58f758a11cbd283b8e83208bf7b076ef3f206cd32935129757cd05f",
+    "reel.mp4": "22ce437a8f359be6651a2876868939932576340626898fa7f02a2360b5627dac",
+    "tiktok_caption.txt": "ad063855521c9126781e11ec0f5713d2060e3a16865cb6e9091c6067145366df",
+    "youtube_description.txt": "85376b297428af424cde3516867edf50e0d0fb53385110575d1ce8513846b953",
+    "youtube_title.txt": "c8f956c50b7986a63c6341177c7222cfa560727224f81cdf2a784cfb81caa69d"
+  }
+}
