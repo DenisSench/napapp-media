@@ -1,0 +1,30 @@
+{
+  "kind": "video",
+  "slug": "sleepy-cues",
+  "date": "2026-12-20",
+  "time_et": "15:00",
+  "built_by": "Bob, Dec 20 2026",
+  "video_version": "Kling-animated (Lee FINAL, Dec 20)",
+  "source": "proposals/2026-12-20/sleepy-cues/reel.mp4",
+  "reel_md5": "9401d1220a1c77cfc3a0ad9d85249a82",
+  "cover_md5": "6220d45491eaf30290162e6af4d456f5",
+  "platforms": {
+    "tiktok": "video",
+    "instagram": "reel",
+    "facebook": "reel",
+    "youtube": "short"
+  },
+  "ai_label": true,
+  "audio": "silent track; add a sound in-app before posting",
+  "files_sha256": {
+    "README.md": "2c1833c7ce07a4074f889aa313a7f70314e53de7480e9be6f8275d5104b57144",
+    "cover.png": "9d823f19a3d0a618fae9e964fa6b417ba496cac79183c3479965aafa4ac42a8a",
+    "fb_caption.txt": "403951fded2a03201f92dbf78ced3d2b08543410c93a96d88974ec931917d802",
+    "ig_caption.txt": "0867e3c094b195da2167751700179dc12038bc11ead8df3994d599588f321772",
+    "index.html": "eb7775ad8b0af9c2b9c346b1a32db9e03c5e57e4479b18fd87fa04c9bfe6f1a0",
+    "reel.mp4": "a90693784ba7203170b4300cbc60224a7b14668be2707b6b699e882abf4fbb7f",
+    "tiktok_caption.txt": "f098ca6d14dabd73aea3ccab5bc2d29f4ae21323cd866fb1aaa1da295c877543",
+    "youtube_description.txt": "4957b5cfbcdb1ded492f5775d93efa569dfa6f80e2f891a04e6f8a6c6b0a47fa",
+    "youtube_title.txt": "0ba5a03edd1163b22a9ee8efeb243f83c3a6c122fac17d9e5be26de1fd7a76a4"
+  }
+}
