@@ -1,0 +1,30 @@
+{
+  "kind": "video",
+  "slug": "wake-newborn-to-feed",
+  "date": "2026-12-21",
+  "time_et": "19:00",
+  "built_by": "Bob, Dec 21 2026",
+  "video_version": "Kling-animated (Lee FINAL, Dec 21)",
+  "source": "proposals/2026-12-21/2026-12-21-wake-newborn-to-feed/reel.mp4",
+  "reel_md5": "aeb859f0cdee976a5f0605865a13c19d",
+  "cover_md5": "386fd720fcd64114e32d679cbc5a3573",
+  "platforms": {
+    "tiktok": "video",
+    "instagram": "reel",
+    "facebook": "reel",
+    "youtube": "short"
+  },
+  "ai_label": true,
+  "audio": "silent track; add a sound in-app before posting",
+  "files_sha256": {
+    "README.md": "967437c37ac1735fdcc2d6ab567ea90a084f0c096d498ae0d788ed1ed43e27c0",
+    "cover.png": "c6c73a89fdd341fa19f3f78a4e3b081954aa632ef02f8ac00dc0c4f44cbdbe9e",
+    "fb_caption.txt": "53577265c8c72eacf7783f13769524bda6a00de4a69a59372562929190aca74f",
+    "ig_caption.txt": "81278b4381a173412ab78515c553e7a39154380ae4759c7b963f2ca05feac30c",
+    "index.html": "a297d9370f5887eb66e1bac9b8b3e50bcd4145c0161f19fab0ee41380f1fd037",
+    "reel.mp4": "415871dbe1f21e6871d3261cf8d0a919a1daf89a757fdb2fb4c81c80a011500c",
+    "tiktok_caption.txt": "8fc172f0140b9fea1b0d0cee313d05a82e08d44865d13afe1aa643da22dc4a81",
+    "youtube_description.txt": "b649c3f0b065a2150ab4409977727c2c4d5c5e6d515482de682bed4a46557abc",
+    "youtube_title.txt": "935a0d527e8cf224269b81cdd0a31aa1547d8db8b61b07c6a516fad6524d2ef0"
+  }
+}
