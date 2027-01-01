@@ -1,0 +1,30 @@
+{
+  "kind": "video",
+  "slug": "simple-newborn-wind-down",
+  "date": "2027-01-03",
+  "time_et": "17:00",
+  "built_by": "Bob, Jan 1 2027",
+  "video_version": "Kling-animated (Lee FINAL, Jan 1)",
+  "source": "proposals/2027-01-01-batch/2027-01-03-simple-newborn-wind-down/reel.mp4",
+  "reel_md5": "97b995b6b044355d4b6a2a9e6f946c3a",
+  "cover_md5": "f9aeef69b5a2bbfdfc984d0d2172e5de",
+  "platforms": {
+    "tiktok": "video",
+    "instagram": "reel",
+    "facebook": "reel",
+    "youtube": "short"
+  },
+  "ai_label": true,
+  "audio": "silent track; add a sound in-app before posting",
+  "files_sha256": {
+    "README.md": "a22a387e359b3e089838fe00c8f7aba861f9970ed5feaf328b9e0a288b8115d9",
+    "cover.png": "c1e37607d764329148d1520c6b0a671b29416215db2672909adb472849712b75",
+    "fb_caption.txt": "c6fa542b94c7fed5c784cabc8ed5de73704f6649e6a2f520d52cbab1ab799ae0",
+    "ig_caption.txt": "382878da5aa040d9b6621bafe7cdb48084d4bc19563d93a8623db24352c615d5",
+    "index.html": "3f583fb14f187f549759e9c3328dce3f36b04c42e6f7496bf1cbbfbc8fde216a",
+    "reel.mp4": "c0e9681a798fb19ab7363a50ea0d9a5ce1b6d5906a914942e4adcbcd3a9f3cab",
+    "tiktok_caption.txt": "bb68a64b5d8a926abc3e3dd8302de2d63d2cb37faa6cfd06375a6d23392928cf",
+    "youtube_description.txt": "bd53f9e1b0f3befa4326b4db19628869b5a8e8cd6b8b5047bba6b1bea3747c09",
+    "youtube_title.txt": "7ebf5db6fb0890dc55506f5aa209b5ee287109de30d08d5a6cf879b46e49cb99"
+  }
+}
