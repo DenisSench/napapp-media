@@ -1,0 +1,30 @@
+{
+  "kind": "video",
+  "slug": "newborn-night-shift",
+  "date": "2027-01-02",
+  "time_et": "17:00",
+  "built_by": "Bob, Jan 1 2027",
+  "video_version": "Kling-animated (Lee FINAL, Jan 1)",
+  "source": "proposals/2027-01-01-batch/2027-01-02-newborn-night-shift/reel.mp4",
+  "reel_md5": "e202b3f4c299b368173e825420e0762b",
+  "cover_md5": "aac657cef62b51fb3ce8398fc7ca4379",
+  "platforms": {
+    "tiktok": "video",
+    "instagram": "reel",
+    "facebook": "reel",
+    "youtube": "short"
+  },
+  "ai_label": true,
+  "audio": "silent track; add a sound in-app before posting",
+  "files_sha256": {
+    "README.md": "a1b1a82987f77776239ddeed69d92db96ff0930b33ed91591f845550b1349720",
+    "cover.png": "87e1d7476838e459724359fa30c8056160375f05494ccc55b5e02c11bec65726",
+    "fb_caption.txt": "d3fed112cd93f84ed668a3308b2b1e0941273a02070b8bbeaa9bebb4b56ea59e",
+    "ig_caption.txt": "3ca32fbfb4442a683080095380afe6db297bb8eeff112ed06841110ae518e10a",
+    "index.html": "0d123be93b0b58bbf8e8ea736ca44d0b7889de85a79eeca8cf8aea2f35f3a23c",
+    "reel.mp4": "40bb014d073bd207ce396f1fa63a1f528614b93083209b184f660df17be1f024",
+    "tiktok_caption.txt": "c0c6d4e38dbcfbe499ebc5e29c0ed267e017fac6309271edc0011f5c34adcd60",
+    "youtube_description.txt": "75177a5cee83232138f202640f58ef53a50dbd6943c706467101c69e3dc1e1b2",
+    "youtube_title.txt": "d00c26907bc57044a2f57128f6b1c6cc79e9c8696ba8763876dbd7edaa916681"
+  }
+}
