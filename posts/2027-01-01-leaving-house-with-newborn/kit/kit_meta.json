@@ -1,0 +1,30 @@
+{
+  "kind": "video",
+  "slug": "leaving-house-with-newborn",
+  "date": "2027-01-01",
+  "time_et": "17:00",
+  "built_by": "Bob, Jan 1 2027",
+  "video_version": "Kling-animated (Lee FINAL, Jan 1)",
+  "source": "proposals/2027-01-01-batch/2027-01-01-leaving-house-with-newborn/reel.mp4",
+  "reel_md5": "e89b4bbfa5d54eba5eda3a9ef7443922",
+  "cover_md5": "994b6a31cceb880ecd5f7cccbfb80b7f",
+  "platforms": {
+    "tiktok": "video",
+    "instagram": "reel",
+    "facebook": "reel",
+    "youtube": "short"
+  },
+  "ai_label": true,
+  "audio": "silent track; add a sound in-app before posting",
+  "files_sha256": {
+    "README.md": "4ac4f4ba194391ccec269ce5f1feb19e6625e9ed88a90d5e1eb5bf1b5152430c",
+    "cover.png": "2254080796df4bed1ca21c28768a93cd517f8e21fa81826d9d60cba393d55337",
+    "fb_caption.txt": "2df6b6eecc6b253e715707ee8b16c0fc7bec491373b5d93e192c1fc22affb15e",
+    "ig_caption.txt": "9c7171ca11c5968368a9a7477173624ecbd76377e3ebdbc7610dc98fc085d25a",
+    "index.html": "95e7e761f983fd98a02b503e4fa1450cf176488288824b3f261f392f9e92b673",
+    "reel.mp4": "5421a4cf2697e35ed9cf6bdf92e35be3dcf6db758ef086f68c7e82cfb31986f2",
+    "tiktok_caption.txt": "cb88c2f3b6dfc269add7facb9fae6df95dbba6ed1ea5b7f23ab5649a0bc6a492",
+    "youtube_description.txt": "1d38f43cfce867075751b13c1f34fdc501d65f9d044a17d1234a3908d843fa4b",
+    "youtube_title.txt": "e15d75773c0d28a8442ed6b0724d824ddf8dd76decb67a1a5037b2a98aa0de45"
+  }
+}
