@@ -6,8 +6,8 @@
   "built_by": "Bob, Dec 31 2026",
   "video_version": "Kling-animated (Lee FINAL, Dec 31)",
   "source": "proposals/2026-12-31/2026-12-31-newborn-new-year/reel.mp4",
-  "reel_md5": "fc8f3a06c31a3bfc866867b4cda0fd6d",
-  "cover_md5": "f8506b05489eb0c181a86d4da8ad27fc",
+  "reel_md5": "2e0da400c33b43d5087777231f2abff6",
+  "cover_md5": "850dcf40f716355accfda72ee2db4713",
   "platforms": {
     "tiktok": "video",
     "instagram": "reel",
@@ -17,12 +17,12 @@
   "ai_label": true,
   "audio": "silent track; add a sound in-app before posting",
   "files_sha256": {
-    "README.md": "2aee79ca8da197e6d54e014c83775cb9c4b50e3e4d6664de07e29680482fcbf1",
-    "cover.png": "d2bfa083a500cff3aa76c1477624433a8d4a2709c716894975800d5c940fd4f7",
+    "README.md": "e0b896af72a51cfca5ea3b42fbcb20ddefea671ec9d75da856273df2abd53e9c",
+    "cover.png": "aa9608ddfae83b025dc5cfdc7f1d5f0715ff18c6e6ab18ceaf8c268df3cf94de",
     "fb_caption.txt": "5c304ac3bd6c2f08ab6176d81ce2f0dca9b483be5d09389af91e1bd868446e7c",
     "ig_caption.txt": "41a4b3c9e528e5e4679cde0d395472a7795108dbbd74da091236b3f3f09a3eb9",
-    "index.html": "aff594100dd10204ad0f938388b69a07dc3e4b528ddd2ab92645be6ebdaece6f",
-    "reel.mp4": "e36c8469493baa61e71ca9ddc44c9218e309cf5b407a8440efeebb1aed9bcd28",
+    "index.html": "03918959d9892c3e1b2fdbbd96370cb738745312508ddc325f0068f8ecb50ef5",
+    "reel.mp4": "4f60d44eaa19523a282b40d55e5e02ecaf4db711db2549d827d5fe2caf52d988",
     "tiktok_caption.txt": "828f4921837a4b7ff2edbacb518fe9244c232123b5eb401103b074cf266852ae",
     "youtube_description.txt": "c35568dec6e506c746912ddbf03bb0910786393c3638e7631c4a91ff18ae7d7c",
     "youtube_title.txt": "94e01f22f11f050f5d2888b176f6c0c21976f71535214a43a51357573547d93a"
